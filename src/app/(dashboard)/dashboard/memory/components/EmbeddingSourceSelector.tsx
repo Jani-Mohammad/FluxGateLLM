@@ -2,8 +2,8 @@
 
 import { useId } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
-import { Switch } from "@omniroute/ui-kit/switch";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { Switch } from "@fluxgatellm/ui-kit/switch";
 import Icon from "@/shared/components/Icon";
 import Notice from "@/shared/components/Notice";
 import Button from "@/shared/components/Button";

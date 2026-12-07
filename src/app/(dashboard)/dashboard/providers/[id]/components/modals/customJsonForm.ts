@@ -14,11 +14,11 @@ import {
   CUSTOM_JSON_API_TYPE,
   CUSTOM_JSON_DEFAULT_REQUEST_TEMPLATE,
   CUSTOM_JSON_DEFAULTS,
-} from "@omniroute/open-sse/config/customJson.ts";
+} from "@fluxgatellm/open-sse/config/customJson.ts";
 import {
   customJsonConfigSchema,
   type CustomJsonConfig,
-} from "@omniroute/open-sse/utils/customJson.ts";
+} from "@fluxgatellm/open-sse/utils/customJson.ts";
 
 export { CUSTOM_JSON_API_TYPE };
 

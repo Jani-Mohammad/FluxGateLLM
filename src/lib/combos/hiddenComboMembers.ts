@@ -9,8 +9,8 @@
  * hide cannot mark an image (or other modality) member that shares an id.
  */
 
-import { COMBO_ENDPOINTS } from "@omniroute/open-sse/config/comboEndpoints.ts";
-import { isComboModelVisible } from "@omniroute/open-sse/services/combo/comboVisibility.ts";
+import { COMBO_ENDPOINTS } from "@fluxgatellm/open-sse/config/comboEndpoints.ts";
+import { isComboModelVisible } from "@fluxgatellm/open-sse/services/combo/comboVisibility.ts";
 import { getCombos } from "@/lib/db/combos";
 import { getHiddenModelsByProvider } from "@/lib/db/models";
 import { getHiddenChatModels } from "@/lib/hiddenChatModels";

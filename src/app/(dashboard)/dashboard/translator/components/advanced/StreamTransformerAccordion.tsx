@@ -1,9 +1,9 @@
 "use client";
 
-import { Disclosure, DisclosureContent, DisclosureTrigger } from "@omniroute/ui-kit/disclosure";
+import { Disclosure, DisclosureContent, DisclosureTrigger } from "@fluxgatellm/ui-kit/disclosure";
 import Icon from "@/shared/components/Icon";
 import Notice from "@/shared/components/Notice";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
@@ -17,7 +17,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import Textarea from "@/shared/components/Textarea";
 
 // ─── Sample payloads ──────────────────────────────────────────────────────────

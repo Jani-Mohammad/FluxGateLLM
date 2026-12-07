@@ -5,8 +5,8 @@
  */
 
 import { randomUUID } from "node:crypto";
-import type { AgentContext } from "@omniroute/open-sse/handlers/chatCore/agentContext.ts";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import type { AgentContext } from "@fluxgatellm/open-sse/handlers/chatCore/agentContext.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 
 import type { SqliteAdapter } from "./adapters/types";
 

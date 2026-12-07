@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { getCachedSettings } from "@/lib/db/readCache";
-import { getImageModelEntry } from "@omniroute/open-sse/config/imageRegistry.ts";
+import { getImageModelEntry } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
 import {
   MAX_CODEX_IMAGE_EDIT_REFERENCES,
   extractImageEditInputFromJson,

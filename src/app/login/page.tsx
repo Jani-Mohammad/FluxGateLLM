@@ -13,7 +13,7 @@ import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Input from "@/shared/components/Input";
 import { Spinner } from "@/shared/components/Loading";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import { useRouter } from "next/navigation";
 import { withBasePath } from "@/shared/utils/basePath";
 import { readLoginError, signInWithPasskey } from "./passkeyLogin";

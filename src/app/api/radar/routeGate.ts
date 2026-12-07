@@ -1,7 +1,7 @@
 /** Shared flag and authentication checks for Radar routes and local feed reads. */
 
 import { NextResponse } from "next/server";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
 import { CORS_HEADERS } from "@/shared/utils/cors";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";

@@ -21,8 +21,8 @@
  * when to schedule it, so importing this module in tests never spawns a timer.
  */
 
-import { cooldownUntilMs } from "@omniroute/open-sse/services/accountFallback.ts";
-import { readStoredVerificationUrl } from "@omniroute/open-sse/services/antigravityVerification.ts";
+import { cooldownUntilMs } from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { readStoredVerificationUrl } from "@fluxgatellm/open-sse/services/antigravityVerification.ts";
 import { isAutomatedTestProcess } from "@/shared/utils/testProcess";
 
 /**

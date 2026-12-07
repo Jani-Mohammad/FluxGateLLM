@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { Popover, PopoverContent, PopoverTrigger } from "@omniroute/ui-kit/popover";
+import { Popover, PopoverContent, PopoverTrigger } from "@fluxgatellm/ui-kit/popover";
 import Icon from "@/shared/components/Icon";
 import Button from "@/shared/components/Button";
 

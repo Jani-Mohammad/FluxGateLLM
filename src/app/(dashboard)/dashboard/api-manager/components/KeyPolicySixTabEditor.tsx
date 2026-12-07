@@ -1,8 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import Card from "@/shared/components/Card";
 import Icon from "@/shared/components/Icon";
 import Badge from "@/shared/components/Badge";

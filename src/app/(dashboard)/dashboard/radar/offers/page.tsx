@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 
 import { filterVisiblePromotions } from "@/lib/radar/promotionsCompute";
 import type { RadarPromotion } from "@/lib/radar/promotionsSchema";

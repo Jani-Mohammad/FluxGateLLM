@@ -1,9 +1,9 @@
 import type {
   CodexTranscriptionCredentials,
   RunCodexTranscription,
-} from "@omniroute/open-sse/handlers/codexTranscription.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/handlers/codexTranscription.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import { safeResolveProxy } from "@/sse/handlers/chatHelpers";
 import { getProviderCredentialsWithQuotaPreflight } from "@/sse/services/auth";
 import { isCredentialDiagnosticSentinel } from "@/sse/services/credentialSentinel";

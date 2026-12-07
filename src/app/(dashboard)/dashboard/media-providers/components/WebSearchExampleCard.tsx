@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Slider } from "@omniroute/ui-kit/slider";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 import Input from "@/shared/components/Input";
 import { useApiKey } from "../../providers/hooks/useApiKey";
 import { buildCurl } from "../../providers/utils/buildCurl";

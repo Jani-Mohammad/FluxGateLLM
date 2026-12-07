@@ -40,8 +40,8 @@
 import { checkBudget } from "@/domain/costRules";
 import { isFlatRateProvider } from "./flatRateProviders";
 import type { CostCalculationResult } from "./costCalculator";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 
 /**

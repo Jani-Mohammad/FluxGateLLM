@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import FreeBudgetCard, {
   FreeBudgetPlaceholder,
 } from "@/app/(dashboard)/dashboard/usage/components/FreeBudgetCard";

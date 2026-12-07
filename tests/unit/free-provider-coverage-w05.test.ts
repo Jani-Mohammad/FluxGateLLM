@@ -4,8 +4,8 @@ import test from "node:test";
 import {
   FREE_MODEL_BUDGETS,
   RETIRED_FREE_ROWS,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { getEligibleFreeOnboardingProviders } from "@/lib/providers/freeOnboarding.ts";
 import { getProviderById, providerAllowsOptionalApiKey } from "@/shared/constants/providers.ts";
 

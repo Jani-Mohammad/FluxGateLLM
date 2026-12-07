@@ -10,7 +10,7 @@ vi.mock("next-intl", () => ({
 
 const { FileInput, FileDropZone, FileTrigger } = await import("@/shared/components/FileInput");
 const { default: Button } = await import("@/shared/components/Button");
-const kit = await import("@omniroute/ui-kit/file-input");
+const kit = await import("@fluxgatellm/ui-kit/file-input");
 const barrel = await import("@/shared/components");
 
 afterEach(() => cleanup());

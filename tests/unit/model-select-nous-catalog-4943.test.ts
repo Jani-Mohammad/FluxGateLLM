@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { filterChatSelectableModels } from "@omniroute/open-sse/services/modelEndpointPolicy.ts";
+import { filterChatSelectableModels } from "@fluxgatellm/open-sse/services/modelEndpointPolicy.ts";
 import { normalizeOpenAiLikeModelsResponse } from "@/app/api/providers/[id]/models/discovery/normalizers";
 import { resetDbInstance } from "@/lib/db/core";
 import { normalizeDiscoveredModels } from "@/lib/providerModels/modelDiscovery";

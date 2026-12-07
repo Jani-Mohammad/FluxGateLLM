@@ -1,4 +1,4 @@
-import { Button } from "@omniroute/ui-kit/button";
+import { Button } from "@fluxgatellm/ui-kit/button";
 import Icon from "@/shared/components/Icon";
 import { OmniRouteLockup } from "@/shared/components/OmniRouteLogo";
 import Link from "next/link";

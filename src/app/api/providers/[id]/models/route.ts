@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
-import { isQwenworkProvider } from "@omniroute/open-sse/services/qwenwork.ts";
-import { getQwenworkCatalog } from "@omniroute/open-sse/services/qwenworkCatalog.ts";
-import { getByteplusBaseUrl } from "@omniroute/open-sse/config/byteplus.ts";
-import { FalClient } from "@omniroute/open-sse/handlers/fal/client";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch";
+import { isQwenworkProvider } from "@fluxgatellm/open-sse/services/qwenwork.ts";
+import { getQwenworkCatalog } from "@fluxgatellm/open-sse/services/qwenworkCatalog.ts";
+import { getByteplusBaseUrl } from "@fluxgatellm/open-sse/config/byteplus.ts";
+import { FalClient } from "@fluxgatellm/open-sse/handlers/fal/client";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch";
 import { isFalNativeEnabled } from "@/shared/utils/featureFlags";
 import {
   captureCodexConnectionFence,
@@ -18,7 +18,7 @@ import {
   isAnthropicCompatibleProvider,
   isOpenAICompatibleProvider,
 } from "@/shared/constants/providers";
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { getModelsByProviderId } from "@/shared/constants/models";
 import { resolveAlibabaProviderModelsUrl } from "@/shared/constants/alibabaProviderRegions";
 import { getStaticModelsForProvider } from "@/lib/providers/staticModels";
@@ -41,14 +41,14 @@ import {
   getProviderOutboundGuard,
   getProviderValidationGuard,
 } from "@/shared/network/outboundUrlGuardPolicy";
-import { errorResponse, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { errorResponse, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   applyDiscoveryDegradation,
   fromCopilotDiscoveryFailure,
   toDiscoveryFailure,
   type DiscoveryFailure,
 } from "@/shared/discovery/degradedCause";
-import { getStaticQoderModels } from "@omniroute/open-sse/services/qoderCli.ts";
+import { getStaticQoderModels } from "@fluxgatellm/open-sse/services/qoderCli.ts";
 import { getCodexDiscoveryMode } from "@/shared/services/codexDiscoveryPolicy";
 import { deriveConfigFromRegistryModelsUrl } from "./discoveryConfig";
 import {
@@ -61,60 +61,60 @@ import {
   isTokenPlanCatalogProvider,
   parseTokenPlanCatalog,
 } from "@/lib/providerModels/tokenPlanModelDiscovery";
-import { resolveZedModels } from "@omniroute/open-sse/shared/zedAuth.ts";
+import { resolveZedModels } from "@fluxgatellm/open-sse/shared/zedAuth.ts";
 import {
   fetchGitHubCopilotModels,
   fetchGheCopilotModels,
-} from "@omniroute/open-sse/services/githubCopilotModels.ts";
-import { fetchKiroAvailableModels } from "@omniroute/open-sse/services/kiroModels.ts";
-import { resolveClineModels } from "@omniroute/open-sse/services/clinepassModels.ts";
+} from "@fluxgatellm/open-sse/services/githubCopilotModels.ts";
+import { fetchKiroAvailableModels } from "@fluxgatellm/open-sse/services/kiroModels.ts";
+import { resolveClineModels } from "@fluxgatellm/open-sse/services/clinepassModels.ts";
 import {
   buildGlmCodingHeaders,
   buildGlmModelsUrl,
-} from "@omniroute/open-sse/config/glmProvider.ts";
-import { getImageProvider } from "@omniroute/open-sse/config/imageRegistry.ts";
-import { getVideoProvider } from "@omniroute/open-sse/config/videoRegistry.ts";
+} from "@fluxgatellm/open-sse/config/glmProvider.ts";
+import { getImageProvider } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
+import { getVideoProvider } from "@fluxgatellm/open-sse/config/videoRegistry.ts";
 import {
   discoverBedrockNativeModels,
   isBedrockNativeApiError,
-} from "@omniroute/open-sse/services/bedrock.ts";
+} from "@fluxgatellm/open-sse/services/bedrock.ts";
 import {
   discoverPromptQlModels,
   PROMPTQL_FALLBACK_MODELS,
-} from "@omniroute/open-sse/services/promptqlModels.ts";
+} from "@fluxgatellm/open-sse/services/promptqlModels.ts";
 import {
   discoverNotionWebModels,
   NOTION_WEB_FALLBACK_MODELS,
-} from "@omniroute/open-sse/services/notionWebModels.ts";
+} from "@fluxgatellm/open-sse/services/notionWebModels.ts";
 import {
   discoverMaxaiModels,
   MAXAI_REGISTRY_MODELS,
-} from "@omniroute/open-sse/services/maxaiModels.ts";
+} from "@fluxgatellm/open-sse/services/maxaiModels.ts";
 import {
   AZURE_AI_DEFAULT_BASE_URL,
   buildAzureAiModelsUrl,
-} from "@omniroute/open-sse/config/azureAi.ts";
+} from "@fluxgatellm/open-sse/config/azureAi.ts";
 import {
   DATAROBOT_DEFAULT_BASE_URL,
   buildDataRobotCatalogUrl,
   isDataRobotDeploymentUrl,
-} from "@omniroute/open-sse/config/datarobot.ts";
-import { OCI_DEFAULT_BASE_URL, buildOciModelsUrl } from "@omniroute/open-sse/config/oci.ts";
+} from "@fluxgatellm/open-sse/config/datarobot.ts";
+import { OCI_DEFAULT_BASE_URL, buildOciModelsUrl } from "@fluxgatellm/open-sse/config/oci.ts";
 import {
   SAP_DEFAULT_BASE_URL,
   buildSapModelsUrl,
   getSapResourceGroup,
-} from "@omniroute/open-sse/config/sap.ts";
+} from "@fluxgatellm/open-sse/config/sap.ts";
 import {
   WATSONX_DEFAULT_BASE_URL,
   buildWatsonxModelsUrl,
-} from "@omniroute/open-sse/config/watsonx.ts";
-import { getEmbeddingProvider } from "@omniroute/open-sse/config/embeddingRegistry.ts";
-import { getRerankProvider } from "@omniroute/open-sse/config/rerankRegistry.ts";
+} from "@fluxgatellm/open-sse/config/watsonx.ts";
+import { getEmbeddingProvider } from "@fluxgatellm/open-sse/config/embeddingRegistry.ts";
+import { getRerankProvider } from "@fluxgatellm/open-sse/config/rerankRegistry.ts";
 import {
   getSpeechProvider,
   getTranscriptionProvider,
-} from "@omniroute/open-sse/config/audioRegistry.ts";
+} from "@fluxgatellm/open-sse/config/audioRegistry.ts";
 import {
   getCachedDiscoveredModels,
   isAutoFetchModelsEnabled,
@@ -133,7 +133,7 @@ import { isModelSyncLocalSpawnDenied } from "@/shared/services/modelSyncSchedule
 import { fetchCursorAgentModels } from "@/lib/providerModels/cursorAgent";
 import { fetchCursorAvailableModels } from "@/lib/providerModels/cursorAvailableModels";
 import { ensureCursorAutoCatalogEntry } from "@/lib/providerModels/cursorAutoCatalog";
-import { resolveCursorBearerToken } from "@omniroute/open-sse/services/cursorApiKeyAuth.ts";
+import { resolveCursorBearerToken } from "@fluxgatellm/open-sse/services/cursorApiKeyAuth.ts";
 import { resolveCopilotDiscoveryToken } from "@/lib/providerModels/copilotDiscoveryToken";
 import { toDiscoveryCatalogModel } from "./discovery/catalogModels";
 import {
@@ -176,7 +176,7 @@ import { createCodexDiscoveryFetch, createCodexCatalogReconciler } from "./disco
 import {
   getCodexClientVersion,
   getCodexClientVersionSource,
-} from "@omniroute/open-sse/config/codexClient.ts";
+} from "@fluxgatellm/open-sse/config/codexClient.ts";
 import { fetchClaudeDiscoveryModels } from "./discovery/claude";
 import { applyConnectionCustomHeaders } from "./discovery/connectionCustomHeaders";
 import { maybeHandleConolOrSyntxModelDiscovery } from "./webSessionDiscovery";
@@ -191,7 +191,7 @@ import {
   filterModelsForRoute,
   resolveNoAuthProviderId,
 } from "./modelRouteProjection";
-import { isCustomJsonProviderData } from "@omniroute/open-sse/utils/customJson.ts";
+import { isCustomJsonProviderData } from "@fluxgatellm/open-sse/utils/customJson.ts";
 
 function supportsModelDiscoveryPreview(provider: string): boolean {
   return (
@@ -2758,11 +2758,11 @@ export async function GET(
 
     if (getProviderConnectionFamilyIds("alibaba").includes(provider)) {
       const { shouldUseLiveAlibabaFreeModelDiscovery } =
-        await import("@omniroute/open-sse/services/alibabaFreeTier.ts");
+        await import("@fluxgatellm/open-sse/services/alibabaFreeTier.ts");
       const { scheduleAlibabaFreeTierProbeRefresh } =
-        await import("@omniroute/open-sse/services/alibabaFreeTierDiscovery.ts");
+        await import("@fluxgatellm/open-sse/services/alibabaFreeTierDiscovery.ts");
       const { scheduleAlibabaFreeTierQuotaRefresh, hasAlibabaConsoleFreeTierAuth } =
-        await import("@omniroute/open-sse/services/alibabaFreeTierQuotaFetcher.ts");
+        await import("@fluxgatellm/open-sse/services/alibabaFreeTierQuotaFetcher.ts");
       const { resolveAlibabaProviderBaseUrl } =
         await import("@/shared/constants/alibabaProviderRegions.ts");
       const providerSpecificData = connection.providerSpecificData as Record<

@@ -13,7 +13,7 @@
  *    rotated credential cannot come back from an older backup.
  */
 
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import type { SqliteAdapter } from "../adapters/types";
 import { parseModelAccessMode } from "../apiKeys/modelAccessMode";
 import { parseAllowedModels, parseIsActive, parseIsBanned } from "../apiKeys/rowParsers";

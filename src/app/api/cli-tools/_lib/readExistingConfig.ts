@@ -29,7 +29,7 @@ import os from "os";
 import path from "path";
 import { NextResponse } from "next/server";
 import { load as yamlLoad } from "js-yaml";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 const CONFIG_UNPARSEABLE_CODE = "config_unparseable";
 

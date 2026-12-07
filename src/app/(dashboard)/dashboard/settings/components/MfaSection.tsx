@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Badge, Card, Button, Input } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 
 interface MfaStatus {
   enabled: boolean;

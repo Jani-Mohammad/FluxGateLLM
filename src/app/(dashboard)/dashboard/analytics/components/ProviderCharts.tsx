@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { LineChart } from "@omniroute/ui-kit/reporting-charts";
+import { LineChart } from "@fluxgatellm/ui-kit/reporting-charts";
 import Card from "@/shared/components/Card";
 
 interface ProviderChartsProps {

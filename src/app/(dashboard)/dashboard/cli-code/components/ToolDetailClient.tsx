@@ -3,8 +3,8 @@
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Skeleton } from "@omniroute/ui-kit/skeleton";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Skeleton } from "@fluxgatellm/ui-kit/skeleton";
 import Badge from "@/shared/components/Badge";
 import Icon from "@/shared/components/Icon";
 import { CLI_TOOLS } from "@/shared/constants/cliTools";

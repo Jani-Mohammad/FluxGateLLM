@@ -12,7 +12,7 @@
  *     `import "x"`), dynamic `import("x")` and `require("x")` — comments, string
  *     contents, template literals and regex literals are lexed out first so a
  *     specifier mentioned in a comment does not count;
- *   - resolves `@/…`, `@omniroute/open-sse[/…]` and relative specifiers to a
+ *   - resolves `@/…`, `@fluxgatellm/open-sse[/…]` and relative specifiers to a
  *     repo-relative file (ts/tsx/js/mjs/json/index fallbacks; unresolved paths keep
  *     their normalized spelling);
  *   - counts cross-boundary edges as unique (importing file, imported file) pairs in
@@ -350,9 +350,9 @@ function createResolver(root) {
 function specifierTarget(spec, fromRel) {
   let target;
   if (spec.startsWith("@/")) target = `src/${spec.slice(2)}`;
-  else if (spec === "@omniroute/open-sse") target = "open-sse";
-  else if (spec.startsWith("@omniroute/open-sse/")) {
-    target = `open-sse/${spec.slice("@omniroute/open-sse/".length)}`;
+  else if (spec === "@fluxgatellm/open-sse") target = "open-sse";
+  else if (spec.startsWith("@fluxgatellm/open-sse/")) {
+    target = `open-sse/${spec.slice("@fluxgatellm/open-sse/".length)}`;
   } else if (spec === "." || spec === ".." || spec.startsWith("./") || spec.startsWith("../")) {
     target = path.posix.join(path.posix.dirname(fromRel), spec);
   } else return null;

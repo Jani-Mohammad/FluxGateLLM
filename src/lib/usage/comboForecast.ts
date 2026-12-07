@@ -4,7 +4,7 @@ import { getPricingForModel } from "@/lib/db/settings";
 import { getQuotaSnapshots, isUnreportedQuotaSnapshot } from "@/lib/db/quotaSnapshots";
 import { isCreditMeteredProvider } from "@/lib/usage/creditMeteredProviders";
 import { computeCostFromPricing, normalizeModelName } from "@/lib/usage/costCalculator";
-import { resolveNestedComboTargets } from "@omniroute/open-sse/services/combo.ts";
+import { resolveNestedComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
 import type {
   ComboRecord,
   ComboForecastHorizon,

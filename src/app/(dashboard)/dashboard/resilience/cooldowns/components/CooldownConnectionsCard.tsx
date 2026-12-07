@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Table, TableBody, TableHead, TableHeader, TableRow } from "@omniroute/ui-kit/table";
+import { Table, TableBody, TableHead, TableHeader, TableRow } from "@fluxgatellm/ui-kit/table";
 import Card from "@/shared/components/Card";
 import EmptyState from "@/shared/components/EmptyState";
 import Button from "@/shared/components/Button";

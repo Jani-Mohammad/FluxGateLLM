@@ -6,7 +6,7 @@ import {
   computeRowSumMirror,
   type FreeModelBudget,
   type RetiredFreeRow,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 
 type Row = FreeModelBudget & { enabled?: boolean };
 

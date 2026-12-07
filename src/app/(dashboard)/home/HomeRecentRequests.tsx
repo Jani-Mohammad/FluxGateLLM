@@ -12,7 +12,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 
 /**
  * Home-page "Recent Requests" panel — the live request feed that sits beside the

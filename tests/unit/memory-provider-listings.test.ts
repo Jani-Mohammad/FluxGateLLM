@@ -13,11 +13,11 @@
  */
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import {
   deriveEmbeddingProviderForChatProvider,
   getEmbeddingProvider,
-} from "@omniroute/open-sse/config/embeddingRegistry.ts";
+} from "@fluxgatellm/open-sse/config/embeddingRegistry.ts";
 import {
   buildDerivedProviderListings,
   mergeProviderListings,

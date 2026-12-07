@@ -16,7 +16,7 @@ import {
   CREDENTIAL_IMPORT_FORBIDDEN_MESSAGE,
   requireOperatorCredential,
 } from "@/lib/api/operatorCredential";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 /**
  * 403 messages for the two handlers that destroy restore points (or arm their automatic

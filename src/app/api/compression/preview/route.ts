@@ -5,23 +5,23 @@ import { compressionPreviewConfigSchema } from "@/shared/validation/compressionC
 import {
   applyCompression,
   applyCompressionAsync,
-} from "@omniroute/open-sse/services/compression/strategySelector";
+} from "@fluxgatellm/open-sse/services/compression/strategySelector";
 import type {
   CompressionConfig,
   CompressionMode,
-} from "@omniroute/open-sse/services/compression/types";
+} from "@fluxgatellm/open-sse/services/compression/types";
 import {
   buildCompressionPreviewDiff,
   type HeatmapMode,
-} from "@omniroute/open-sse/services/compression/diffHelper";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/services/compression/diffHelper";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { countTextTokens } from "@/shared/utils/tiktokenCounter";
 import {
   ensureEngineBreakdown,
   reconcileSingleEngineTokens,
-} from "@omniroute/open-sse/services/compression/engineBreakdown";
-import { summarizeEncoderCandidates } from "@omniroute/open-sse/services/compression/engines/headroom/encoderComparison";
-import { DEFAULT_MIN_ROWS } from "@omniroute/open-sse/services/compression/engines/headroom/smartcrusher";
+} from "@fluxgatellm/open-sse/services/compression/engineBreakdown";
+import { summarizeEncoderCandidates } from "@fluxgatellm/open-sse/services/compression/engines/headroom/encoderComparison";
+import { DEFAULT_MIN_ROWS } from "@fluxgatellm/open-sse/services/compression/engines/headroom/smartcrusher";
 
 export const PreviewCompressionConfigSchema = compressionPreviewConfigSchema;
 

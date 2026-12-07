@@ -13,10 +13,10 @@
  * The decision helpers are pure; nextReEgress also reads the flag and asks the pool.
  */
 
-import { rotatesEgressOnQuotaRefusal } from "@omniroute/open-sse/config/providerErrorRules.ts";
-import { proxyEgressKey } from "@omniroute/open-sse/utils/proxyRefusalMemory.ts";
-import { isDailyQuotaExhausted } from "@omniroute/open-sse/services/accountFallback.ts";
-import { isSubscriptionQuotaText } from "@omniroute/open-sse/services/quotaTextCooldowns.ts";
+import { rotatesEgressOnQuotaRefusal } from "@fluxgatellm/open-sse/config/providerErrorRules.ts";
+import { proxyEgressKey } from "@fluxgatellm/open-sse/utils/proxyRefusalMemory.ts";
+import { isDailyQuotaExhausted } from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { isSubscriptionQuotaText } from "@fluxgatellm/open-sse/services/quotaTextCooldowns.ts";
 import { isProxyReEgressOnQuota429Enabled } from "@/shared/utils/featureFlags";
 
 /** Re-sends (not sends) per request: 3 means up to four upstream calls through the pool. */

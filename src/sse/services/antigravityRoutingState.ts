@@ -1,6 +1,6 @@
 import { randomUUID } from "crypto";
 
-import { resolveAntigravityModelId } from "@omniroute/open-sse/config/antigravityModelAliases.ts";
+import { resolveAntigravityModelId } from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
 import { resolveModelAlias } from "@/shared/constants/modelSpecs";
 import {
   ANTIGRAVITY_LEASE_DEFAULT_WIDTH,

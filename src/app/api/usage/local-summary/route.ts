@@ -3,7 +3,7 @@ import { z } from "zod";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { getProviderConnectionById } from "@/lib/db/providers";
 import { getConnectionLocalUsage } from "@/lib/db/connectionLocalUsage";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 
 const connectionIdSchema = z
   .string()

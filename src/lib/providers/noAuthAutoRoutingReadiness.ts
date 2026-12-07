@@ -1,11 +1,11 @@
-import { registerNoAuthReadiness } from "@omniroute/open-sse/services/autoCombo/noAuthReadiness.ts";
-import { BROWSER_BACKED_NOAUTH_PROVIDER_IDS } from "@omniroute/open-sse/services/autoCombo/emulatedNoAuthAllowlist.ts";
-import { canSolveDuckDuckGoChallenge } from "@omniroute/open-sse/executors/duckduckgo-web/solverGate.ts";
+import { registerNoAuthReadiness } from "@fluxgatellm/open-sse/services/autoCombo/noAuthReadiness.ts";
+import { BROWSER_BACKED_NOAUTH_PROVIDER_IDS } from "@fluxgatellm/open-sse/services/autoCombo/emulatedNoAuthAllowlist.ts";
+import { canSolveDuckDuckGoChallenge } from "@fluxgatellm/open-sse/executors/duckduckgo-web/solverGate.ts";
 import {
   hasPlaywrightChromium,
   resolveChromiumOverride,
   resolveCloudflareChromiumOverride,
-} from "@omniroute/open-sse/utils/playwrightChromium.ts";
+} from "@fluxgatellm/open-sse/utils/playwrightChromium.ts";
 import {
   getBinaryGatedLocalCliProviderIds,
   getUnavailableLocalCliProviderKeys,

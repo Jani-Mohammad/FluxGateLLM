@@ -1,7 +1,7 @@
 "use client";
 
 import { forwardRef } from "react";
-import { Checkbox as KitCheckbox } from "@omniroute/ui-kit/checkbox";
+import { Checkbox as KitCheckbox } from "@fluxgatellm/ui-kit/checkbox";
 
 interface CheckboxProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, "type"> {
   label?: React.ReactNode;

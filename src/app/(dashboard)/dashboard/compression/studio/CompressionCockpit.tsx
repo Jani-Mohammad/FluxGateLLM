@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import type { NodeTypes } from "@xyflow/react";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";

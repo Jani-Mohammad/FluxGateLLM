@@ -1,4 +1,4 @@
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 import { getPublicOriginCandidates, normalizeOrigin } from "./publicOrigin";
 

@@ -21,7 +21,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 
 type SessionsResponse = {
   sessions: RecentSessionForDashboard[];

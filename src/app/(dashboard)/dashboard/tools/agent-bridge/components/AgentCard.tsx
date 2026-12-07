@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

@@ -1,6 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { z } from "zod";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   copilotM365,
   M365_NATIVE_REDIRECT_URI,

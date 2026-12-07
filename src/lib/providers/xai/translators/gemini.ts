@@ -14,7 +14,7 @@
 import {
   geminiFunctionParameters,
   geminiResponseSchema,
-} from "@omniroute/open-sse/translator/helpers/geminiFunctionParameters.ts";
+} from "@fluxgatellm/open-sse/translator/helpers/geminiFunctionParameters.ts";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 

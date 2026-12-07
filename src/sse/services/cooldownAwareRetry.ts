@@ -1,4 +1,4 @@
-import { formatRetryAfter } from "@omniroute/open-sse/services/accountFallback.ts";
+import { formatRetryAfter } from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import { resolveResilienceSettings } from "@/lib/resilience/settings";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";
 

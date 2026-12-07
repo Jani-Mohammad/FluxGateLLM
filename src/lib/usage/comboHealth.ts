@@ -14,9 +14,9 @@ import {
 } from "@/lib/usage/resilienceExplain";
 import { isModelAdvertisedByConnection } from "@/domain/connectionModelRules";
 import { isSelfHostedChatProvider } from "@/shared/constants/providers";
-import { getComboMetrics } from "@omniroute/open-sse/services/comboMetrics.ts";
-import { resolveNestedComboTargets } from "@omniroute/open-sse/services/combo.ts";
-import type { ComboInput, ComboLike } from "@omniroute/open-sse/services/combo/types.ts";
+import { getComboMetrics } from "@fluxgatellm/open-sse/services/comboMetrics.ts";
+import { resolveNestedComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
+import type { ComboInput, ComboLike } from "@fluxgatellm/open-sse/services/combo/types.ts";
 import type {
   ComboRecord,
   ComboHealthMetrics,

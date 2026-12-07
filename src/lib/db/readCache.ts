@@ -12,7 +12,7 @@
  *   const settings = await dbCache.getSettings();
  */
 
-import { registerSettingsReader } from "@omniroute/open-sse/utils/registeredSettingsReader.ts";
+import { registerSettingsReader } from "@fluxgatellm/open-sse/utils/registeredSettingsReader.ts";
 type CacheEntry<T> = {
   value: T;
   expiresAt: number;

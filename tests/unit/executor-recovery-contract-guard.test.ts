@@ -61,7 +61,7 @@ function baseImports(source: ts.SourceFile, file: string): Set<string> {
     const specifier = statement.moduleSpecifier.text;
     const resolved = specifier.startsWith(".")
       ? path.posix.normalize(path.posix.join(path.posix.dirname(file), specifier))
-      : specifier.replace(/^@omniroute\/open-sse\//, "open-sse/");
+      : specifier.replace(/^@fluxgatellm\/open-sse\//, "open-sse/");
     if (resolved !== "open-sse/executors/base.ts") continue;
     const bindings = statement.importClause?.namedBindings;
     if (!bindings || !ts.isNamedImports(bindings) || statement.importClause?.isTypeOnly) continue;

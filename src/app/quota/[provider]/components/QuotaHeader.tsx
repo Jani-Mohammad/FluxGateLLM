@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { useFormatter, useTranslations } from "next-intl";
 
 import Button from "@/shared/components/Button";

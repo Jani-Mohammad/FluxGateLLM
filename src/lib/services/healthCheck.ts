@@ -1,7 +1,7 @@
 /** Periodic health-check poller for embedded services. */
 
 import type { HealthState } from "./types";
-import { getOriginalFetch } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { getOriginalFetch } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 
 const HEALTH_FETCH_TIMEOUT_MS = 5_000;
 const FAILURE_THRESHOLD = 3;

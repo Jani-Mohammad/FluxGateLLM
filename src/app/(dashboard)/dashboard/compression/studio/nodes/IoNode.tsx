@@ -2,7 +2,7 @@
 
 import { Handle, Position, type NodeProps } from "@xyflow/react";
 import { useTranslations } from "next-intl";
-import { FlowNode } from "@omniroute/ui-kit/flow-node";
+import { FlowNode } from "@fluxgatellm/ui-kit/flow-node";
 
 // ── Node data shapes ──────────────────────────────────────────────────────
 

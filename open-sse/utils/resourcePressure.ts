@@ -469,7 +469,7 @@ export function createResourcePressureRuntime(
 }
 
 // Turbopack compiles this module once per entry graph: `open-sse/` imports it
-// by relative specifier while `src/` imports it via the `@omniroute/open-sse`
+// by relative specifier while `src/` imports it via the `@fluxgatellm/open-sse`
 // alias, so the packaged build ships two live copies (module ids 7186 and
 // 51118 in the 2026-10-09 `.build/next` evidence, issue #13621) with disjoint
 // import graphs. A bare module-level singleton would split per copy and a

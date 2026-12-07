@@ -5,10 +5,10 @@ import {
   type QuotaInfo,
   type QuotaCutoffScope,
   type PreflightQuotaThresholds,
-} from "@omniroute/open-sse/services/quotaPreflight.ts";
-import { selectAntigravityQuotaWindowNames } from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
-import { getCodexQuotaWindowFilterForModel } from "@omniroute/open-sse/config/codexQuotaScopes.ts";
-import { claudeQuotaMatchesModel } from "@omniroute/open-sse/services/usage/claudeQuota.ts";
+} from "@fluxgatellm/open-sse/services/quotaPreflight.ts";
+import { selectAntigravityQuotaWindowNames } from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
+import { getCodexQuotaWindowFilterForModel } from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
+import { claudeQuotaMatchesModel } from "@fluxgatellm/open-sse/services/usage/claudeQuota.ts";
 import { getQuotaCache, isExhausted, isQuotaExhaustedForRequest } from "@/domain/quotaCache";
 import { getRequestQuotaCacheState } from "@/domain/quotaCacheReadView";
 

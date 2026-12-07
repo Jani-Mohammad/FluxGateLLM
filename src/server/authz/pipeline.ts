@@ -29,7 +29,7 @@ import {
   resolveStampedPeer,
   resolveStampedViaProxy,
 } from "./peerStamp";
-import { checkRequestIP } from "@omniroute/open-sse/services/ipFilter.ts";
+import { checkRequestIP } from "@fluxgatellm/open-sse/services/ipFilter.ts";
 import { clientApiPolicy } from "./policies/clientApi";
 import { getPresentedApiKeyStatus } from "@/lib/db/apiKeys";
 import { extractApiKeyCandidates } from "@/sse/services/clientApiKeyResolver";

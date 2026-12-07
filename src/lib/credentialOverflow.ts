@@ -1,4 +1,4 @@
-import { CREDENTIAL_PATTERNS } from "@omniroute/open-sse/utils/credentialPatterns.ts";
+import { CREDENTIAL_PATTERNS } from "@fluxgatellm/open-sse/utils/credentialPatterns.ts";
 import { credentialCompleteCut } from "./credentialStreamBoundary";
 import type { BufferedField, TextBuffers } from "./sseTextBuffers";
 

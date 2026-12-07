@@ -1,6 +1,6 @@
 "use client";
 
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import { useTranslations } from "next-intl";
 
 import Button from "@/shared/components/Button";

@@ -2,9 +2,9 @@
 
 import { useState, useEffect, useCallback, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Tabs, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Tabs, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Icon from "@/shared/components/Icon";

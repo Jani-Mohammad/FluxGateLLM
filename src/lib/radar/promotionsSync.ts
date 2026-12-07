@@ -1,4 +1,4 @@
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { getRadarSettings } from "@/lib/db/radar";
 import {
   getRadarPromotionsCache,

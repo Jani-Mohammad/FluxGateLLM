@@ -98,7 +98,7 @@ describe("Tooltip adapters → kit Tooltip (Radix)", () => {
       join(process.cwd(), "src/shared/components/InfoTooltip.tsx"),
       "utf8"
     );
-    expect(source).toMatch(/from "@omniroute\/ui-kit\/info-tooltip"/);
+    expect(source).toMatch(/from "@fluxgatellm\/ui-kit\/info-tooltip"/);
     expect(source).not.toMatch(/<button\b/);
     expect(source).not.toMatch(/kit-exception:/);
   });

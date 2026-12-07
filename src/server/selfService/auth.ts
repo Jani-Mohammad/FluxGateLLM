@@ -8,7 +8,7 @@
  * address (it depends on whether forwarded client addresses are trusted), so a lockout could let
  * any client deny the API to every key holder.
  */
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 
 import { hasSelfUsageScope } from "@/shared/constants/selfServiceScopes";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";

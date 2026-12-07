@@ -1,5 +1,5 @@
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { normalizeOpenAIChatUrl } from "@omniroute/open-sse/executors/default/urlNormalizers.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { normalizeOpenAIChatUrl } from "@fluxgatellm/open-sse/executors/default/urlNormalizers.ts";
 import { normalizeBaseUrl } from "./urlHelpers.ts";
 import { buildBearerHeaders } from "./headers.ts";
 import { validateDirectChatProvider } from "./directChatProbe.ts";

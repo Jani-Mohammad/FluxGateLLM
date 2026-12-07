@@ -12,7 +12,7 @@ import { Spinner } from "@/shared/components/Loading";
  * Cycle-safe: no import from ProviderDetailPageClient.
  */
 
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import { Button, Modal } from "@/shared/components";
 import { DiscoveryDegradedNotice } from "@/shared/components/DiscoveryDegradedNotice";
 import type { ImportProgress } from "../hooks/useModelImportHandlers";

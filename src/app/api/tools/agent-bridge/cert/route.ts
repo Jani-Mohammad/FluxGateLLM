@@ -18,7 +18,7 @@ import {
   resolveMitmSudoPassword,
 } from "@/mitm/sudoGate";
 import fs from "fs";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { createErrorResponse } from "@/lib/api/errorResponse";
 
 // Exported for unit testing. Next.js only treats GET/POST/etc. as route

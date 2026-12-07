@@ -1,9 +1,9 @@
 // The OpenCode plugins are published by npm-publish.yml, which bumps a plugin's patch version
 // when its folder changed since the previous release tag. The bump step runs with
-// `working-directory: @omniroute/<plugin>`, and git resolves a pathspec against the current
-// directory: `git diff <tag> -- "@omniroute/<plugin>/"` looked for
-// @omniroute/<plugin>/@omniroute/<plugin>/, always found nothing, and every release logged
-// "No plugin changes since <tag> — nothing to publish". @omniroute/opencode-plugin-v2 changed
+// `working-directory: @fluxgatellm/<plugin>`, and git resolves a pathspec against the current
+// directory: `git diff <tag> -- "@fluxgatellm/<plugin>/"` looked for
+// @fluxgatellm/<plugin>/@fluxgatellm/<plugin>/, always found nothing, and every release logged
+// "No plugin changes since <tag> — nothing to publish". @fluxgatellm/opencode-plugin-v2 changed
 // 18 files between v3.8.52 and v3.8.53 and stayed at 0.1.0 on npm.
 //
 // This test runs the real step script from the workflow inside a throwaway git repository.
@@ -21,9 +21,9 @@ const root = fileURLToPath(new URL("../../../", import.meta.url));
 const workflow = YAML.parse(readFileSync(join(root, ".github/workflows/npm-publish.yml"), "utf8"));
 
 const PLUGIN_JOBS = {
-  "publish-opencode-plugin": "@omniroute/opencode-plugin",
-  "publish-opencode-plugin-v2": "@omniroute/opencode-plugin-v2",
-  "publish-opencode-provider": "@omniroute/opencode-provider",
+  "publish-opencode-plugin": "@fluxgatellm/opencode-plugin",
+  "publish-opencode-plugin-v2": "@fluxgatellm/opencode-plugin-v2",
+  "publish-opencode-provider": "@fluxgatellm/opencode-provider",
 };
 
 function bumpStep(jobName) {

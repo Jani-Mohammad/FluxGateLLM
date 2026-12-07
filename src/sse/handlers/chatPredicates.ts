@@ -4,10 +4,10 @@ import {
   isModelCapacityOverloadError,
 } from "../../shared/utils/circuitBreaker";
 import { isRequestScopedUpstreamFailure } from "./comboFailureLogging";
-import { getTrustedLocalRateLimitResponse } from "@omniroute/open-sse/services/rateLimitManager/errors";
-import { TRANSLATION_FAILURE_CODE } from "@omniroute/open-sse/handlers/chatCore/translationFailure";
-import { isProviderCircuitOpenResult } from "@omniroute/open-sse/services/combo/comboPredicates.ts";
-import { isChatGptWebBridgeFailure } from "@omniroute/open-sse/utils/chatgptWebBridgeFailure.ts";
+import { getTrustedLocalRateLimitResponse } from "@fluxgatellm/open-sse/services/rateLimitManager/errors";
+import { TRANSLATION_FAILURE_CODE } from "@fluxgatellm/open-sse/handlers/chatCore/translationFailure";
+import { isProviderCircuitOpenResult } from "@fluxgatellm/open-sse/services/combo/comboPredicates.ts";
+import { isChatGptWebBridgeFailure } from "@fluxgatellm/open-sse/utils/chatgptWebBridgeFailure.ts";
 
 export { isChatGptWebBridgeFailure };
 

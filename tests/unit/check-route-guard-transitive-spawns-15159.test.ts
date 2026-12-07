@@ -97,7 +97,7 @@ test("G-09: extracts runtime specifiers (static, side-effect, re-export, require
       'import { x } from "@/lib/providerModels/cursorAgent";',
       'import "./sideEffect";',
       'export { y } from "../shared/thing";',
-      'export * from "@omniroute/open-sse/utils/z";',
+      'export * from "@fluxgatellm/open-sse/utils/z";',
       'const r = require("./required");',
       'const d = await import("@/mitm/manager.runtime");',
       'import type { T } from "@/types/only";',
@@ -109,7 +109,7 @@ test("G-09: extracts runtime specifiers (static, side-effect, re-export, require
     "@/lib/providerModels/cursorAgent",
     "./sideEffect",
     "../shared/thing",
-    "@omniroute/open-sse/utils/z",
+    "@fluxgatellm/open-sse/utils/z",
     "./required",
     "@/mitm/manager.runtime",
   ]) {
@@ -120,7 +120,7 @@ test("G-09: extracts runtime specifiers (static, side-effect, re-export, require
   }
 });
 
-test("G-09: resolves @/, @omniroute/open-sse, relative, ESM .js->.ts and index files; never a JSON file", () => {
+test("G-09: resolves @/, @fluxgatellm/open-sse, relative, ESM .js->.ts and index files; never a JSON file", () => {
   const root = fixture({
     "src/lib/a.ts": "export const a = 1;",
     "open-sse/utils/b.ts": "export const b = 1;",
@@ -132,10 +132,10 @@ test("G-09: resolves @/, @omniroute/open-sse, relative, ESM .js->.ts and index f
   assert.equal(resolveImportToRepoFile("@/lib/a", importer, root), "src/lib/a.ts");
   assert.equal(resolveImportToRepoFile("@/lib/a.js", importer, root), "src/lib/a.ts");
   assert.equal(
-    resolveImportToRepoFile("@omniroute/open-sse/utils/b.ts", importer, root),
+    resolveImportToRepoFile("@fluxgatellm/open-sse/utils/b.ts", importer, root),
     "open-sse/utils/b.ts"
   );
-  assert.equal(resolveImportToRepoFile("@omniroute/open-sse", importer, root), "open-sse/index.ts");
+  assert.equal(resolveImportToRepoFile("@fluxgatellm/open-sse", importer, root), "open-sse/index.ts");
   assert.equal(resolveImportToRepoFile("./neighbor", importer, root), "src/app/api/x/neighbor.ts");
   assert.equal(resolveImportToRepoFile("../../../../package.json", importer, root), null);
   assert.equal(resolveImportToRepoFile("../../../../../outside", importer, root), null);

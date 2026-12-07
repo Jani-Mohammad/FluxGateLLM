@@ -89,9 +89,9 @@ export function resolveImportSpecifiers(source: string): string[] {
 
 function aliasBase(specifier: string, importerRelPath: string): string | null {
   if (specifier.startsWith("@/")) return `src/${specifier.slice(2)}`;
-  if (specifier === "@omniroute/open-sse") return "open-sse";
-  if (specifier.startsWith("@omniroute/open-sse/")) {
-    return `open-sse/${specifier.slice("@omniroute/open-sse/".length)}`;
+  if (specifier === "@fluxgatellm/open-sse") return "open-sse";
+  if (specifier.startsWith("@fluxgatellm/open-sse/")) {
+    return `open-sse/${specifier.slice("@fluxgatellm/open-sse/".length)}`;
   }
   if (specifier.startsWith("./") || specifier.startsWith("../")) {
     return `${importerRelPath.slice(0, importerRelPath.lastIndexOf("/"))}/${specifier}`;
@@ -123,7 +123,7 @@ function isFile(path: string): boolean {
 
 /**
  * Resolve one specifier to a repo-relative CODE file, or null. Handles the
- * repo's alias conventions (`@/` -> src/, `@omniroute/open-sse[/x]` -> open-sse/)
+ * repo's alias conventions (`@/` -> src/, `@fluxgatellm/open-sse[/x]` -> open-sse/)
  * and relative paths; a `.js` specifier that names a `.ts` file (ESM style) is
  * resolved too.
  */

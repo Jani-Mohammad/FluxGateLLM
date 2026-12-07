@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Card from "@/shared/components/Card";
 import Badge from "@/shared/components/Badge";
 import { Skeleton } from "@/shared/components/Loading";
@@ -16,7 +16,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 
 type CacheHealthVerdict = "healthy" | "degraded" | "thrash" | "no-data";
 

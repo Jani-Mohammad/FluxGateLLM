@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
-import { createDefaultEmbeddingGenerator } from "@omniroute/open-sse/services/cache/embeddingClient.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { createDefaultEmbeddingGenerator } from "@fluxgatellm/open-sse/services/cache/embeddingClient.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { z } from "zod";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { resolveProviderConnectionDetails } from "@/lib/cache/semanticCacheDbBridge";
-import { resolveEmbeddingCredentials } from "@omniroute/open-sse/services/cache/embeddingEndpoint";
+import { resolveEmbeddingCredentials } from "@fluxgatellm/open-sse/services/cache/embeddingEndpoint";
 import { getUserDatabaseSettings } from "@/lib/db/databaseSettings";
 import { CACHE_SECRET_MASK } from "@/lib/db/cacheSecrets";
 

@@ -2,9 +2,9 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Progress } from "@omniroute/ui-kit/progress";
-import { Tile } from "@omniroute/ui-kit/tile";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
+import { Tile } from "@fluxgatellm/ui-kit/tile";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

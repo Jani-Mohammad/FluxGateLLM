@@ -3,7 +3,7 @@
  * OpenAI Decisions rows, each with its `api_format`, paged by `limit` / `after`.
  */
 import { getDecisionCatalog } from "@/app/api/v1/_shared/decisionCatalog";
-import { CORS_HEADERS } from "@omniroute/open-sse/utils/cors.ts";
+import { CORS_HEADERS } from "@fluxgatellm/open-sse/utils/cors.ts";
 
 export const dynamic = "force-dynamic";
 

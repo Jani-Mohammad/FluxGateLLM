@@ -34,11 +34,11 @@ test("next config exposes standalone build settings and canonical rewrites", asy
   assert.equal(nextConfig.reactCompiler, true);
   assert.equal(nextConfig.images.unoptimized, true);
   assert.deepEqual(nextConfig.transpilePackages, [
-    "@omniroute/open-sse",
+    "@fluxgatellm/open-sse",
     "@lobehub/icons",
     "fumadocs-ui",
     "fumadocs-core",
-    "@omniroute/ui-kit",
+    "@fluxgatellm/ui-kit",
   ]);
   // #6062: `ws` and its native masking helpers must stay external so the
   // copilot-m365-web executor keeps a working WebSocket masking path at runtime
@@ -381,8 +381,8 @@ test("turbopack.ignoreIssue suppresses the compression module over-bundling warn
   assert.match(String(compressionRule.description), /Overly broad patterns/);
 });
 
-test("optimizePackageImports excludes the internal @omniroute/open-sse workspace (build-OOM guard)", async () => {
-  // Regression guard: adding the internal `@omniroute/open-sse` workspace to
+test("optimizePackageImports excludes the internal @fluxgatellm/open-sse workspace (build-OOM guard)", async () => {
+  // Regression guard: adding the internal `@fluxgatellm/open-sse` workspace to
   // optimizePackageImports makes Next.js resolve its entire barrel at build
   // time, driving the webpack production pass into a heap runaway that OOM'd
   // even at 28 GB. optimizePackageImports is for EXTERNAL barrel libs only.
@@ -391,8 +391,8 @@ test("optimizePackageImports excludes the internal @omniroute/open-sse workspace
 
   assert.ok(Array.isArray(list), "optimizePackageImports should be an array");
   assert.ok(
-    !list.includes("@omniroute/open-sse"),
-    "do NOT add the internal @omniroute/open-sse workspace to optimizePackageImports — it OOMs the production build"
+    !list.includes("@fluxgatellm/open-sse"),
+    "do NOT add the internal @fluxgatellm/open-sse workspace to optimizePackageImports — it OOMs the production build"
   );
   // The intended external barrel libs must remain optimized.
   for (const lib of ["lucide-react", "date-fns", "next-intl"]) {

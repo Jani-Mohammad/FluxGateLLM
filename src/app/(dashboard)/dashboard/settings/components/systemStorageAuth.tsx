@@ -5,7 +5,7 @@
 // (GHSA-mghq-58h3-qcqj, GHSA-v7g9-7f55-5g46). Do NOT loosen that gate; this module only makes the
 // client surface the failure instead of silently rendering a blank section.
 import Link from "next/link";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 
 export interface DatabaseSettingsFetchResult {
   data: unknown;

@@ -127,8 +127,8 @@ createRoot(document.getElementById('root')).render(<NextIntlClientProvider local
       alias: [
         { find: /^@\/shared\/components$/, replacement: path.join(artifacts, "components.tsx") },
         { find: "@", replacement: path.join(root, "src") },
-        { find: "@omniroute/open-sse", replacement: path.join(root, "open-sse") },
-        { find: "@omniroute/ui-kit", replacement: path.join(root, "packages/ui-kit/src") },
+        { find: "@fluxgatellm/open-sse", replacement: path.join(root, "open-sse") },
+        { find: "@fluxgatellm/ui-kit", replacement: path.join(root, "packages/ui-kit/src") },
       ],
     },
     esbuild: { jsx: "automatic" },

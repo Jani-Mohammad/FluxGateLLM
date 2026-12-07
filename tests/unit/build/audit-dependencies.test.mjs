@@ -35,9 +35,9 @@ test("all five independent package roots are audited", (t) => {
   assert.deepEqual(AUDIT_SCOPES, [
     ".",
     "electron",
-    "@omniroute/opencode-plugin",
-    "@omniroute/opencode-plugin-v2",
-    "@omniroute/opencode-provider",
+    "@fluxgatellm/opencode-plugin",
+    "@fluxgatellm/opencode-plugin-v2",
+    "@fluxgatellm/opencode-provider",
   ]);
   const root = mkdtempSync(join(tmpdir(), "dependency-audit-"));
   t.after(() => rmSync(root, { recursive: true, force: true }));
@@ -179,7 +179,7 @@ test("non-PR runs and unknown PR diffs stay blocking", () => {
 test("only the audited roots' package.json and package-lock.json count as manifests", () => {
   assert.equal(isDependencyManifest("package.json"), true);
   assert.equal(isDependencyManifest("package-lock.json"), true);
-  assert.equal(isDependencyManifest("@omniroute/opencode-provider/package-lock.json"), true);
+  assert.equal(isDependencyManifest("@fluxgatellm/opencode-provider/package-lock.json"), true);
   assert.equal(isDependencyManifest("packages/ui-kit/package.json"), false);
   assert.equal(isDependencyManifest("electron/src/package.json"), false);
 });

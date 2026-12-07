@@ -2,8 +2,8 @@
 
 import { useId, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Slider } from "@omniroute/ui-kit/slider";
-import { Field } from "@omniroute/ui-kit/field";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import Select from "@/shared/components/Select";
 import Textarea from "@/shared/components/Textarea";
 import { useApiKey } from "../../providers/hooks/useApiKey";

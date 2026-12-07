@@ -1,4 +1,4 @@
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 const MAX_BUFFERED_BYTES = 256 * 1024;
 const SNAPSHOT_CHUNK_BYTES = 32 * 1024;

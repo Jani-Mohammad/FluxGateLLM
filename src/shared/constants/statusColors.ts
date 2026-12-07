@@ -1,4 +1,4 @@
-import { ciTokens } from "@omniroute/ui-kit/tokens";
+import { ciTokens } from "@fluxgatellm/ui-kit/tokens";
 
 /**
  * Canonical status colors — single source of truth for status HEX, mirroring the kit's

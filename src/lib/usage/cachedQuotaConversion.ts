@@ -1,12 +1,12 @@
-import { isFreeVariantModel } from "@omniroute/open-sse/services/openrouterFreeWindow.ts";
+import { isFreeVariantModel } from "@fluxgatellm/open-sse/services/openrouterFreeWindow.ts";
 import {
   convertUsageToQuotaInfo,
   fetchGenericQuota,
-} from "@omniroute/open-sse/services/genericQuotaFetcher.ts";
+} from "@fluxgatellm/open-sse/services/genericQuotaFetcher.ts";
 import {
   getQuotaFetcher,
   resolveDynamicQuotaFetcher,
-} from "@omniroute/open-sse/services/quotaPreflight.ts";
+} from "@fluxgatellm/open-sse/services/quotaPreflight.ts";
 
 /** Bespoke fetchers need their live response; never guess their wire semantics from usage rows. */
 export function canEvaluateCachedCutoff(provider: string, connection: unknown = {}): boolean {
@@ -15,12 +15,12 @@ export function canEvaluateCachedCutoff(provider: string, connection: unknown = 
     resolveDynamicQuotaFetcher(provider, connection as Record<string, unknown>);
   return provider === "codex" || !fetcher || fetcher === fetchGenericQuota;
 }
-import { parseCodexUsageResponse } from "@omniroute/open-sse/services/codexQuotaParser.ts";
+import { parseCodexUsageResponse } from "@fluxgatellm/open-sse/services/codexQuotaParser.ts";
 import {
   CODEX_SPARK_QUOTA_SESSION,
   CODEX_SPARK_QUOTA_WEEKLY,
   CODEX_SPARK_DISPLAY_NAME,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 import type { ProviderLimitsCacheEntry } from "@/lib/db/providerLimits";
 
 /** Convert the cached percentage/count fields with routing's existing converter. */

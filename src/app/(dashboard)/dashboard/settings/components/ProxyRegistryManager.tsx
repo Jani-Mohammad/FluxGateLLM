@@ -7,7 +7,7 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "@omniroute/ui-kit/dropdown-menu";
+} from "@fluxgatellm/ui-kit/dropdown-menu";
 import {
   Table,
   TableBody,
@@ -15,8 +15,8 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { Field } from "@omniroute/ui-kit/field";
+} from "@fluxgatellm/ui-kit/table";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import {
   Badge,
   Button,

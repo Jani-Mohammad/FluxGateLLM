@@ -2,11 +2,11 @@
 
 import { forwardRef, useId } from "react";
 import { useLocale } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import {
   NumberInput as KitNumberInput,
   type NumberInputProps as KitNumberInputProps,
-} from "@omniroute/ui-kit/number-input";
+} from "@fluxgatellm/ui-kit/number-input";
 import { cn } from "@/shared/utils/cn";
 
 export interface NumberInputProps extends Omit<

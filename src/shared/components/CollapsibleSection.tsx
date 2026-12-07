@@ -6,9 +6,9 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@omniroute/ui-kit/accordion";
+} from "@fluxgatellm/ui-kit/accordion";
 // F1: swap for the Badge adapter once track C merges
-import { Badge as KitBadge } from "@omniroute/ui-kit/badge";
+import { Badge as KitBadge } from "@fluxgatellm/ui-kit/badge";
 
 interface CollapsibleSectionProps {
   title: string;

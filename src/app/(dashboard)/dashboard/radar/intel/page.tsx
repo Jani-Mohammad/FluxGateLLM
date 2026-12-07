@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import {
   Table,
   TableBody,
@@ -12,7 +12,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 
 import type { RadarIntelFeed } from "@/lib/radar/intelFeedSchema";
 import { Card } from "@/shared/components";

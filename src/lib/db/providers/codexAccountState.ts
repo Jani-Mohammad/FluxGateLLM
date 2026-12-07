@@ -4,7 +4,7 @@ import { getDbInstance, rowToCamel } from "../core";
 import { invalidateDbCache } from "../readCache";
 import { toRecord } from "./columns";
 import { mayWriteCodexConnection } from "../codexConnectionFences";
-import { unblockAccount } from "@omniroute/open-sse/services/accountSemaphore.ts";
+import { unblockAccount } from "@fluxgatellm/open-sse/services/accountSemaphore.ts";
 import {
   hasActiveCodexScopeCooldown,
   QUOTA_RESET_CLOCK_SKEW_GRACE_MS,

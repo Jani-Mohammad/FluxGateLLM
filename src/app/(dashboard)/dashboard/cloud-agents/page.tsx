@@ -9,11 +9,11 @@ import EmptyState from "@/shared/components/EmptyState";
 import Select from "@/shared/components/Select";
 import Textarea from "@/shared/components/Textarea";
 import { useLocale, useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { Field } from "@omniroute/ui-kit/field";
-import { Switch } from "@omniroute/ui-kit/switch";
-import { Tabs, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { Switch } from "@fluxgatellm/ui-kit/switch";
+import { Tabs, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 
 // ── Types ────────────────────────────────────────────────────────────────────
 

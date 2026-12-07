@@ -41,7 +41,7 @@ vi.mock("next-intl", () => ({
 }));
 
 // The kit charts that draw with recharts stay out of this test (they load through next/dynamic).
-vi.mock("@omniroute/ui-kit/reporting-charts", () => ({
+vi.mock("@fluxgatellm/ui-kit/reporting-charts", () => ({
   StackedBarChart: () => <div data-testid="chart-loading" />,
   StackedAreaChart: () => <div data-testid="chart-loading" />,
   Sparkline: () => <div data-testid="chart-loading" />,

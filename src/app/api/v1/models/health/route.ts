@@ -4,7 +4,7 @@ import { foldModelHealth } from "@/domain/modelAvailability";
 import { getNoneHonoredSnapshot, readNoneHonored } from "@/lib/db/reasoningEffortCompliance";
 import { getModelCatalogAuthRejection } from "../catalogRequest";
 import { CORS_HEADERS, handleCorsOptions } from "@/shared/utils/cors";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import {
   applyHealthKeyScope,
   collectHealthRows,

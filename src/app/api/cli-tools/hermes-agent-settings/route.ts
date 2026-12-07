@@ -15,7 +15,7 @@ import {
 import { getHermesConfigPath } from "@/lib/cli-helper/config-generator/hermesHome";
 import { getApiKeyById } from "@/lib/db/apiKeys";
 import { createMultiBackup } from "@/shared/services/backupService";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 const hermesRoleIds = HERMES_AGENT_ROLES.map((role) => role.id) as [
   HermesAgentRole,

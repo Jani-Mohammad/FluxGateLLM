@@ -3,7 +3,7 @@ import {
   evictSessionAccountAffinityForConnectionAsync,
   getSessionAffinityStore,
 } from "@/lib/db/sessionAccountAffinity";
-import { isComboPerModelTimeoutAbort } from "@omniroute/open-sse/services/combo/comboAbortReasons.ts";
+import { isComboPerModelTimeoutAbort } from "@fluxgatellm/open-sse/services/combo/comboAbortReasons.ts";
 import * as log from "../utils/logger";
 
 /** Request-path helper: keep the legacy SQLite eviction and its logging synchronous. */

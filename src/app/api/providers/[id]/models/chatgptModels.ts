@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { getModelIsHidden } from "@/lib/db/models";
 import { discoverChatGptModels } from "@/lib/providerModels/chatgptDiscovery";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 
 /** Live ChatGPT (SIWC) account catalog: only `visibility: "list"` entries, no static fallback. */
 export async function buildChatGptModelsResponse(

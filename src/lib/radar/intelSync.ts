@@ -1,6 +1,6 @@
 /** Server-side sync for the signed Radar Intel feed. */
 
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";
 

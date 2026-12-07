@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { Badge as KitBadge } from "@omniroute/ui-kit/badge";
+import { Badge as KitBadge } from "@fluxgatellm/ui-kit/badge";
 import Icon from "@/shared/components/Icon";
 import { startVisiblePolling } from "@/shared/utils/visiblePolling";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { ToggleChip, type ToggleChipProps } from "@omniroute/ui-kit/toggle-chip";
+import { ToggleChip, type ToggleChipProps } from "@fluxgatellm/ui-kit/toggle-chip";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Input from "@/shared/components/Input";

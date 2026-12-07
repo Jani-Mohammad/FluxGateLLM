@@ -27,7 +27,7 @@ import os from "node:os";
 import path from "node:path";
 
 const { checkAuggieCliVersion, initAuggieModels, resolveAuggieModel, __resetAuggieModels } =
-  await import("@omniroute/open-sse/executors/auggie");
+  await import("@fluxgatellm/open-sse/executors/auggie");
 
 const isWin32 = process.platform === "win32";
 const TMP_DIR = fs.mkdtempSync(path.join(os.tmpdir(), "omniroute-auggie-win32-test-"));

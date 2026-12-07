@@ -2,7 +2,7 @@ import {
   CustomJsonError,
   isCustomJsonProviderData,
   normalizeCustomJsonConfig,
-} from "@omniroute/open-sse/utils/customJson.ts";
+} from "@fluxgatellm/open-sse/utils/customJson.ts";
 
 export { isCustomJsonProviderData };
 

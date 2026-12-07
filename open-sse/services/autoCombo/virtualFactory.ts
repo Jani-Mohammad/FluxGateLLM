@@ -16,7 +16,7 @@ import { isCommonChatGptWebRetiredProviderId } from "@/shared/constants/chatgptW
 import { hasUsableWebSessionCredential } from "@/shared/providers/webSessionCredentials";
 import { toNumber } from "../../utils/numeric.ts";
 import { isCompatibleProviderConnectionId } from "@/shared/utils/compatibleProviderId";
-import { defaultLogger as log } from "@omniroute/open-sse/utils/logger";
+import { defaultLogger as log } from "@fluxgatellm/open-sse/utils/logger";
 import { getTokenLimit } from "../contextManager";
 import {
   createModelCapabilityResolutionSnapshot,

@@ -1,13 +1,13 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { resetDbInstance } from "@/lib/db/core.ts";
-import { buildKiroPayload } from "@omniroute/open-sse/translator/request/openai-to-kiro.ts";
-import { supportsKiroAdaptiveThinking } from "@omniroute/open-sse/translator/request/openai-to-kiro/adaptiveThinking.ts";
-import { convertResponsesApiFormat } from "@omniroute/open-sse/translator/helpers/responsesApiHelper.ts";
-import { openaiResponsesToOpenAIRequest } from "@omniroute/open-sse/translator/request/openai-responses.ts";
-import { normalizeResponsesReasoningEffort } from "@omniroute/open-sse/translator/request/openai-responses/helpers.ts";
-import { FORMATS } from "@omniroute/open-sse/translator/formats.ts";
-import { translateRequest } from "@omniroute/open-sse/translator/index.ts";
+import { buildKiroPayload } from "@fluxgatellm/open-sse/translator/request/openai-to-kiro.ts";
+import { supportsKiroAdaptiveThinking } from "@fluxgatellm/open-sse/translator/request/openai-to-kiro/adaptiveThinking.ts";
+import { convertResponsesApiFormat } from "@fluxgatellm/open-sse/translator/helpers/responsesApiHelper.ts";
+import { openaiResponsesToOpenAIRequest } from "@fluxgatellm/open-sse/translator/request/openai-responses.ts";
+import { normalizeResponsesReasoningEffort } from "@fluxgatellm/open-sse/translator/request/openai-responses/helpers.ts";
+import { FORMATS } from "@fluxgatellm/open-sse/translator/formats.ts";
+import { translateRequest } from "@fluxgatellm/open-sse/translator/index.ts";
 
 const efforts = ["low", "medium", "high", "xhigh", "max"];
 test.after(() => resetDbInstance());

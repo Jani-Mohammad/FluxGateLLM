@@ -5,7 +5,7 @@ import {
   processRtkText,
   resolveRtkStructuralFlag,
   rtkRenderersMayRun,
-} from "@omniroute/open-sse/services/compression/engines/rtk";
+} from "@fluxgatellm/open-sse/services/compression/engines/rtk";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { rtkConfigSchema } from "@/shared/validation/compressionConfigSchemas";

@@ -6,7 +6,7 @@ import useEmailPrivacyStore from "@/store/emailPrivacyStore";
 import { maskEmailLikeValue } from "@/shared/utils/maskEmail";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import Icon from "@/shared/components/Icon";
 
 import Select from "@/shared/components/Select";

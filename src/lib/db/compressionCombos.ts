@@ -2,8 +2,8 @@ import { v4 as uuidv4 } from "uuid";
 import type {
   CompressionEngineId,
   CompressionPipelineStep,
-} from "@omniroute/open-sse/services/compression/types.ts";
-import type { OutputStyleSelectionEntry } from "@omniroute/open-sse/services/compression/outputStyles/apply.ts";
+} from "@fluxgatellm/open-sse/services/compression/types.ts";
+import type { OutputStyleSelectionEntry } from "@fluxgatellm/open-sse/services/compression/outputStyles/apply.ts";
 
 import { backupDbFile } from "./backup";
 import { getDbInstance, rowToCamel } from "./core";

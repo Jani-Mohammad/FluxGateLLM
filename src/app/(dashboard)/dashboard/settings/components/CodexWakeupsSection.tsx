@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import { Button, Card, Checkbox, Input, NumberInput, Select, Toggle } from "@/shared/components";
 
 type Schedule =

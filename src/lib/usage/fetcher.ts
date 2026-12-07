@@ -5,26 +5,26 @@
 import {
   getGitHubCopilotInternalUserHeaders,
   getKiroServiceHeaders,
-} from "@omniroute/open-sse/config/providerHeaderProfiles.ts";
-import { buildKiroIdentityHeaders } from "@omniroute/open-sse/shared/kiroIdentity.ts";
+} from "@fluxgatellm/open-sse/config/providerHeaderProfiles.ts";
+import { buildKiroIdentityHeaders } from "@fluxgatellm/open-sse/shared/kiroIdentity.ts";
 import {
   applyAntigravityClientProfileHeaders,
   getAntigravityClientProfile,
-} from "@omniroute/open-sse/services/antigravityClientProfile.ts";
-import { getAntigravityContentHeaders } from "@omniroute/open-sse/services/antigravityHeaders.ts";
+} from "@fluxgatellm/open-sse/services/antigravityClientProfile.ts";
+import { getAntigravityContentHeaders } from "@fluxgatellm/open-sse/services/antigravityHeaders.ts";
 import {
   getAntigravityFetchAvailableModelsUrls,
   ANTIGRAVITY_RUNTIME_BASE_URLS,
-} from "@omniroute/open-sse/config/antigravityUpstream.ts";
+} from "@fluxgatellm/open-sse/config/antigravityUpstream.ts";
 import {
   getAntigravityRemainingCredits,
   updateAntigravityRemainingCredits,
-} from "@omniroute/open-sse/executors/antigravity.ts";
-import { getCreditsMode } from "@omniroute/open-sse/services/antigravityCredits.ts";
+} from "@fluxgatellm/open-sse/executors/antigravity.ts";
+import { getCreditsMode } from "@fluxgatellm/open-sse/services/antigravityCredits.ts";
 import {
   generateAntigravityRequestId,
   getAntigravitySessionId,
-} from "@omniroute/open-sse/services/antigravityIdentity.ts";
+} from "@fluxgatellm/open-sse/services/antigravityIdentity.ts";
 
 /**
  * Get usage data for a provider connection
@@ -373,7 +373,7 @@ async function getAntigravityUsage(
 
 /**
  * Claude Usage (legacy fallback)
- * Real Claude OAuth quota windows are fetched in @omniroute/open-sse/services/usage.ts.
+ * Real Claude OAuth quota windows are fetched in @fluxgatellm/open-sse/services/usage.ts.
  */
 async function getClaudeUsage(accessToken?: string) {
   try {

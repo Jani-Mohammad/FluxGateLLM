@@ -1,14 +1,14 @@
-import { handleAudioSpeech } from "@omniroute/open-sse/handlers/audioSpeech.ts";
+import { handleAudioSpeech } from "@fluxgatellm/open-sse/handlers/audioSpeech.ts";
 import { getRequestedModelEndpointMismatch } from "@/lib/providerModels/modelEndpointGuard";
 import { withInjectionGuard } from "@/middleware/promptInjectionGuard";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,
 } from "@/sse/services/auth";
-import { parseSpeechModel, getSpeechProvider } from "@omniroute/open-sse/config/audioRegistry.ts";
+import { parseSpeechModel, getSpeechProvider } from "@fluxgatellm/open-sse/config/audioRegistry.ts";
 import { resolveDynamicAudioProviders } from "@/app/api/v1/_shared/audioProviderNodes";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import {
   createComboTargetKeyGate,
@@ -78,7 +78,7 @@ async function postHandler(request, context) {
     const { getComboByName } = await import("@/lib/db/combos");
     const combo = await getComboByName(body.model);
     if (combo) {
-      const { executeSpeechCombo } = await import("@omniroute/open-sse/services/speechCombo");
+      const { executeSpeechCombo } = await import("@fluxgatellm/open-sse/services/speechCombo");
       return executeSpeechCombo(
         body.model,
         body,

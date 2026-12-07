@@ -3,10 +3,10 @@ import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { getProviderConnectionById } from "@/lib/db/providers";
 import { saveFalDefinition, deleteFalDefinition } from "@/lib/db/fal";
 import { resolveProxyForConnection } from "@/lib/db/settings";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch";
-import { canonicalFalEndpoint } from "@omniroute/open-sse/config/falEndpoint";
-import { FalClient, FalError } from "@omniroute/open-sse/handlers/fal/client";
-import { falCapabilities, compileFalInput } from "@omniroute/open-sse/handlers/fal/schema";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch";
+import { canonicalFalEndpoint } from "@fluxgatellm/open-sse/config/falEndpoint";
+import { FalClient, FalError } from "@fluxgatellm/open-sse/handlers/fal/client";
+import { falCapabilities, compileFalInput } from "@fluxgatellm/open-sse/handlers/fal/schema";
 import { resolveFalDefinition } from "@/lib/fal/runtime";
 import { falErrorResponse, falNativeDisabled } from "@/lib/fal/http";
 

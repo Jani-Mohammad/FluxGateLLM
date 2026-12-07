@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { Popover, PopoverContent, PopoverTrigger } from "@omniroute/ui-kit/popover";
-import { Switch } from "@omniroute/ui-kit/switch";
+import { Popover, PopoverContent, PopoverTrigger } from "@fluxgatellm/ui-kit/popover";
+import { Switch } from "@fluxgatellm/ui-kit/switch";
 import { Button } from "@/shared/components";
 import { cn } from "@/shared/utils/cn";
 import { useNotificationStore } from "@/store/notificationStore";

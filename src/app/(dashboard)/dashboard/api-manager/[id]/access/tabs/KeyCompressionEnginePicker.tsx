@@ -1,9 +1,9 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
-import { ENGINE_IDS, engineMeta } from "@omniroute/open-sse/services/compression/engineCatalog.ts";
-import type { CompressionEngineId } from "@omniroute/open-sse/services/compression/types.ts";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
+import { ENGINE_IDS, engineMeta } from "@fluxgatellm/open-sse/services/compression/engineCatalog.ts";
+import type { CompressionEngineId } from "@fluxgatellm/open-sse/services/compression/types.ts";
 import Card from "@/shared/components/Card";
 import Toggle from "@/shared/components/Toggle";
 

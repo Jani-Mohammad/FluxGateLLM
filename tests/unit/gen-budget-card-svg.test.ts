@@ -8,8 +8,8 @@ import test from "node:test";
 import {
   computePublicFreeHeadline,
   type FreeModelBudget,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { computeFreeCatalogCounts } from "@omniroute/open-sse/config/freeModelCatalog.counts.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { computeFreeCatalogCounts } from "@fluxgatellm/open-sse/config/freeModelCatalog.counts.ts";
 
 import {
   buildBudgetCardCopy,

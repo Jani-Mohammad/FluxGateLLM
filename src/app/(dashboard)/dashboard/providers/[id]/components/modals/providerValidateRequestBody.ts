@@ -1,4 +1,4 @@
-import type { ByteplusEndpointMode } from "@omniroute/open-sse/config/byteplus.ts";
+import type { ByteplusEndpointMode } from "@fluxgatellm/open-sse/config/byteplus.ts";
 
 /**
  * Body for POST /api/providers/validate, shared by the add and edit connection modals

@@ -30,7 +30,7 @@ import { selectExpiryFirstConnection } from "@/sse/services/expiryFirstAccountSe
 import {
   resolveExpiryFirstConfig,
   scoreExpiryFirstQuota,
-} from "@omniroute/open-sse/services/combo/quotaScoring.ts";
+} from "@fluxgatellm/open-sse/services/combo/quotaScoring.ts";
 import {
   getExpiryFirstQuotaMetrics,
   getExpiryFirstPlan,

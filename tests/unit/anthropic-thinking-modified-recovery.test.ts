@@ -5,11 +5,11 @@ const {
   executeWithAnthropicThinkingSignatureRecovery,
   isAnthropicThinkingModifiedError,
   stripLatestAssistantThinkingForModifiedRecovery,
-} = await import("@omniroute/open-sse/handlers/chatCore/passthroughHelpers.ts");
+} = await import("@fluxgatellm/open-sse/handlers/chatCore/passthroughHelpers.ts");
 const { recoverAnthropicThinkingSignature } =
-  await import("@omniroute/open-sse/handlers/chatCore/thinkingSignatureRecovery.ts");
+  await import("@fluxgatellm/open-sse/handlers/chatCore/thinkingSignatureRecovery.ts");
 const { storeClaudeThinkingBlocks, clearClaudeThinkingStore } =
-  await import("@omniroute/open-sse/services/claudeThinkingStore.ts");
+  await import("@fluxgatellm/open-sse/services/claudeThinkingStore.ts");
 
 const CANNOT_BE_MODIFIED_MESSAGE =
   "messages.5.content.23: `thinking` or `redacted_thinking` blocks in the latest " +

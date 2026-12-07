@@ -23,13 +23,13 @@ import type { ProviderLimitsCacheEntry } from "@/lib/db/providerLimits";
 import { isClaudeExtraUsageAllowed } from "@/lib/providers/claudeExtraUsage";
 import { isCodexQuotaFilteringDisabled } from "@/lib/providers/codexQuotaFiltering";
 import { hasCodexPaidCredits, isCodexPaidCreditsEnabled } from "@/lib/providers/codexPaidCredits";
-import { hasOllamaPurchasedCredits } from "@omniroute/open-sse/services/ollamaPurchasedCredits.ts";
-import { evaluateQuotaCutoff } from "@omniroute/open-sse/services/quotaPreflight.ts";
+import { hasOllamaPurchasedCredits } from "@fluxgatellm/open-sse/services/ollamaPurchasedCredits.ts";
+import { evaluateQuotaCutoff } from "@fluxgatellm/open-sse/services/quotaPreflight.ts";
 import {
   omitCodexDisplayOnlyQuotas,
   toCodexScopedQuotaWindowName,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
-import { formatQuotaWindowLabel } from "@omniroute/open-sse/services/quotaWindowLabel.ts";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
+import { formatQuotaWindowLabel } from "@fluxgatellm/open-sse/services/quotaWindowLabel.ts";
 import { availabilityScopes } from "./availabilityScopes";
 import { reconcileDisplayWindows } from "./availabilityDisplayWindows";
 import { appendSavedRouterScopes, savedRouterBlockers } from "./availabilityRouterFilters";

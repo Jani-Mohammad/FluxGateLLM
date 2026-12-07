@@ -8,8 +8,8 @@
  * turn a rejection into a second failure. Fire-and-forget on purpose:
  * awaiting disk I/O here would hold the rejection path.
  */
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { saveCallLog } from "@/lib/usageDb";
 import { cloneLogPayload } from "@/lib/logPayloads";
 import { redactVideoTranscriptFieldsForLog } from "@/lib/guardrails/videoBridgeSnapshotRedaction";

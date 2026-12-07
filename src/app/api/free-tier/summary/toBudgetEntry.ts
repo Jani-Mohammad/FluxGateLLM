@@ -4,8 +4,8 @@ import {
   isCountingGated,
   type FreeModelBudget,
   type FreeModelTotals,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { FREE_MODEL_BUDGETS } from "@omniroute/open-sse/config/freeModelCatalog.data.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { FREE_MODEL_BUDGETS } from "@fluxgatellm/open-sse/config/freeModelCatalog.data.ts";
 import type { MergedEntry } from "@/lib/radar/applyFeed";
 import type { FreeTierSummaryRow } from "@/shared/types/freeTierSummary";
 import { compareStringsByCodeUnit } from "@/shared/utils/compareStringsByCodeUnit";

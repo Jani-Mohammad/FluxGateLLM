@@ -11,8 +11,8 @@ import {
   grantsFreeAccess,
   type FreeModelBudget,
   type RetiredFreeRow,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { FREE_CATALOG_CURATED_AT } from "@omniroute/open-sse/config/freeModelCatalog.data.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { FREE_CATALOG_CURATED_AT } from "@fluxgatellm/open-sse/config/freeModelCatalog.data.ts";
 
 const isoDay = z.iso.date();
 

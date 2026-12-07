@@ -6,9 +6,9 @@ import {
   AUDIO_SPEECH_PROVIDERS,
   parseTranscriptionModel,
   parseSpeechModel,
-} from "@omniroute/open-sse/config/audioRegistry.ts";
-import { parseOcrModel } from "@omniroute/open-sse/config/ocrRegistry.ts";
-import { mistralProvider } from "@omniroute/open-sse/config/providers/registry/mistral/index.ts";
+} from "@fluxgatellm/open-sse/config/audioRegistry.ts";
+import { parseOcrModel } from "@fluxgatellm/open-sse/config/ocrRegistry.ts";
+import { mistralProvider } from "@fluxgatellm/open-sse/config/providers/registry/mistral/index.ts";
 
 // Mistral's /v1/models cards (BaseModelCard per the Mistral OpenAPI spec) carry
 // `max_context_length` (total prompt+output window) and a `capabilities` object of

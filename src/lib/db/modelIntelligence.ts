@@ -21,8 +21,8 @@ import {
   TIER_CATEGORIES,
   TIER_TASK_FITNESS,
   deriveTierFromCapabilities,
-} from "@omniroute/open-sse/services/autoCombo/tierFitness.ts";
-import { isVendorRetiredId } from "@omniroute/open-sse/services/modelLifecycle.ts";
+} from "@fluxgatellm/open-sse/services/autoCombo/tierFitness.ts";
+import { isVendorRetiredId } from "@fluxgatellm/open-sse/services/modelLifecycle.ts";
 
 // ──────────────── Types ────────────────
 

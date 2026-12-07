@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { MetricDonut, type MetricDonutDatum } from "@omniroute/ui-kit/metric-charts";
+import { MetricDonut, type MetricDonutDatum } from "@fluxgatellm/ui-kit/metric-charts";
 import Card from "../Card";
 import { getSeriesColor } from "./chartColors";
 import {

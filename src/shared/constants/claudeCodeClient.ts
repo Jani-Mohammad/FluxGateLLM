@@ -19,7 +19,7 @@ import {
 import {
   getCliVersionOverride,
   type CliVersionSource,
-} from "@omniroute/open-sse/config/cliVersions.ts";
+} from "@fluxgatellm/open-sse/config/cliVersions.ts";
 
 export const CLAUDE_CODE_CLIENT_VERSION = "2.1.280";
 export const CLAUDE_CODE_CLIENT_BUILD_REVISION = "1e2";

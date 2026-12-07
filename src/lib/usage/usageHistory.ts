@@ -15,7 +15,7 @@ import { normalizePayloadForLog, protectPayloadForLog } from "../logPayloads";
 import {
   redactUrlQuerySecrets,
   sanitizeErrorMessage,
-} from "@omniroute/open-sse/utils/errorSanitization.ts";
+} from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 import {
   accumulateLatencySample,
   asRecord,

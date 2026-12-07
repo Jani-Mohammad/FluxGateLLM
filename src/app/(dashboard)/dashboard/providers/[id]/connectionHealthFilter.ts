@@ -5,7 +5,7 @@
  * "verify your account" link (403 VALIDATION_REQUIRED), so an operator can open each
  * account's Verify button in turn instead of scanning the whole list.
  */
-import { readStoredVerificationUrl } from "@omniroute/open-sse/services/antigravityVerification.ts";
+import { readStoredVerificationUrl } from "@fluxgatellm/open-sse/services/antigravityVerification.ts";
 import type { ConnectionRowConnection } from "./components/ConnectionRow";
 
 export const VERIFICATION_REQUIRED_FILTER = "verification_required";

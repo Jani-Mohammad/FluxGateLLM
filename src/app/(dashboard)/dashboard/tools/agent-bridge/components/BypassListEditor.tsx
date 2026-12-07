@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Textarea from "@/shared/components/Textarea";

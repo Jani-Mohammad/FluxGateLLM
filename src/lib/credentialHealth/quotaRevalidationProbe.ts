@@ -33,8 +33,8 @@ import {
   recordModelLockoutFailure,
   retryHintBypassesMaxCooldownMs,
   type RetryHintProvenance,
-} from "@omniroute/open-sse/services/accountFallback.ts";
-import type { DailyRevalidationCandidate } from "@omniroute/open-sse/services/quotaDailyRevalidation.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import type { DailyRevalidationCandidate } from "@fluxgatellm/open-sse/services/quotaDailyRevalidation.ts";
 import type { RunSingleModelTestOptions, SingleModelTestResult } from "@/lib/api/modelTestRunner";
 import {
   resolveQuotaProbeModel,

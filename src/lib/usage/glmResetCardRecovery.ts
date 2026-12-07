@@ -1,7 +1,7 @@
 import { getProviderLimitsCache } from "@/lib/db/providerLimits";
 import { getProviderConnectionById } from "@/lib/db/providers";
 import { clearConnectionErrorIfUnchanged } from "@/lib/db/providers/rateLimit";
-import type { GlmResetWindow } from "@omniroute/open-sse/services/usage/glmResetCards.ts";
+import type { GlmResetWindow } from "@fluxgatellm/open-sse/services/usage/glmResetCards.ts";
 
 type JsonRecord = Record<string, unknown>;
 

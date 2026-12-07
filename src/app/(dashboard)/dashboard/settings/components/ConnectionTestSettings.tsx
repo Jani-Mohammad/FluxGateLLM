@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import Card from "@/shared/components/Card";
 import Button from "@/shared/components/Button";
 import Textarea from "@/shared/components/Textarea";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import {
   DEFAULT_CONNECTION_TEST_PROMPT,
   CONNECTION_TEST_PROMPT_MAX_LENGTH,

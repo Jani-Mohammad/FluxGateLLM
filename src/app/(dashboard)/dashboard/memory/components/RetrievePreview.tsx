@@ -3,7 +3,7 @@
 import Card from "@/shared/components/Card";
 import { useTranslations } from "next-intl";
 import Icon from "@/shared/components/Icon";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import { Badge } from "@/shared/components";
 import type { RetrievePreviewResult } from "@/shared/schemas/memory";
 

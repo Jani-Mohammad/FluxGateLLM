@@ -8,7 +8,7 @@
 import { getTaskManager, type A2ATask, type TaskArtifact } from "../taskManager";
 import { buildSelfLoopHeaders, type A2ACallerContext } from "../selfLoopAuth";
 import { resolveOmniRouteBaseUrl } from "@/shared/utils/resolveOmniRouteBaseUrl";
-import { resolveRequestedComboModel } from "@omniroute/open-sse/utils/resolveRequestedComboModel";
+import { resolveRequestedComboModel } from "@fluxgatellm/open-sse/utils/resolveRequestedComboModel";
 
 const OMNIROUTE_BASE_URL = resolveOmniRouteBaseUrl();
 

@@ -10,7 +10,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import Badge from "@/shared/components/Badge";
 import { getSeriesColor } from "@/shared/components/analytics/chartColors";
 import LendingBadge from "./LendingBadge";

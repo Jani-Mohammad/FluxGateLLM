@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { FREE_MODEL_BUDGETS } from "@omniroute/open-sse/config/freeModelCatalog.ts";
+import { FREE_MODEL_BUDGETS } from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 import { isValidModel } from "@/shared/constants/models.ts";
 
 import {

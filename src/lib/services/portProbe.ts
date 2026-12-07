@@ -16,7 +16,7 @@
 import { createConnection } from "node:net";
 import { spawn } from "node:child_process";
 import os from "node:os";
-import { getOriginalFetch } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { getOriginalFetch } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 
 /** Result of probing the service before spawning. */
 export interface PreSpawnProbe {

@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { INFERBASE_AUTO_MODEL } from "@omniroute/open-sse/config/providers/registry/inferbase/index.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { INFERBASE_AUTO_MODEL } from "@fluxgatellm/open-sse/config/providers/registry/inferbase/index.ts";
 import {
   parseCheaperInferenceModels,
   parseRegistryModelsResponse,

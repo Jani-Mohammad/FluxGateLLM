@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { readDailyCheckInStatus, setDailyCheckInEnabled } from "@/lib/db/dailyCheckIn";
 import { DAILY_CHECK_IN_PROVIDERS } from "@/shared/constants/dailyCheckIn";

@@ -7,7 +7,7 @@ import {
 import { getCachedProviderConnectionById } from "@/lib/db/readCache";
 import { updateProviderConnection } from "@/lib/db/providers";
 import { getDisabledMediaKinds } from "@/shared/constants/serviceKinds";
-import { clearRequestRejectedStreak } from "@omniroute/open-sse/services/requestRejectedStreak.ts";
+import { clearRequestRejectedStreak } from "@fluxgatellm/open-sse/services/requestRejectedStreak.ts";
 import { deleteProviderConnection } from "@/lib/db/providers/deletion";
 import { isCloudEnabled } from "@/lib/db/settings";
 import { getConsistentMachineId } from "@/shared/utils/machineId";
@@ -44,10 +44,10 @@ import {
 // on a plain openai-compatible connection's rename failed with "Missing
 // tiktoken_bg.wasm" after 17-50s, never touching chatgpt-web-codex at all).
 import { rejectRetiredCommonChatGptWebProvider } from "@/lib/providers/chatgptWebRetirementResponse";
-import { chatGptWebStorageStateFromCookieHeader } from "@omniroute/open-sse/utils/chatgptWebExecutorAdapter.ts";
+import { chatGptWebStorageStateFromCookieHeader } from "@fluxgatellm/open-sse/utils/chatgptWebExecutorAdapter.ts";
 import { applyOperatorActivationIntent } from "@/lib/providers/operatorDisable";
 import { parseM365RefreshToken } from "@/lib/providers/m365RefreshToken";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getQuotaCacheState } from "@/domain/quotaCacheState";
 import { retireUnreportedQuotaWindows } from "@/domain/quotaSnapshotPersistence";
 
@@ -241,7 +241,7 @@ export async function PUT(request: Request, { params }: { params: Promise<{ id: 
             finalizeValidatedChatGptWebCodexSecrets,
             decodeChatGptWebCodexSecrets,
             encodeChatGptWebCodexSecrets,
-          } = await import("@omniroute/open-sse/services/chatgptWebCodexAdmin.ts");
+          } = await import("@fluxgatellm/open-sse/services/chatgptWebCodexAdmin.ts");
           const incomingSecrets = decodeChatGptWebCodexSecrets(apiKey);
           const existingSecrets = decodeChatGptWebCodexSecrets(existing.apiKey || "");
           const encoded = encodeChatGptWebCodexSecrets({

@@ -91,8 +91,8 @@ function lineOf(sf, node) {
 
 function specifierBase(spec, importerRel) {
   if (spec.startsWith(".")) return toPosix(path.join(path.dirname(importerRel), spec));
-  if (spec === "@omniroute/open-sse") return "open-sse";
-  if (spec.startsWith("@omniroute/open-sse/")) return "open-sse/" + spec.slice(20);
+  if (spec === "@fluxgatellm/open-sse") return "open-sse";
+  if (spec.startsWith("@fluxgatellm/open-sse/")) return "open-sse/" + spec.slice(20);
   if (spec.startsWith("@/")) return "src/" + spec.slice(2);
   return null;
 }

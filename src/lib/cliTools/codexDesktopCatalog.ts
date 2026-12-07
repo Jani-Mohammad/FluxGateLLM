@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import { getCliConfigPaths } from "@/shared/services/cliRuntime";
 import { buildCodexModelCatalog, readCatalogChatModels } from "./codexModelCatalog";
 

@@ -5,8 +5,8 @@ import { filterQuotaBurnMetrics, type QuotaBurnMetrics } from "@/domain/quotaBur
 import {
   isAntigravityQuotaProvider,
   selectAntigravityQuotaWindowNames,
-} from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
-import { getCodexQuotaWindowFilterForModel } from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+} from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
+import { getCodexQuotaWindowFilterForModel } from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 
 const DEFAULT_PLAN_WEIGHTS: Readonly<Record<string, number>> = Object.freeze({
   ultra: 4,

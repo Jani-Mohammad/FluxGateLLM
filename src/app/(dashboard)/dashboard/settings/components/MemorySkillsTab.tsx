@@ -2,9 +2,9 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { useTranslations } from "next-intl";
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
-import { Slider } from "@omniroute/ui-kit/slider";
-import { Switch } from "@omniroute/ui-kit/switch";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
+import { Switch } from "@fluxgatellm/ui-kit/switch";
 import { Button, Card, Input, Select } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import type { SkillsProvider } from "@/lib/skills/providerSettings";

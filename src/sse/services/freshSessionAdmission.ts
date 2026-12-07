@@ -1,9 +1,9 @@
 import type { ProviderConnectionView } from "@/lib/db/providers/lazyConnectionView";
 import { getSessionAffinityStore } from "@/lib/db/sessionAccountAffinity";
 import { resolveSessionAffinityConnection } from "@/lib/db/sessionAffinity/accountIdentity";
-import { isAccountSemaphoreFull } from "@omniroute/open-sse/services/accountSemaphore.ts";
-import { isRateLimitEnabled } from "@omniroute/open-sse/services/rateLimitManager/protectionState";
-import { resolveAccountSemaphoreMaxConcurrency } from "@omniroute/open-sse/handlers/chatCore/executorHelpers.ts";
+import { isAccountSemaphoreFull } from "@fluxgatellm/open-sse/services/accountSemaphore.ts";
+import { isRateLimitEnabled } from "@fluxgatellm/open-sse/services/rateLimitManager/protectionState";
+import { resolveAccountSemaphoreMaxConcurrency } from "@fluxgatellm/open-sse/handlers/chatCore/executorHelpers.ts";
 import { buildConnectionConcurrencyFields } from "./connectionConcurrencyFields";
 
 type AdmissionOptions = {

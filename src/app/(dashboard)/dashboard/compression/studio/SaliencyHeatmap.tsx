@@ -1,5 +1,5 @@
 "use client";
-import type { CompressionHeatmap } from "@omniroute/open-sse/services/compression/diffHelper";
+import type { CompressionHeatmap } from "@fluxgatellm/open-sse/services/compression/diffHelper";
 
 /**
  * Maps a saliency score (0–1) onto the kit's diverging ramp, which stays apart for colour-blind

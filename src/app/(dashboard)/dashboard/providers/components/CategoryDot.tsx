@@ -1,4 +1,4 @@
-import { LegendMarker } from "@omniroute/ui-kit/legend-marker";
+import { LegendMarker } from "@fluxgatellm/ui-kit/legend-marker";
 import { cn } from "@/shared/utils";
 import { CATEGORICAL_LEGEND_SHAPES, type CategoricalSlot } from "@/shared/utils/categoricalPalette";
 import { providerCategorySlot } from "../providerCategoryPalette";

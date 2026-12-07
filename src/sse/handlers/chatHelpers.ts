@@ -1,4 +1,4 @@
-import { inheritLocalProcessPressureResponse } from "@omniroute/open-sse/utils/localPressureResponse.ts";
+import { inheritLocalProcessPressureResponse } from "@fluxgatellm/open-sse/utils/localPressureResponse.ts";
 import { credentialCooldownResponse } from "./credentialCooldownResponse";
 import {
   getModelInfo,
@@ -15,35 +15,35 @@ import {
   buildExhaustionOptions,
 } from "../services/auth";
 import { maybeReactivateAfterExplicitProbe } from "../services/explicitInactiveProbe";
-import { connectionHasExtraKeys } from "@omniroute/open-sse/services/apiKeyRotator.ts";
-import { clearRequestRejectedStreak } from "@omniroute/open-sse/services/requestRejectedStreak.ts";
-import { clearAntigravityVerificationUrl } from "@omniroute/open-sse/handlers/chatCore/antigravityVerificationState.ts";
+import { connectionHasExtraKeys } from "@fluxgatellm/open-sse/services/apiKeyRotator.ts";
+import { clearRequestRejectedStreak } from "@fluxgatellm/open-sse/services/requestRejectedStreak.ts";
+import { clearAntigravityVerificationUrl } from "@fluxgatellm/open-sse/handlers/chatCore/antigravityVerificationState.ts";
 import {
   createBuiltinAutoCombo,
   isBuiltInAutoRoute,
   prepareBuiltinAutoComboInputs,
-} from "@omniroute/open-sse/services/autoCombo/builtinCatalog.ts";
+} from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog.ts";
 import * as log from "../utils/logger";
 import { updateProviderCredentials } from "../services/tokenRefresh";
-import { detectFormatFromEndpoint } from "@omniroute/open-sse/services/provider.ts";
-import { parseModelServiceTier } from "@omniroute/open-sse/utils/modelServiceTier.ts";
-import { resolveChatCoreTargetFormat } from "@omniroute/open-sse/handlers/chatCore/targetFormat.ts";
-import { handleChatCore } from "@omniroute/open-sse/handlers/chatCore.ts";
+import { detectFormatFromEndpoint } from "@fluxgatellm/open-sse/services/provider.ts";
+import { parseModelServiceTier } from "@fluxgatellm/open-sse/utils/modelServiceTier.ts";
+import { resolveChatCoreTargetFormat } from "@fluxgatellm/open-sse/handlers/chatCore/targetFormat.ts";
+import { handleChatCore } from "@fluxgatellm/open-sse/handlers/chatCore.ts";
 import {
   checkResourcePressureGuard,
   type ResourcePressureGuardResult,
-} from "@omniroute/open-sse/utils/resourcePressure.ts";
+} from "@fluxgatellm/open-sse/utils/resourcePressure.ts";
 import {
   errorResponse,
   providerCircuitOpenResponse,
   unavailableResponse,
-} from "@omniroute/open-sse/utils/error.ts";
-import { inheritTrustedLocalRateLimitResponse } from "@omniroute/open-sse/services/rateLimitManager/errors.ts";
+} from "@fluxgatellm/open-sse/utils/error.ts";
+import { inheritTrustedLocalRateLimitResponse } from "@fluxgatellm/open-sse/services/rateLimitManager/errors.ts";
 import { isRequestScopedUpstreamFailure } from "./comboFailureLogging";
 import { isCodexNativeResponsesRequest } from "./requestShapeGuards";
 import { resolveClaudeCodeAutoCombo } from "./claudeCodeAuto";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { isReservedComboName } from "@/lib/combos/autoNames";
 import { resolveStoredAutoCombo } from "@/lib/combos/storedAutoCombo";
 import {
@@ -58,7 +58,7 @@ import {
   runWithTlsTracking,
   isTlsFingerprintActive,
   type AppliedProxySink,
-} from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import { resolveProxyForConnection } from "@/lib/db/settings";
 import { hasBlockingProxyAssignment } from "@/lib/db/proxies";
 import {
@@ -81,8 +81,8 @@ import { noteProxyOutcome } from "./proxyOutcomeMemory";
 import { logProxyJournal } from "./proxyJournal";
 import type { AttemptJournalEntry } from "./proxyJournal";
 import { logTranslationEvent } from "../../lib/translatorEvents";
-import { getRuntimeProviderProfile } from "@omniroute/open-sse/services/accountFallback.ts";
-import { recordConnectionOutcome } from "@omniroute/open-sse/services/connectionLatencyTracker.ts";
+import { getRuntimeProviderProfile } from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { recordConnectionOutcome } from "@fluxgatellm/open-sse/services/connectionLatencyTracker.ts";
 import { describeConnectionRestriction } from "../services/credentialSelectionDiagnostics.ts";
 
 // #14960: circuit-open 503 that also names the breaker's classified failure kind.

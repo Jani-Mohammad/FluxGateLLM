@@ -9,7 +9,7 @@ import {
 } from "@/shared/constants/modelCompat";
 import { isForbiddenUpstreamHeaderName } from "@/shared/constants/upstreamHeaders";
 import { isHiddenForModality } from "@/shared/utils/modelVisibility";
-import type { ModelRequestDefaults } from "@omniroute/open-sse/config/modelRequestDefaults";
+import type { ModelRequestDefaults } from "@fluxgatellm/open-sse/config/modelRequestDefaults";
 import { getKeyValue } from "./shared";
 import { finishModelCatalogWriteWithBackup } from "./modelCatalogWriteSignals";
 

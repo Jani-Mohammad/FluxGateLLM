@@ -1,4 +1,4 @@
-import { isWordPressLoggedInKey } from "@omniroute/open-sse/utils/wordpressSessionKey.ts";
+import { isWordPressLoggedInKey } from "@fluxgatellm/open-sse/utils/wordpressSessionKey.ts";
 
 /**
  * Declared providerSpecificData fields that contain credentials and must use the

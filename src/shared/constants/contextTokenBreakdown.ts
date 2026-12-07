@@ -1,9 +1,9 @@
-import type { ContextTokenCounts } from "@omniroute/open-sse/config/contextTokenCategories.ts";
+import type { ContextTokenCounts } from "@fluxgatellm/open-sse/config/contextTokenCategories.ts";
 
 export {
   CONTEXT_TOKEN_CATEGORIES,
   type ContextTokenCounts,
-} from "@omniroute/open-sse/config/contextTokenCategories.ts";
+} from "@fluxgatellm/open-sse/config/contextTokenCategories.ts";
 
 export const CONTEXT_TOKEN_WINDOWS = ["session", "day", "week"] as const;
 

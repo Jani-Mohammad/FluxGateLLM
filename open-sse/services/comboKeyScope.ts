@@ -9,9 +9,9 @@
  * per-target `isTargetAllowed` gate. `src/sse/services/keyConnectionScope.ts`
  * builds those values and re-exports this module for the app callers.
  */
-import { errorResponse, unavailableResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { allowlistPermitsSyntheticNoAuth } from "@omniroute/open-sse/services/autoCombo/resilienceCandidateFilter.ts";
+import { errorResponse, unavailableResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { allowlistPermitsSyntheticNoAuth } from "@fluxgatellm/open-sse/services/autoCombo/resilienceCandidateFilter.ts";
 
 type KeyScopeBlockedCredentials = { blockedByKeyPolicy: true; blockedCount?: number };
 

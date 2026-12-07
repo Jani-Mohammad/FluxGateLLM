@@ -14,7 +14,7 @@ import { APP_CONFIG } from "@/shared/constants/config";
 import { AI_PROVIDERS } from "@/shared/constants/providers";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 
 /**
  * GET /api/monitoring/health — System health overview
@@ -267,14 +267,14 @@ async function rebuildHealthPayload(generation: number): Promise<unknown> {
     connectionsResult,
   ] = await Promise.allSettled([
     import("@/shared/utils/circuitBreaker"),
-    import("@omniroute/open-sse/services/rateLimitManager"),
-    import("@omniroute/open-sse/services/accountFallback"),
-    import("@omniroute/open-sse/services/requestDedup.ts"),
-    import("@omniroute/open-sse/services/quotaMonitor.ts"),
-    import("@omniroute/open-sse/services/sessionManager.ts"),
+    import("@fluxgatellm/open-sse/services/rateLimitManager"),
+    import("@fluxgatellm/open-sse/services/accountFallback"),
+    import("@fluxgatellm/open-sse/services/requestDedup.ts"),
+    import("@fluxgatellm/open-sse/services/quotaMonitor.ts"),
+    import("@fluxgatellm/open-sse/services/sessionManager.ts"),
     import("@/lib/credentialHealth/cache"),
     import("@/lib/localHealthCheck"),
-    import("@omniroute/open-sse/services/admission/runtime.ts"),
+    import("@fluxgatellm/open-sse/services/admission/runtime.ts"),
     import("@/shared/middleware/chatBodyAdmission"),
     getCachedSettings(),
     getProviderConnections(),

@@ -1,7 +1,7 @@
 "use client";
 
 import { Suspense, useEffect, useInsertionEffect, useState } from "react";
-import { Sidebar as KitSidebar, SidebarInset, SidebarProvider } from "@omniroute/ui-kit/sidebar";
+import { Sidebar as KitSidebar, SidebarInset, SidebarProvider } from "@fluxgatellm/ui-kit/sidebar";
 import Sidebar, { useSidebarSide } from "../Sidebar";
 import Header from "../Header";
 import NotificationToast from "../NotificationToast";

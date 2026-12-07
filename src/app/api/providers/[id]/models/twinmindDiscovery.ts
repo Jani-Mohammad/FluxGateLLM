@@ -4,9 +4,9 @@ import {
   TWINMIND_FALLBACK_MODELS,
   discoverTwinmindModels,
   type TwinmindCatalogModel,
-} from "@omniroute/open-sse/services/twinmindModels.ts";
-import { ensureTwinmindAccessToken } from "@omniroute/open-sse/services/twinmindAuth.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/services/twinmindModels.ts";
+import { ensureTwinmindAccessToken } from "@fluxgatellm/open-sse/services/twinmindAuth.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { toDiscoveryFailure, type DiscoveryFailure } from "@/shared/discovery/degradedCause";
 
 interface DiscoveryWarnings {

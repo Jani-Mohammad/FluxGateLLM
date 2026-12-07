@@ -21,7 +21,7 @@ import ts from "typescript";
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const SCAN_DIRS = ["src/app", "src/shared/components"];
-const KIT_TABLE_MODULE = "@omniroute/ui-kit/table";
+const KIT_TABLE_MODULE = "@fluxgatellm/ui-kit/table";
 const NAMING_PROPS = ["scrollLabel", "aria-label", "aria-labelledby"];
 
 function listTsx(dir: string, out: string[] = []): string[] {
@@ -195,7 +195,7 @@ test("the guard tells a named table from an unnamed one", () => {
       return file;
     };
     const bad = write("Bad.tsx", [
-      `import { Table, TableCaption } from "@omniroute/ui-kit/table";`,
+      `import { Table, TableCaption } from "@fluxgatellm/ui-kit/table";`,
       `export const A = () => <Table />;`,
       `export const B = () => <Table scrollbarLabel={t("logs")}><tbody /></Table>;`,
       `export const C = () => <Table scrollLabel="" />;`,
@@ -204,11 +204,11 @@ test("the guard tells a named table from an unnamed one", () => {
       `export const F = () => <Table><tbody><tr><td><Table><TableCaption>inner</TableCaption></Table></td></tr></tbody></Table>;`,
     ]);
     const aliased = write("Aliased.tsx", [
-      `import { Table as KitTable } from "@omniroute/ui-kit/table";`,
+      `import { Table as KitTable } from "@fluxgatellm/ui-kit/table";`,
       `export const G = () => <KitTable className="text-xs" />;`,
     ]);
     const good = write("Good.tsx", [
-      `import { Table, TableCaption } from "@omniroute/ui-kit/table";`,
+      `import { Table, TableCaption } from "@fluxgatellm/ui-kit/table";`,
       `export const H = () => <Table scrollLabel={t("logs")} />;`,
       `export const I = () => <Table aria-label="Logs"><tbody /></Table>;`,
       `export const J = () => <Table aria-labelledby={headingId} />;`,
@@ -253,14 +253,14 @@ test("the scrollbar guard only asks for a label where the kit draws the scrollba
       return file;
     };
     const bad = write("Bad.tsx", [
-      `import { Table } from "@omniroute/ui-kit/table";`,
+      `import { Table } from "@fluxgatellm/ui-kit/table";`,
       `export const A = () => <Table scrollLabel={t("logs")} />;`,
       `export const B = () => <Table scrollbarLabel="" className="text-sm" />;`,
       `export const C = () => <Table persistentScrollbars maxHeight="20rem" />;`,
       `export const D = () => <Table persistentScrollbars={wide} maxHeight="20rem" />;`,
     ]);
     const good = write("Good.tsx", [
-      `import { Table } from "@omniroute/ui-kit/table";`,
+      `import { Table } from "@fluxgatellm/ui-kit/table";`,
       `export const E = () => <Table scrollbarLabel={t("logs")} />;`,
       `export const F = () => <Table persistentScrollbars={false} />;`,
       `export const G = () => <Table maxHeight="20rem" scrollLabel={t("logs")} />;`,

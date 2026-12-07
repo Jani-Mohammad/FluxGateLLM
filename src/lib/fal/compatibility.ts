@@ -1,7 +1,7 @@
 import {
   prepareFalCompatibility as prepareFalInput,
   type PrepareFalInput,
-} from "@omniroute/open-sse/handlers/fal/compatibility";
+} from "@fluxgatellm/open-sse/handlers/fal/compatibility";
 import { getFalDefinition, saveFalDefinition } from "@/lib/db/fal";
 import { isFalNativeEnabled } from "@/shared/utils/featureFlags";
 

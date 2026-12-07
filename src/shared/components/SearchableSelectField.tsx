@@ -11,10 +11,10 @@ import {
 } from "react";
 import { useTranslations } from "next-intl";
 import { ChevronDown, Search, X } from "lucide-react";
-import { Button } from "@omniroute/ui-kit/button";
-import { Field } from "@omniroute/ui-kit/field";
-import { Input } from "@omniroute/ui-kit/input";
-import { Popover, PopoverContent, PopoverTrigger } from "@omniroute/ui-kit/popover";
+import { Button } from "@fluxgatellm/ui-kit/button";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { Input } from "@fluxgatellm/ui-kit/input";
+import { Popover, PopoverContent, PopoverTrigger } from "@fluxgatellm/ui-kit/popover";
 import { cn } from "@/shared/utils/cn";
 import {
   filterEntityOptions,

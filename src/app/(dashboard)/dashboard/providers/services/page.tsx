@@ -2,8 +2,8 @@
 
 import { useSearchParams, useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 import Icon from "@/shared/components/Icon";
 import { ServiceLocalOnlyGate } from "./components/ServiceLocalOnlyGate";
 import { CliproxyServiceTab } from "./tabs/CliproxyServiceTab";

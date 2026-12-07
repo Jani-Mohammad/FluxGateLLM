@@ -9,7 +9,7 @@ import {
   proxyEgressKey,
   noteProxyRecovered,
   noteProxyRefusal,
-} from "@omniroute/open-sse/utils/proxyRefusalMemory.ts";
+} from "@fluxgatellm/open-sse/utils/proxyRefusalMemory.ts";
 import { isRoutableEgressAddress } from "@/shared/network/egressAddress";
 import {
   isOperatorEgressEnabled,

@@ -112,7 +112,7 @@ describe("profile badge grid", () => {
   it("leaves no raw <button> tile with a kit-exception in the page source", () => {
     const src = fs.readFileSync(PAGE, "utf8");
     expect(src).not.toMatch(/kit-exception: Multi-line badge tile/);
-    expect(src).toMatch(/from "@omniroute\/ui-kit\/tile"/);
+    expect(src).toMatch(/from "@fluxgatellm\/ui-kit\/tile"/);
   });
 });
 

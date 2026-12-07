@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { groqProvider } from "@omniroute/open-sse/config/providers/registry/groq/index.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { groqProvider } from "@fluxgatellm/open-sse/config/providers/registry/groq/index.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { supportsReasoning } from "../../src/lib/modelCapabilities.ts";
 
 // Groq shut these ids down for free/developer-tier keys (https://console.groq.com/docs/deprecations):

@@ -1,13 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { Popover, PopoverContent, PopoverTrigger } from "@omniroute/ui-kit/popover";
+import { Popover, PopoverContent, PopoverTrigger } from "@fluxgatellm/ui-kit/popover";
 import {
   COMBO_SCHEDULE_DAYS,
   MAX_COMBO_SCHEDULE_WINDOWS,
   comboTargetScheduleSchema,
   type ComboTargetSchedule,
-} from "@omniroute/open-sse/services/combo/targetSchedule";
+} from "@fluxgatellm/open-sse/services/combo/targetSchedule";
 import Button from "@/shared/components/Button";
 import Checkbox from "@/shared/components/Checkbox";
 import Icon from "@/shared/components/Icon";

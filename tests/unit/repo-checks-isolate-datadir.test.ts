@@ -277,7 +277,7 @@ function findStaticAppImports(source: string, filePath: string): string[] {
       specifier.startsWith("bin/") ||
       specifier.startsWith("electron/") ||
       specifier.startsWith("@/") ||
-      specifier.startsWith("@omniroute/")
+      specifier.startsWith("@fluxgatellm/")
     ) {
       hits.push(`${filePath}: ${specifier}`);
       return;

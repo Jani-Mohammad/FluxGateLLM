@@ -1,13 +1,13 @@
-import { FalClient, FalError } from "@omniroute/open-sse/handlers/fal/client";
+import { FalClient, FalError } from "@fluxgatellm/open-sse/handlers/fal/client";
 import {
   falCapabilities,
   compileFalInput,
   falRecord,
-} from "@omniroute/open-sse/handlers/fal/schema";
+} from "@fluxgatellm/open-sse/handlers/fal/schema";
 import { getFalDefinition, saveFalDefinition, findFalReservation } from "@/lib/db/fal";
-import type { FalRecord } from "@omniroute/open-sse/handlers/fal/schema";
+import type { FalRecord } from "@fluxgatellm/open-sse/handlers/fal/schema";
 import { resolveProxyForConnection } from "@/lib/db/settings";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch";
 import { getProviderCredentialsWithQuotaPreflight } from "@/sse/services/auth";
 import {
   enforceApiKeyPolicyWithScope,
@@ -15,9 +15,9 @@ import {
 } from "@/app/api/v1/_shared/keyScopedRoute";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
 import { getProviderConnectionById } from "@/lib/db/providers";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
-import { proxyConfigToUrl, isRelayType } from "@omniroute/open-sse/utils/proxyDispatcher";
-import { resolveEnvProxyUrl } from "@omniroute/open-sse/utils/proxyEnv";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
+import { proxyConfigToUrl, isRelayType } from "@fluxgatellm/open-sse/utils/proxyDispatcher";
+import { resolveEnvProxyUrl } from "@fluxgatellm/open-sse/utils/proxyEnv";
 
 export async function falContext(
   request: Request,

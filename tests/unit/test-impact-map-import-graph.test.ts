@@ -42,7 +42,7 @@ function graphFixture() {
     "src/lib/a.ts": 'import { core } from "@/lib/core";\nexport const a = core;\n',
     "open-sse/x/index.ts": 'export const x = await import("../../src/lib/a");\n',
     "tests/unit/a.test.ts": 'import { a } from "../../src/lib/a";\nimport "./missing";\n',
-    "tests/unit/x.test.ts": 'import { x } from "@omniroute/open-sse/x";\n',
+    "tests/unit/x.test.ts": 'import { x } from "@fluxgatellm/open-sse/x";\n',
     "tests/unit/plain.test.ts": 'import assert from "node:assert";\n',
   });
 }

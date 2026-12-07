@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useFormatter, useTranslations } from "next-intl";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 
 import Card from "@/shared/components/Card";
 import SegmentedControl from "@/shared/components/SegmentedControl";

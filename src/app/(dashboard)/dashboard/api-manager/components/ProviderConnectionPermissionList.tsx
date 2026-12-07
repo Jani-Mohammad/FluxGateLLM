@@ -2,7 +2,7 @@
 
 import { memo, useCallback, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Checkbox } from "@omniroute/ui-kit/checkbox";
+import { Checkbox } from "@fluxgatellm/ui-kit/checkbox";
 import { getProviderDisplayName } from "@/lib/display/names";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";

@@ -1,8 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { SortableTableHead } from "@omniroute/ui-kit/data-table-shell";
-import { ModelIdentity } from "@omniroute/ui-kit/model-identity";
+import { SortableTableHead } from "@fluxgatellm/ui-kit/data-table-shell";
+import { ModelIdentity } from "@fluxgatellm/ui-kit/model-identity";
 import {
   Table,
   TableBody,
@@ -10,7 +10,7 @@ import {
   TableCell,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import ProviderIcon from "@/shared/components/ProviderIcon";
 import { Badge, Button, Icon } from "@/shared/components";
 import CatalogTestBadge from "./CatalogTestBadge";

@@ -13,8 +13,8 @@ import {
 } from "../../../../../../open-sse/services/compression/outputStyles/catalog.ts";
 import { buildOutputStylesInstruction } from "../../../../../../open-sse/services/compression/outputStyles/apply.ts";
 import { ComboCompressionModeSelect } from "@/shared/components/compression/ComboCompressionModeSelect";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { PageHeader, SectionHeader } from "@omniroute/ui-kit/page-header";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { PageHeader, SectionHeader } from "@fluxgatellm/ui-kit/page-header";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

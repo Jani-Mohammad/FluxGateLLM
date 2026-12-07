@@ -3,21 +3,21 @@ import {
   isQwenworkProvider,
   QWENWORK_ACCOUNT_PATH,
   qwenworkOrigin,
-} from "@omniroute/open-sse/services/qwenwork.ts";
+} from "@fluxgatellm/open-sse/services/qwenwork.ts";
 import { buildGitLabOAuthEndpoints, resolveGitLabOAuthBaseUrl } from "@/lib/oauth/gitlab";
-import { ANTIGRAVITY_RUNTIME_BASE_URLS } from "@omniroute/open-sse/config/antigravityUpstream.ts";
-import { getAntigravityContentHeaders } from "@omniroute/open-sse/services/antigravityHeaders.ts";
-import { getAntigravityClientProfile } from "@omniroute/open-sse/services/antigravityClientProfile.ts";
+import { ANTIGRAVITY_RUNTIME_BASE_URLS } from "@fluxgatellm/open-sse/config/antigravityUpstream.ts";
+import { getAntigravityContentHeaders } from "@fluxgatellm/open-sse/services/antigravityHeaders.ts";
+import { getAntigravityClientProfile } from "@fluxgatellm/open-sse/services/antigravityClientProfile.ts";
 import {
   generateAntigravityRequestId,
   getAntigravityEnvelopeUserAgent,
-} from "@omniroute/open-sse/services/antigravityIdentity.ts";
+} from "@fluxgatellm/open-sse/services/antigravityIdentity.ts";
 import {
   ensureAntigravityProjectAssigned,
   ANTIGRAVITY_REQUIRES_MANUAL_PROJECT,
-} from "@omniroute/open-sse/services/antigravityProjectBootstrap.ts";
-import { recordAntigravityVerificationUrl } from "@omniroute/open-sse/handlers/chatCore/antigravityVerificationState.ts";
-import { isGeoBlockedError } from "@omniroute/open-sse/services/errorClassifier.ts";
+} from "@fluxgatellm/open-sse/services/antigravityProjectBootstrap.ts";
+import { recordAntigravityVerificationUrl } from "@fluxgatellm/open-sse/handlers/chatCore/antigravityVerificationState.ts";
+import { isGeoBlockedError } from "@fluxgatellm/open-sse/services/errorClassifier.ts";
 
 // Real model-surface probe for antigravity/agy. The previous probe only hit the
 // OAuth userinfo endpoint, which is NOT geo-restricted — so "Test Connection"

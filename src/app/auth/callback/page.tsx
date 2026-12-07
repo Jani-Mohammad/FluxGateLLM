@@ -15,7 +15,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import CallbackPage from "@/app/callback/page";
 import { chatGptCallbackLink } from "@/shared/utils/chatgptCallback";
 

@@ -1,6 +1,6 @@
 /**
  * Characterization — src/lib/webhookDispatcher.ts + src/lib/webhooks/ (rail 3.8.55,
- * pre-v4 extraction to @omniroute/mod-*).
+ * pre-v4 extraction to @fluxgatellm/mod-*).
  *
  * Pins the PUBLIC surface and the observable delivery behaviour (payload, HMAC signature,
  * retries, per-kind routing, delivery bookkeeping) as it is today, against a real HTTP server

@@ -6,7 +6,7 @@ import {
   isAllRateLimitedCredentials,
   rateLimitedProviderResponse,
 } from "@/app/api/v1/_shared/rateLimit";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { CORS_HEADERS, handleCorsOptions } from "@/shared/utils/cors";
 import type { ApiKeyPolicyResult } from "@/shared/utils/apiKeyPolicy";
 import { enforceApiKeyPolicyWithScope } from "./keyScopedRoute";

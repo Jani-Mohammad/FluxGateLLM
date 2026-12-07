@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { FORMATS } from "@omniroute/open-sse/translator/formats.ts";
+import { FORMATS } from "@fluxgatellm/open-sse/translator/formats.ts";
 import {
   ACCOUNT_FALLBACK_STRATEGY_VALUES,
   ROUTING_STRATEGY_VALUES,

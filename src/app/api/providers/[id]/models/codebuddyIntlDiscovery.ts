@@ -1,4 +1,4 @@
-import { discoverCodeBuddyIntlModels } from "@omniroute/open-sse/services/codebuddyIntlCatalog.ts";
+import { discoverCodeBuddyIntlModels } from "@fluxgatellm/open-sse/services/codebuddyIntlCatalog.ts";
 import { getModelsByProviderId } from "@/shared/constants/models";
 import { SAFE_OUTBOUND_FETCH_PRESETS, safeOutboundFetch } from "@/shared/network/safeOutboundFetch";
 import { getProviderOutboundGuard } from "@/shared/network/outboundUrlGuardPolicy";

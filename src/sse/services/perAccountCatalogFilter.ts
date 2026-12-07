@@ -1,5 +1,5 @@
 import { isModelAdvertisedByConnection } from "@/domain/connectionModelRules";
-import { resolveAntigravityModelId } from "@omniroute/open-sse/config/antigravityModelAliases.ts";
+import { resolveAntigravityModelId } from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
 
 /**
  * Hosted providers whose model entitlement differs PER ACCOUNT (plan/tier), so the

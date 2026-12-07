@@ -5,7 +5,7 @@
  */
 
 import crypto from "crypto";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 /**
  * Transfer tokens from one API key to another.

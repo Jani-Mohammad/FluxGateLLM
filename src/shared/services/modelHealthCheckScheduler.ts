@@ -48,7 +48,7 @@ import {
   isHiddenByHealthCheck,
   markHiddenByHealthCheck,
 } from "@/lib/db/modelHealthAutoHidden";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 export const MODEL_HEALTH_CHECK_DEFAULT_INTERVAL_MS = 12 * 60 * 60 * 1000; // 12 hours
 /** Start after model sync's first pass (90s) so the catalog is fresh. */

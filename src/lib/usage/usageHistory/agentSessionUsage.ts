@@ -8,7 +8,7 @@ import { resolveProviderId } from "@/shared/constants/providers";
 import {
   hasAgentIdentity,
   type AgentContext,
-} from "@omniroute/open-sse/handlers/chatCore/agentContext.ts";
+} from "@fluxgatellm/open-sse/handlers/chatCore/agentContext.ts";
 import {
   recordAgentSessionUsage,
   type AgentSessionTokens,

@@ -1,6 +1,6 @@
 "use client";
 
-import { Disclosure, DisclosureContent, DisclosureTrigger } from "@omniroute/ui-kit/disclosure";
+import { Disclosure, DisclosureContent, DisclosureTrigger } from "@fluxgatellm/ui-kit/disclosure";
 /**
  * Faro chat with voice (Conductor PRD RF4). Text: input → /api/conductor/ask
  * (server-side proxy — the hub credential never reaches the browser). When the

@@ -13,7 +13,7 @@ import {
   evaluateGitHubCreditLimit,
   readGitHubCreditLimit,
   type GitHubCreditLimitDecision,
-} from "@omniroute/open-sse/services/githubCreditLimit.ts";
+} from "@fluxgatellm/open-sse/services/githubCreditLimit.ts";
 
 const NOT_BLOCKED: GitHubCreditLimitDecision = { blocked: false, reason: null, resetAt: null };
 

@@ -51,7 +51,7 @@ test("G-03: a utils/error import does NOT exempt an unrelated raw leak in the sa
 });
 
 test("G-03: same blind spot via the workspace alias import", () => {
-  const src = `import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+  const src = `import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
   export function a(err: Error) { return buildErrorBody(502, sanitize(err)); }
   export function b(err: Error) {
     return new Response(JSON.stringify({ error: { message: err.stack } }));
@@ -62,7 +62,7 @@ test("G-03: same blind spot via the workspace alias import", () => {
 test("G-03: the import used by a LATER function does not launder an EARLIER raw sink", () => {
   // Order matters for the temptation: the sanitized call sits after the leak, so
   // a reviewer scanning top-down sees "sanitizeErrorMessage" and waves it through.
-  const src = `import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+  const src = `import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
   export function leaky(err: Error) {
     return { error: { message: err.message } };
   }
@@ -119,7 +119,7 @@ test("G-03: a file whose every error path is sanitized stays clean", () => {
 test("G-03: an unrelated utils/error import alongside a clean static message stays clean", () => {
   // Guards against over-correction: removing the file-level skip must not start
   // flagging every file in the repo that merely imports the helper.
-  const src = `import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+  const src = `import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
   export function build() {
     return new Response(JSON.stringify({ error: { message: "Upstream unavailable" } }));
   }`;

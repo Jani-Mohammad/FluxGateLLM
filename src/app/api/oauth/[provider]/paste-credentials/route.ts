@@ -5,7 +5,7 @@ import { parsePastedCredentials } from "@/lib/oauth/pasteCredentials";
 import { oauthPasteCredentialsSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 /**
  * POST /api/oauth/[provider]/paste-credentials

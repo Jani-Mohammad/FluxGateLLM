@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import { useTranslations } from "next-intl";
 import { expect, it } from "vitest";
 
-import { formatTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog";
+import { formatTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 import {
   FreeTierHeadline,
   getFreeTierHeadlineLabels,

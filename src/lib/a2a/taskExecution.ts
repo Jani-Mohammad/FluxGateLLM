@@ -2,8 +2,8 @@ import type { A2ATask, TaskArtifact } from "./taskManager";
 import type { A2ACallerContext } from "./selfLoopAuth";
 import { appendA2ATaskEvent } from "@/lib/db/a2aTasks";
 import { memoryManager } from "@/lib/memory/manager";
-import { logger } from "@omniroute/open-sse/utils/logger";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 const log = logger("A2A_TASKS");
 

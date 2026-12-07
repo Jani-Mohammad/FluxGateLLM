@@ -1,6 +1,6 @@
 "use client";
 
-import { TooltipProvider } from "@omniroute/ui-kit/tooltip";
+import { TooltipProvider } from "@fluxgatellm/ui-kit/tooltip";
 import DashboardShell from "./DashboardShell";
 import KitLabelsProvider from "./KitLabelsProvider";
 

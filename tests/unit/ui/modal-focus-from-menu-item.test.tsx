@@ -7,7 +7,7 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "@omniroute/ui-kit/dropdown-menu";
+} from "@fluxgatellm/ui-kit/dropdown-menu";
 
 vi.mock("next-intl", () => ({
   useTranslations: () => (key: string) => key,

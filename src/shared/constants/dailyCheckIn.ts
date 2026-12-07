@@ -1,4 +1,4 @@
-import type { DailyCheckInOutcome } from "@omniroute/open-sse/services/usage/dailyCheckIn";
+import type { DailyCheckInOutcome } from "@fluxgatellm/open-sse/services/usage/dailyCheckIn";
 
 export const DAILY_CHECK_IN_PROVIDERS = ["codebuddy-cn", "qoder"] as const;
 

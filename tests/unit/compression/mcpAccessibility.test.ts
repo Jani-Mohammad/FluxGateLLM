@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import {
   smartFilterText,
   MCP_TEXT_TRUNCATION_HINT,
-} from "@omniroute/open-sse/services/compression/engines/mcpAccessibility/index.ts";
-import { DEFAULT_MCP_ACCESSIBILITY_CONFIG } from "@omniroute/open-sse/services/compression/engines/mcpAccessibility/constants.ts";
+} from "@fluxgatellm/open-sse/services/compression/engines/mcpAccessibility/index.ts";
+import { DEFAULT_MCP_ACCESSIBILITY_CONFIG } from "@fluxgatellm/open-sse/services/compression/engines/mcpAccessibility/constants.ts";
 
 test("collapses ≥30 sibling buttons into head + summary + tail", () => {
   const lines = [];

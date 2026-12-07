@@ -6,7 +6,7 @@
  */
 
 import type { A2ATask } from "./taskManager";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 export interface SSEChunkEvent {
   jsonrpc: "2.0";

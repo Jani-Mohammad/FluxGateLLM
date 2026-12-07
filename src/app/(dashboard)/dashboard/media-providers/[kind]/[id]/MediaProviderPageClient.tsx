@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { SectionHeader } from "@omniroute/ui-kit/page-header";
+import { SectionHeader } from "@fluxgatellm/ui-kit/page-header";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import EmptyState from "@/shared/components/EmptyState";
@@ -14,7 +14,7 @@ import {
   isMediaServiceEnabled,
   type ConnectionMediaKind,
 } from "@/shared/constants/serviceKinds";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import MediaProviderHeader from "../../components/MediaProviderHeader";
 import MediaProviderKindNav from "../../components/MediaProviderKindNav";
 import type { MediaKind } from "../../components/mediaKinds";

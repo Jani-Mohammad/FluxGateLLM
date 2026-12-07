@@ -1,7 +1,7 @@
 import {
   fetchCodexWorkspaceInfo,
   type CodexWorkspaceInfo,
-} from "@omniroute/open-sse/services/usage/codexWorkspace.ts";
+} from "@fluxgatellm/open-sse/services/usage/codexWorkspace.ts";
 
 // Workspace names and seats change rarely; one lookup a week per connection.
 export const CODEX_WORKSPACE_INFO_TTL_MS = 7 * 24 * 60 * 60 * 1000;

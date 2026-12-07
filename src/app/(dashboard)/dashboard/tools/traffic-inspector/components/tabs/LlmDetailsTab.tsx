@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Table, TableBody, TableCell, TableRow } from "@omniroute/ui-kit/table";
+import { Table, TableBody, TableCell, TableRow } from "@fluxgatellm/ui-kit/table";
 import type { InterceptedRequest } from "@/mitm/inspector/types";
 import { extractLlmMetadata } from "@/mitm/inspector/llmMetadataExtractor";
 import { TokenBadge } from "../shared/TokenBadge";

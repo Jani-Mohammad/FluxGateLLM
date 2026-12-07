@@ -1,4 +1,4 @@
-import { handleSearch, SearchBaseUrlOverrideError } from "@omniroute/open-sse/handlers/search.ts";
+import { handleSearch, SearchBaseUrlOverrideError } from "@fluxgatellm/open-sse/handlers/search.ts";
 import {
   getProviderCredentialsWithQuotaPreflight,
   extractApiKey,
@@ -15,9 +15,9 @@ import {
   getSearchCredentialFallbacks,
   autoSearchCandidates,
   admitsAutoCandidate,
-} from "@omniroute/open-sse/config/searchRegistry.ts";
-import { buildErrorBody, errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/config/searchRegistry.ts";
+import { buildErrorBody, errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
@@ -32,12 +32,12 @@ import {
   isValidationFailure,
   validateBody,
 } from "@/shared/validation/helpers";
-import { recordSearchUsageCost } from "@omniroute/open-sse/handlers/search/reportedCost.ts";
+import { recordSearchUsageCost } from "@fluxgatellm/open-sse/handlers/search/reportedCost.ts";
 import {
   computeCacheKey,
   getOrCoalesce,
   SEARCH_CACHE_DEFAULT_TTL_MS,
-} from "@omniroute/open-sse/services/searchCache.ts";
+} from "@fluxgatellm/open-sse/services/searchCache.ts";
 import {
   isAllRateLimitedCredentials,
   rateLimitedProviderResponse,
@@ -52,9 +52,9 @@ import { recordSpecialtyRequestUsage } from "@/lib/usage/specialtyRequestAccount
 import type { z } from "zod";
 import type { ApiKeyPolicyResult } from "@/shared/utils/apiKeyPolicy";
 import { runWebEndpointCombo } from "@/lib/combos/webEndpointCombo";
-import { isModelLocked } from "@omniroute/open-sse/services/accountFallback.ts";
+import { isModelLocked } from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import { orderAutoSearchFallbacks } from "@/lib/search/codexSearchAutoFallback";
-import { searchKeyLockModel } from "@omniroute/open-sse/handlers/search/borrowedKeyLock.ts";
+import { searchKeyLockModel } from "@fluxgatellm/open-sse/handlers/search/borrowedKeyLock.ts";
 
 const CORS_HEADERS = {
   "Access-Control-Allow-Methods": "GET, POST, OPTIONS",

@@ -18,11 +18,11 @@ import {
 import { getCachedProviderConnectionById } from "@/lib/db/readCache";
 import { getSettings } from "@/lib/db/settings";
 import { resolveGuardedProxyConfig } from "@/lib/tokenHealthCheckProxyGuard";
-import * as tokenRefresh from "@omniroute/open-sse/services/tokenRefresh.ts";
+import * as tokenRefresh from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
 import { createProviderLimiter } from "@/lib/providerConcurrencyLimiter";
-import { ROTATION_LOCK_GROUP } from "@omniroute/open-sse/services/refreshSerializer.ts";
-import { isTransientRefreshError } from "@omniroute/open-sse/services/tokenRefresh/transientError.ts";
-import { readStoredVerificationUrl } from "@omniroute/open-sse/services/antigravityVerification.ts";
+import { ROTATION_LOCK_GROUP } from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
+import { isTransientRefreshError } from "@fluxgatellm/open-sse/services/tokenRefresh/transientError.ts";
+import { readStoredVerificationUrl } from "@fluxgatellm/open-sse/services/antigravityVerification.ts";
 import { pickMaskedDisplayValue } from "@/shared/utils/maskEmail";
 import { isAutomatedTestProcess } from "@/shared/utils/testProcess";
 import {

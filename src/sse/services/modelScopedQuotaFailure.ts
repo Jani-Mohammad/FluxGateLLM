@@ -1,8 +1,8 @@
-import { RateLimitReason } from "@omniroute/open-sse/config/constants.ts";
+import { RateLimitReason } from "@fluxgatellm/open-sse/config/constants.ts";
 import {
   isExplicitModelCapacityFailure,
   isModelUnsupported401,
-} from "@omniroute/open-sse/services/accountFallback/perModelFailureScope.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback/perModelFailureScope.ts";
 
 type FallbackSignal = { permanent?: boolean; reason?: unknown; creditsExhausted?: boolean };
 

@@ -23,11 +23,11 @@ import {
   readCodexQuotaOwner,
   withCodexConnectionWrite,
 } from "@/lib/db/codexConnectionFences";
-import { hasOllamaPurchasedCredits } from "@omniroute/open-sse/services/ollamaPurchasedCredits.ts";
+import { hasOllamaPurchasedCredits } from "@fluxgatellm/open-sse/services/ollamaPurchasedCredits.ts";
 import { getCachedProviderConnectionById } from "@/lib/db/readCache";
 import { isCompleteUsageReading } from "@/lib/usage/usageReading";
 import { resolveProxyForConnection } from "@/lib/db/settings";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import { safePercentage } from "@/shared/utils/formatting";
 import { isQuotaWindowBoundedParkEnabled } from "@/shared/utils/featureFlags";
 import { getLatestQuotaSnapshotsForConnection } from "@/lib/db/quotaSnapshots";
@@ -37,16 +37,16 @@ import {
   CODEX_SPARK_QUOTA_WEEKLY,
   getCodexQuotaWindowFilterForModel,
   omitCodexDisplayOnlyQuotas,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 import {
   createCodexAccountPool,
   getCodexChildQuotaHydration,
   resolveCodexAccount,
   type CodexPersistedQuotaState,
-} from "@omniroute/open-sse/services/codexAccount/index.ts";
-import { selectAntigravityQuotaWindowNames } from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
+} from "@fluxgatellm/open-sse/services/codexAccount/index.ts";
+import { selectAntigravityQuotaWindowNames } from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
 import { isClaudeExtraUsageBypassingQuota } from "./claudeExtraUsageCap";
-import { filterCodexQuotaWindows } from "@omniroute/open-sse/services/codexQuotaWindowPolicy.ts";
+import { filterCodexQuotaWindows } from "@fluxgatellm/open-sse/services/codexQuotaWindowPolicy.ts";
 import { isCodexQuotaFilteringDisabled } from "@/lib/providers/codexQuotaFiltering";
 import { resolveProviderId } from "@/shared/constants/providers";
 import {
@@ -56,13 +56,13 @@ import {
   isBlockingClaudeQuota,
   isExplicitClaudeQuota429Text,
   isClaudeQuotaMetadata,
-} from "@omniroute/open-sse/services/usage/claudeQuota.ts";
-import { readClaudeUsageLimitConfig } from "@omniroute/open-sse/services/claudeLowPriority.ts";
+} from "@fluxgatellm/open-sse/services/usage/claudeQuota.ts";
+import { readClaudeUsageLimitConfig } from "@fluxgatellm/open-sse/services/claudeLowPriority.ts";
 import {
   isClaudeModelCreditEntitlementText,
   SUBSCRIPTION_QUOTA_COOLDOWN_MS,
-} from "@omniroute/open-sse/services/quotaTextCooldowns.ts";
-import type { ClaudeQuotaMetadata } from "@omniroute/open-sse/services/usage/quota.ts";
+} from "@fluxgatellm/open-sse/services/quotaTextCooldowns.ts";
+import type { ClaudeQuotaMetadata } from "@fluxgatellm/open-sse/services/usage/quota.ts";
 import { getRequestQuotaCacheState as getState } from "./quotaCacheReadView";
 import {
   ACTIVE_TTL_MS,
@@ -1291,7 +1291,7 @@ async function refreshEntry(entry: QuotaCacheEntry) {
         ? captureCodexConnectionFence(connection, entry.connectionId)
         : null;
     const proxyInfo = await resolveProxyForConnection(entry.connectionId);
-    const getUsage = (await import("@omniroute/open-sse/services/usage.ts")).getUsageForProvider;
+    const getUsage = (await import("@fluxgatellm/open-sse/services/usage.ts")).getUsageForProvider;
     const usage = await runWithProxyContext(proxyInfo?.proxy || null, () => getUsage(connection));
 
     if (usage?.quotas) {

@@ -9,7 +9,7 @@ import useEmailPrivacyStore from "@/store/emailPrivacyStore";
 import {
   readAccountPreferences,
   type AccountPreference,
-} from "@omniroute/open-sse/services/combo/accountPreferences";
+} from "@fluxgatellm/open-sse/services/combo/accountPreferences";
 
 type Connection = {
   id: string;

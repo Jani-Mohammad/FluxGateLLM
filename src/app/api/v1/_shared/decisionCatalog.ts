@@ -11,8 +11,8 @@
  * upstream. `limit` / `after` page the final, deduplicated list; a stale or failed catalog
  * is reported as `partial`, or 503 `unavailable` when nothing survives.
  */
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
-import { projectOpenAiDecisionRows } from "@omniroute/open-sse/services/decision/native/openaiDecisions.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
+import { projectOpenAiDecisionRows } from "@fluxgatellm/open-sse/services/decision/native/openaiDecisions.ts";
 import { getUnifiedModelsResponse } from "@/app/api/v1/models/catalog";
 import { applyCatalogPage, parseCatalogPage } from "@/app/api/v1/models/catalogPagination";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";

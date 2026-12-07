@@ -12,18 +12,18 @@ import {
 } from "./transport";
 import { SafeOutboundFetchError } from "@/shared/network/safeOutboundFetch";
 import { normalizeSessionCookieHeader } from "@/lib/providers/webCookieAuth";
-import { parseM365PastedCredential } from "@omniroute/open-sse/utils/m365Credentials.ts";
+import { parseM365PastedCredential } from "@fluxgatellm/open-sse/utils/m365Credentials.ts";
 import {
   currentM365AccessToken,
   decodeJwtClaims,
-} from "@omniroute/open-sse/executors/copilot-m365-connection.ts";
-import { normalizeGeminiValidationCookie } from "@omniroute/open-sse/utils/geminiCookies.ts";
+} from "@fluxgatellm/open-sse/executors/copilot-m365-connection.ts";
+import { normalizeGeminiValidationCookie } from "@fluxgatellm/open-sse/utils/geminiCookies.ts";
 import {
   looksLikeJwt,
   resolveSyntxToken,
   syntxAuthHeaders,
-} from "@omniroute/open-sse/services/syntxAuth.ts";
-import { SYNTX_MODELS_URL } from "@omniroute/open-sse/services/syntxModels.ts";
+} from "@fluxgatellm/open-sse/services/syntxAuth.ts";
+import { SYNTX_MODELS_URL } from "@fluxgatellm/open-sse/services/syntxModels.ts";
 import { buildJulesApiUrl } from "@/lib/cloudAgent/julesApi.ts";
 import {
   META_AI_ASBD_ID,
@@ -153,7 +153,7 @@ export async function validateClaudeWebProvider({ apiKey, providerSpecificData =
     }
 
     const { tlsFetchClaude, TlsClientUnavailableError } =
-      await import("@omniroute/open-sse/services/claudeTlsClient.ts");
+      await import("@fluxgatellm/open-sse/services/claudeTlsClient.ts");
 
     let response: { status: number; text: string | null };
     try {
@@ -336,7 +336,7 @@ export async function validateCopilotWebProvider({ apiKey, providerSpecificData 
     }
 
     // Extract token — may be bare JWT, cookie string with access_token=, or Bearer prefix
-    const { extractAccessToken } = await import("@omniroute/open-sse/executors/copilot-web.ts");
+    const { extractAccessToken } = await import("@fluxgatellm/open-sse/executors/copilot-web.ts");
     const token = extractAccessToken(raw);
     if (!token) {
       return { valid: false, error: "Could not extract access_token from input" };

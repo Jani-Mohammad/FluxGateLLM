@@ -8,7 +8,7 @@ import "./globals.css";
 import { NextIntlClientProvider, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 // Kit button straight from its module (no <Icon>/iconMap): this chunk ships on every page.
-import { Button, buttonVariants } from "@omniroute/ui-kit/button";
+import { Button, buttonVariants } from "@fluxgatellm/ui-kit/button";
 import { DEFAULT_LOCALE, LOCALES, LOCALE_COOKIE } from "@/i18n/config";
 import { OmniRouteLockup } from "@/shared/components/OmniRouteLogo";
 import {

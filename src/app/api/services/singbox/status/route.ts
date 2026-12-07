@@ -7,7 +7,7 @@ import {
 } from "@/lib/services/installers/singbox";
 import type { ServiceStatus } from "@/lib/services/types";
 import { createErrorResponse } from "@/lib/api/errorResponse";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 const TOOL = "singbox";
 

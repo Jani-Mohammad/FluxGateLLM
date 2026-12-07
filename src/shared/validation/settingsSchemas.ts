@@ -6,7 +6,7 @@
  * at runtime (see: https://github.com/vercel/next.js/issues/12557).
  */
 import { z } from "zod";
-import { ANTIGRAVITY_CREDITS_MODES } from "@omniroute/open-sse/config/antigravityCreditsMode.ts";
+import { ANTIGRAVITY_CREDITS_MODES } from "@fluxgatellm/open-sse/config/antigravityCreditsMode.ts";
 import { oidcAdmissionClaimSchema } from "@/shared/utils/oidcAdmissionClaim";
 import { CONNECTION_TEST_PROMPT_MAX_LENGTH } from "@/shared/constants/connectionTest";
 import { COMBO_CONFIG_MODES } from "@/shared/constants/comboConfigMode";

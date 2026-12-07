@@ -5,8 +5,8 @@ import { useTranslations } from "next-intl";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Input from "@/shared/components/Input";
-import { isCustomSpeechModel, SPEECH_ENDPOINT } from "@omniroute/open-sse/config/customSpeechModel";
-import { hasUnsafeModelIdSyntax } from "@omniroute/open-sse/utils/modelIdSafety";
+import { isCustomSpeechModel, SPEECH_ENDPOINT } from "@fluxgatellm/open-sse/config/customSpeechModel";
+import { hasUnsafeModelIdSyntax } from "@fluxgatellm/open-sse/utils/modelIdSafety";
 
 interface Props {
   providerId: string;

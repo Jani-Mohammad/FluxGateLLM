@@ -1,11 +1,11 @@
 "use client";
 
-import { Disclosure, DisclosureContent, DisclosureTrigger } from "@omniroute/ui-kit/disclosure";
+import { Disclosure, DisclosureContent, DisclosureTrigger } from "@fluxgatellm/ui-kit/disclosure";
 import { useId, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
-import { ScopeChip } from "@omniroute/ui-kit/scope-chip";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { ScopeChip } from "@fluxgatellm/ui-kit/scope-chip";
 // Button/Select stay on the barrel (the search-tab test mocks it); the newly used adapters are
 // imported from their own modules.
 import { Button, Select } from "@/shared/components";

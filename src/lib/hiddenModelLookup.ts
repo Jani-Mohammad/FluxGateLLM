@@ -1,5 +1,5 @@
-import { resolveCanonicalProviderModel } from "@omniroute/open-sse/services/modelCanonicalization.ts";
-import { PROVIDER_ID_TO_ALIAS } from "@omniroute/open-sse/config/providerModels.ts";
+import { resolveCanonicalProviderModel } from "@fluxgatellm/open-sse/services/modelCanonicalization.ts";
+import { PROVIDER_ID_TO_ALIAS } from "@fluxgatellm/open-sse/config/providerModels.ts";
 import {
   isProviderNodePrefixReserved,
   selectCompatibleNodeForPrefix,

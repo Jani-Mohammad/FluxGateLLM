@@ -4,7 +4,7 @@ import Icon from "@/shared/components/Icon";
 import { useState } from "react";
 import { useNotificationStore } from "@/store/notificationStore";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import {
   Button,
   Checkbox,

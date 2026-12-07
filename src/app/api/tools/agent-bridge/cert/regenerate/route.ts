@@ -13,7 +13,7 @@ import { checkCertInstalled, uninstallCert } from "@/mitm/cert/install";
 import { isRegenerateFailure, regenerateActiveMitmCert } from "@/mitm/cert/regenerate";
 import { getCachedPassword } from "@/mitm/manager";
 import { isMitmSudoPasswordRequired, resolveMitmSudoPassword } from "@/mitm/sudoGate";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { createErrorResponse } from "@/lib/api/errorResponse";
 
 const RegenerateBodySchema = z.object({ sudoPassword: z.string().optional() });

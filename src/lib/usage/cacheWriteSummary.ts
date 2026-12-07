@@ -1,7 +1,7 @@
 import {
   storedCacheWriteUsage,
   type CacheWriteUsage,
-} from "@omniroute/open-sse/utils/cacheWriteUsage.ts";
+} from "@fluxgatellm/open-sse/utils/cacheWriteUsage.ts";
 
 export interface CacheWriteSummaryRow {
   cacheCreation: number | null;

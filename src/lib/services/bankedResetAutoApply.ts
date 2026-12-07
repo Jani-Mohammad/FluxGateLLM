@@ -23,9 +23,9 @@
  * quotaAutoPing.ts).
  */
 
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import { throttleQuotaFetch } from "@omniroute/open-sse/services/quotaFetchThrottle.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import { throttleQuotaFetch } from "@fluxgatellm/open-sse/services/quotaFetchThrottle.ts";
 import { getQuotaWindowStatus } from "@/domain/quotaCache";
 import { getProviderConnections } from "@/lib/db/providers";
 import { getSettings } from "@/lib/db/settings";

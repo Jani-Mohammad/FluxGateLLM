@@ -1,6 +1,6 @@
 "use client";
 
-import type { JsonTreeProps } from "@omniroute/ui-kit/json-tree";
+import type { JsonTreeProps } from "@fluxgatellm/ui-kit/json-tree";
 import JsonTree from "@/shared/components/JsonTree";
 
 interface JsonViewerProps {

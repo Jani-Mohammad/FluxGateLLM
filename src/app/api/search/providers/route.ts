@@ -1,13 +1,13 @@
 import { NextResponse } from "next/server";
-import { AIMLAPI_TOOLBOX_MAX_COST_USD } from "@omniroute/open-sse/config/aimlapiToolbox.ts";
+import { AIMLAPI_TOOLBOX_MAX_COST_USD } from "@fluxgatellm/open-sse/config/aimlapiToolbox.ts";
 import {
   SEARCH_PROVIDERS,
   getSearchCredentialFallbacks,
-} from "@omniroute/open-sse/config/searchRegistry.ts";
+} from "@fluxgatellm/open-sse/config/searchRegistry.ts";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
 import { getProviderCredentials } from "@/sse/services/auth";
 import { isAllRateLimitedCredentials } from "@/app/api/v1/_shared/rateLimit";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   SearchProviderCatalogResponseSchema,
   type SearchProviderCatalogItem,

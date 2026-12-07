@@ -6,7 +6,7 @@ import Icon from "@/shared/components/Icon";
 import Toggle from "@/shared/components/Toggle";
 
 import { useTranslations } from "next-intl";
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import Input from "@/shared/components/Input";
 import { ENDPOINT_CATEGORIES } from "@/shared/constants/endpointCategories";
 import { toLocalDateTimeInputValue } from "@/app/(dashboard)/dashboard/api-manager/apiManagerPageUtils";

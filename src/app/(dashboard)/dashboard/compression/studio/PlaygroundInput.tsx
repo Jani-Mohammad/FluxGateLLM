@@ -1,7 +1,7 @@
 "use client";
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import { CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import Button from "@/shared/components/Button";
 import Checkbox from "@/shared/components/Checkbox";
 import Textarea from "@/shared/components/Textarea";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { SearchableSelect } from "@omniroute/ui-kit/searchable-select";
+import { SearchableSelect } from "@fluxgatellm/ui-kit/searchable-select";
 import { Card, Button, ModelSelectField, NumberInput, Select, Toggle } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { searchKeywordsFor } from "@/shared/utils/turkishText";
@@ -12,7 +12,7 @@ import {
   SETTINGS_FALLBACK_STRATEGY_VALUES,
 } from "@/shared/constants/routingStrategies";
 import { useTranslations } from "next-intl";
-import type { GeminiPromptCacheMode } from "@omniroute/open-sse/utils/cacheControlPolicy";
+import type { GeminiPromptCacheMode } from "@fluxgatellm/open-sse/utils/cacheControlPolicy";
 import IconChip from "@/shared/components/IconChip";
 
 const STRATEGY_LABEL_FALLBACKS: Record<string, string> = {

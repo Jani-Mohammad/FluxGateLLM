@@ -1,14 +1,14 @@
 import { z } from "zod";
-import { handleSearch } from "@omniroute/open-sse/handlers/search.ts";
-import { recordSearchUsageCost } from "@omniroute/open-sse/handlers/search/reportedCost.ts";
+import { handleSearch } from "@fluxgatellm/open-sse/handlers/search.ts";
+import { recordSearchUsageCost } from "@fluxgatellm/open-sse/handlers/search/reportedCost.ts";
 import { getProviderCredentialsWithQuotaPreflight } from "@/sse/services/auth";
 import {
   getSearchProvider,
   selectProvider,
   type SearchProviderConfig,
-} from "@omniroute/open-sse/config/searchRegistry.ts";
-import { buildErrorBody, errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/config/searchRegistry.ts";
+import { buildErrorBody, errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";

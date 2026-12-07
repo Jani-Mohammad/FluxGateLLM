@@ -20,10 +20,10 @@
  * A failure on the way out leaves the tokens literal and logs counts, never values.
  */
 
-import { inheritEmptyTurnPolicy } from "@omniroute/open-sse/utils/emptyTurnPolicy.ts";
+import { inheritEmptyTurnPolicy } from "@fluxgatellm/open-sse/utils/emptyTurnPolicy.ts";
 import { createLogger } from "@/shared/utils/logger";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";
-import { wrapReadableStreamWithFinalize } from "@omniroute/open-sse/handlers/chatCore/streamFinalize.ts";
+import { wrapReadableStreamWithFinalize } from "@fluxgatellm/open-sse/handlers/chatCore/streamFinalize.ts";
 import {
   createDetokenizeCounters,
   createDetokenizeSseTransform,

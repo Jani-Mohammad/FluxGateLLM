@@ -11,7 +11,7 @@ import { useTranslations } from "next-intl";
  */
 
 import { useState, useEffect, useRef, useCallback } from "react";
-import { Popover, PopoverContent, PopoverTrigger } from "@omniroute/ui-kit/popover";
+import { Popover, PopoverContent, PopoverTrigger } from "@fluxgatellm/ui-kit/popover";
 import { startVisiblePolling } from "@/shared/utils/visiblePolling";
 import Badge from "./Badge";
 import Button from "./Button";

@@ -11,7 +11,7 @@ import { bulkWebSessionImportSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { sanitizeProviderSpecificDataForResponse } from "@/lib/providers/requestDefaults";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   requiresWebSessionCredential,
   getWebSessionCredentialRequirement,
@@ -19,7 +19,7 @@ import {
   resolveWebSessionImportApiKey,
 } from "@/shared/providers/webSessionCredentials";
 import { rejectRetiredCommonChatGptWebProvider } from "@/lib/providers/chatgptWebRetirementResponse";
-import { normalizeChatGptWebStorageState } from "@omniroute/open-sse/utils/chatgptWebExecutorAdapter.ts";
+import { normalizeChatGptWebStorageState } from "@fluxgatellm/open-sse/utils/chatgptWebExecutorAdapter.ts";
 
 export async function POST(request: Request) {
   const authError = await requireManagementAuth(request);

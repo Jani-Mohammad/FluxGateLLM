@@ -12,10 +12,10 @@ import { useTranslations } from "next-intl";
 
 import { useProviderNodeMap, resolveProviderName } from "@/lib/display/useProviderNodeMap";
 import { formatComboSuccessRate } from "@/lib/usage/providerStatsFormatters";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { SortableTableHead } from "@omniroute/ui-kit/data-table-shell";
-import { PageHeader, SectionHeader } from "@omniroute/ui-kit/page-header";
-import { Stat, StatRow } from "@omniroute/ui-kit/stat";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { SortableTableHead } from "@fluxgatellm/ui-kit/data-table-shell";
+import { PageHeader, SectionHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Stat, StatRow } from "@fluxgatellm/ui-kit/stat";
 import {
   Table,
   TableBody,
@@ -23,7 +23,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { Button, Card } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";

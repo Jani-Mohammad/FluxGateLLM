@@ -25,7 +25,7 @@ import { SIDEBAR_SECTIONS, getSectionItems } from "../../src/shared/constants/si
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const DASHBOARD_APP = "src/app/(dashboard)";
-const KIT_PAGE_HEADER = "@omniroute/ui-kit/page-header";
+const KIT_PAGE_HEADER = "@fluxgatellm/ui-kit/page-header";
 
 /**
  * Pages that keep no PageHeader on purpose. Each one must still render an <h1> of its own
@@ -349,7 +349,7 @@ test("every dashboard page that is not a redirect reaches a kit PageHeader", () 
     [],
     "These dashboard pages render no kit PageHeader, so below 1024 px they have no title " +
       "(the shell title is hidden under `lg`). Open the page with " +
-      '`<PageHeader compact title={…} description={…} />` from "@omniroute/ui-kit/page-header" ' +
+      '`<PageHeader compact title={…} description={…} />` from "@fluxgatellm/ui-kit/page-header" ' +
       "(DESIGN_SYSTEM.md §3.1)."
   );
 });

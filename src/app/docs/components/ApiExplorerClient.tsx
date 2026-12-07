@@ -8,7 +8,7 @@ import {
   OPENAPI_VERSION,
   type OpenApiEndpoint,
 } from "../lib/openapi.generated";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import EmptyState from "@/shared/components/EmptyState";

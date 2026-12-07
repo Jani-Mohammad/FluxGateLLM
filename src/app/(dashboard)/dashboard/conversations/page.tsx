@@ -10,8 +10,8 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+} from "@fluxgatellm/ui-kit/table";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";

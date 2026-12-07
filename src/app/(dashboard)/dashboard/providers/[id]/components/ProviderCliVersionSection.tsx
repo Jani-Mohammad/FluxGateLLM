@@ -13,7 +13,7 @@
  * Rendered only for `claude` and `codex`: those are the only two kinds wired
  * into the override store (open-sse/config/cliVersions.ts).
  */
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import Button from "@/shared/components/Button";
@@ -21,7 +21,7 @@ import Card from "@/shared/components/Card";
 import Input from "@/shared/components/Input";
 import { useNotificationStore } from "@/store/notificationStore";
 import { providerText, type ProviderMessageTranslator } from "../providerPageHelpers";
-import type { CliVersionSource, CliVersionStatus } from "@omniroute/open-sse/config/cliVersions.ts";
+import type { CliVersionSource, CliVersionStatus } from "@fluxgatellm/open-sse/config/cliVersions.ts";
 
 interface ProviderCliVersionSectionProps {
   providerId: string;

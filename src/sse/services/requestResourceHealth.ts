@@ -1,7 +1,7 @@
 import {
   isAccountDataPolicyNotFoundResponse,
   isResourceNotFoundResponse,
-} from "@omniroute/open-sse/services/errorClassifier.ts";
+} from "@fluxgatellm/open-sse/services/errorClassifier.ts";
 
 type HealthLogger = {
   info(tag: string, message: string): void;

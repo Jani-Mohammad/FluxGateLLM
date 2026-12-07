@@ -9,8 +9,8 @@
  * All heavy lifting (sync, verify, schema, merge) lives in sibling files.
  */
 
-import { FREE_MODEL_BUDGETS } from "@omniroute/open-sse/config/freeModelCatalog";
-import { FREE_CATALOG_CURATED_AT } from "@omniroute/open-sse/config/freeModelCatalog.data";
+import { FREE_MODEL_BUDGETS } from "@fluxgatellm/open-sse/config/freeModelCatalog";
+import { FREE_CATALOG_CURATED_AT } from "@fluxgatellm/open-sse/config/freeModelCatalog.data";
 import {
   RadarFeedSchema,
   type RadarFeed,

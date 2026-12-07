@@ -5,8 +5,8 @@ import { MemoryReindexSchema } from "@/shared/schemas/memory";
 import { runReindexBatch, getReindexPending } from "@/lib/memory/reindex";
 import { createReindexDrainController } from "@/lib/memory/reindexDrain";
 import { markAllMemoriesNeedReindex, isMemoryVecIndexMissing } from "@/lib/db/memoryVec";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
 
 const log = logger("MEMORY_REINDEX_ROUTE");
 

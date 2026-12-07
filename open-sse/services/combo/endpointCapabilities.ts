@@ -1,15 +1,15 @@
 /** Project a stored combo onto a dispatch surface before credentials, scoring or attempts. */
-import { SEARCH_PROVIDERS } from "@omniroute/open-sse/config/searchRegistry.ts";
-import { WEB_FETCH_PROVIDERS } from "@omniroute/open-sse/config/webFetchProviders.ts";
-import { getImageModelEntry, isImageOnlyModel } from "@omniroute/open-sse/config/imageRegistry.ts";
-import { getModelsByProviderId } from "@omniroute/open-sse/config/providerModels.ts";
-import { getVideoProvider } from "@omniroute/open-sse/config/videoRegistry.ts";
-import { getMusicProvider } from "@omniroute/open-sse/config/musicRegistry.ts";
-import { getOcrProvider } from "@omniroute/open-sse/config/ocrRegistry.ts";
+import { SEARCH_PROVIDERS } from "@fluxgatellm/open-sse/config/searchRegistry.ts";
+import { WEB_FETCH_PROVIDERS } from "@fluxgatellm/open-sse/config/webFetchProviders.ts";
+import { getImageModelEntry, isImageOnlyModel } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
+import { getModelsByProviderId } from "@fluxgatellm/open-sse/config/providerModels.ts";
+import { getVideoProvider } from "@fluxgatellm/open-sse/config/videoRegistry.ts";
+import { getMusicProvider } from "@fluxgatellm/open-sse/config/musicRegistry.ts";
+import { getOcrProvider } from "@fluxgatellm/open-sse/config/ocrRegistry.ts";
 import {
   getSpeechProvider,
   getTranscriptionProvider,
-} from "@omniroute/open-sse/config/audioRegistry.ts";
+} from "@fluxgatellm/open-sse/config/audioRegistry.ts";
 import { createComboScheduleMatcher } from "./targetSchedule.ts";
 import { errorResponse } from "../../utils/error.ts";
 import type { ComboCollectionLike, ComboLike } from "./types.ts";

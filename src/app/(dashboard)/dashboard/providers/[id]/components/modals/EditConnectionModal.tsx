@@ -33,7 +33,7 @@ import { getAzureDeployments, isAzureOpenAIProvider } from "@/domain/azureDeploy
 import { formatApiKeyLast4, looksLikeMaskedApiKey } from "@/shared/utils/apiKeyMask";
 import { freeOnlyImportHintKey, providerSupportsFreeOnlyImport } from "@/shared/utils/freeModels";
 import { useNotificationStore } from "@/store/notificationStore";
-import { resolveByteplusEndpointMode } from "@omniroute/open-sse/config/byteplus.ts";
+import { resolveByteplusEndpointMode } from "@fluxgatellm/open-sse/config/byteplus.ts";
 import { ByteplusEndpointModeField } from "./ByteplusEndpointModeField";
 import { type CodexServiceTier } from "@/lib/providers/requestDefaults";
 import type { ConnectionRateLimitOverrides } from "@/lib/db/providers/columns";

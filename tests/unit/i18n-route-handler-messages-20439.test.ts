@@ -134,9 +134,9 @@ const EXTENSIONS = [".ts", ".tsx", ".mts", ".js", ".mjs", ".jsx"];
 function resolveSpecifier(fromFile: string, specifier: string): string | null {
   let base: string;
   if (specifier.startsWith("@/")) base = join(REPO_ROOT, "src", specifier.slice(2));
-  else if (specifier.startsWith("@omniroute/open-sse/"))
-    base = join(REPO_ROOT, "open-sse", specifier.slice("@omniroute/open-sse/".length));
-  else if (specifier === "@omniroute/open-sse") base = join(REPO_ROOT, "open-sse", "index");
+  else if (specifier.startsWith("@fluxgatellm/open-sse/"))
+    base = join(REPO_ROOT, "open-sse", specifier.slice("@fluxgatellm/open-sse/".length));
+  else if (specifier === "@fluxgatellm/open-sse") base = join(REPO_ROOT, "open-sse", "index");
   else if (specifier.startsWith(".")) base = resolve(dirname(fromFile), specifier);
   else return null;
   if (existsSync(base) && statSync(base).isFile()) return base;

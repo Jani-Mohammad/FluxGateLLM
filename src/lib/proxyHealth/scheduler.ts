@@ -37,7 +37,7 @@ import {
   createProxyDispatcher,
   clearDispatcherCache,
   proxyConfigToUrl,
-} from "@omniroute/open-sse/utils/proxyDispatcher";
+} from "@fluxgatellm/open-sse/utils/proxyDispatcher";
 import { fetch as undiciFetch } from "undici";
 import {
   applyCrossProbeEvidence,
@@ -61,7 +61,7 @@ import {
   noteProxyRefusal,
   proxyEgressKey,
   type ProxyRefusalKind,
-} from "@omniroute/open-sse/utils/proxyRefusalMemory";
+} from "@fluxgatellm/open-sse/utils/proxyRefusalMemory";
 import { deleteSweepVerdict, recordSweepVerdict, toSweepVerdict } from "./sweepVerdict.ts";
 import {
   deleteBlockedHistory,

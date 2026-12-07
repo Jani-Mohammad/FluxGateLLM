@@ -2,11 +2,11 @@ import test from "node:test";
 import assert from "node:assert/strict";
 
 const { buildClaudePassthroughBody } =
-  await import("@omniroute/open-sse/handlers/chatCore/claudePassthroughBody.ts");
+  await import("@fluxgatellm/open-sse/handlers/chatCore/claudePassthroughBody.ts");
 const { isAnthropicThinkingSignatureError, isClaudeCodeSemanticPassthroughRequest } =
-  await import("@omniroute/open-sse/handlers/chatCore/passthroughHelpers.ts");
+  await import("@fluxgatellm/open-sse/handlers/chatCore/passthroughHelpers.ts");
 const { DEFAULT_THINKING_CLAUDE_SIGNATURE } =
-  await import("@omniroute/open-sse/config/defaultThinkingSignature.ts");
+  await import("@fluxgatellm/open-sse/config/defaultThinkingSignature.ts");
 
 function bodyWith(thinking: Record<string, unknown>) {
   return {

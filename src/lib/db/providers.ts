@@ -28,7 +28,7 @@ import {
   type MediaServiceChange,
 } from "./providers/providerSpecificData";
 import { mergeConnectionProviderSpecificData } from "./providers/providerSpecificDataMerge";
-import { registerConnectionStore } from "@omniroute/open-sse/utils/registeredConnectionStore.ts";
+import { registerConnectionStore } from "@fluxgatellm/open-sse/utils/registeredConnectionStore.ts";
 import { applyAutomaticDisableMarker } from "@/lib/providers/operatorDisable";
 import { isRetestAutoDisabledEnabled } from "@/lib/credentialHealth/retestAutoDisabledFlag";
 import { ensureProviderSpecificDataSecretsEncrypted } from "./providers/migrations";

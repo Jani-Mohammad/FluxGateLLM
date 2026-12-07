@@ -6,7 +6,7 @@
 import React from "react";
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { Table, TableBody, TableCell, TableRow } from "@omniroute/ui-kit/table";
+import { Table, TableBody, TableCell, TableRow } from "@fluxgatellm/ui-kit/table";
 import en from "../../../src/i18n/messages/en.json";
 
 // A translator that shows which message was asked for, so the sentence cannot be the kit default.

@@ -18,7 +18,7 @@ import {
 import { isTrustedLoopbackInternalServiceRequest } from "@/lib/api/internalServiceAuth";
 import { isAuthenticated, isCacheScopedKey } from "@/shared/utils/apiAuth";
 import { CACHE_READ_SCOPE, CACHE_WRITE_SCOPE } from "@/shared/constants/managementScopes";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 /** Key prefix of the opt-in history entries in the shared analytics response cache. */
 const CACHE_METRICS_KEY_PREFIX = "cache-metrics?";

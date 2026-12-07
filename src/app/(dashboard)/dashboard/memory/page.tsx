@@ -3,9 +3,9 @@
 import { useSearchParams, useRouter } from "next/navigation";
 import { Suspense } from "react";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Switch } from "@omniroute/ui-kit/switch";
-import { Tabs, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Switch } from "@fluxgatellm/ui-kit/switch";
+import { Tabs, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 import MemoryConceptCard from "./components/MemoryConceptCard";
 import MemoriesTab from "./components/tabs/MemoriesTab";
 import PlaygroundTab from "./components/tabs/PlaygroundTab";

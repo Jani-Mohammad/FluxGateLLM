@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 import {
   resolveByteplusEndpointMode,
   type ByteplusEndpointMode,
-} from "@omniroute/open-sse/config/byteplus.ts";
+} from "@fluxgatellm/open-sse/config/byteplus.ts";
 import { Select } from "@/shared/components";
 
 export function ByteplusEndpointModeField({

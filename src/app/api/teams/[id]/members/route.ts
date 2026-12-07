@@ -7,7 +7,7 @@ import {
   unassignApiKeyBillingTeam,
 } from "@/lib/db/teams";
 import { TeamMemberAssignmentSchema } from "@/shared/validation/schemas";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import { getAuditRequestContext, logAuditEvent } from "@/lib/compliance";
 
 type RouteParams = { params: Promise<{ id: string }> };

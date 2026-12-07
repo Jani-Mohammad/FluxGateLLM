@@ -8,7 +8,7 @@ import {
   SidebarProvider,
   SidebarTrigger,
   useSidebar,
-} from "@omniroute/ui-kit/sidebar";
+} from "@fluxgatellm/ui-kit/sidebar";
 
 process.env.NEXT_PUBLIC_OMNIROUTE_E2E_MODE = "1";
 // Render budget, not an import budget. Measured in review: the kit Sidebar mounts about 1.3–2×

@@ -1,4 +1,4 @@
-import { MUSE_CODE_DEFAULT_POLL_INTERVAL_SEC } from "@omniroute/open-sse/config/museCode.ts";
+import { MUSE_CODE_DEFAULT_POLL_INTERVAL_SEC } from "@fluxgatellm/open-sse/config/museCode.ts";
 
 const AUTH_ORIGIN = "https://auth.meta.com";
 const MAX_DEVICE_EXPIRY_SECONDS = 86400;

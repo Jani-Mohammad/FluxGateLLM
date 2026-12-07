@@ -6,18 +6,18 @@
 import {
   handleSystemOneProxy,
   type SystemOneCredentials,
-} from "@omniroute/open-sse/handlers/systemOne.ts";
+} from "@fluxgatellm/open-sse/handlers/systemOne.ts";
 import {
   resolveSystemOneTarget,
   type SystemOneTarget,
-} from "@omniroute/open-sse/config/systemOneRegistry.ts";
+} from "@fluxgatellm/open-sse/config/systemOneRegistry.ts";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,
 } from "@/sse/services/auth";
 import { withInjectionGuard } from "@/middleware/promptInjectionGuard";
-import { errorResponse, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { errorResponse, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import {
   runWithCallLogApiKeyContext,

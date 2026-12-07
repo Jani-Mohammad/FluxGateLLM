@@ -4,8 +4,8 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 
-import { Sheet, SheetContent, SheetTitle } from "@omniroute/ui-kit/sheet";
-import { Tabs, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { Sheet, SheetContent, SheetTitle } from "@fluxgatellm/ui-kit/sheet";
+import { Tabs, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 
 import Button from "./Button";
 import Icon from "./Icon";

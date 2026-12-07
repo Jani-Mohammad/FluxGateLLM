@@ -3,7 +3,7 @@
  */
 import { isSyntheticApiKeyId } from "@/shared/constants/apiKeyIdentities";
 import { resolveProviderId } from "@/shared/constants/providers";
-import type { AgentSessionTurn } from "@omniroute/open-sse/handlers/chatCore/agentSessionTurn.ts";
+import type { AgentSessionTurn } from "@fluxgatellm/open-sse/handlers/chatCore/agentSessionTurn.ts";
 import { isNoLog } from "../../compliance/noLog";
 import { saveAgentSessionMessage } from "../../db/agentSessionMessages";
 import { redactSessionTurn } from "../agentSessionTurnRedaction";

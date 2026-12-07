@@ -10,10 +10,10 @@ import {
   aggressiveEngine,
   liteEngine,
   ultraEngine,
-} from "@omniroute/open-sse/services/compression/engines/cavemanAdapter.ts";
-import { headroomEngine } from "@omniroute/open-sse/services/compression/engines/headroom/index.ts";
-import { ccrEngine } from "@omniroute/open-sse/services/compression/engines/ccr/index.ts";
-import { DEFAULT_AGGRESSIVE_CONFIG } from "@omniroute/open-sse/services/compression/types.ts";
+} from "@fluxgatellm/open-sse/services/compression/engines/cavemanAdapter.ts";
+import { headroomEngine } from "@fluxgatellm/open-sse/services/compression/engines/headroom/index.ts";
+import { ccrEngine } from "@fluxgatellm/open-sse/services/compression/engines/ccr/index.ts";
+import { DEFAULT_AGGRESSIVE_CONFIG } from "@fluxgatellm/open-sse/services/compression/types.ts";
 
 type Settings = Record<string, unknown>;
 

@@ -1,9 +1,9 @@
 import { z } from "zod";
-import { getAccessToken, runWithOnPersist } from "@omniroute/open-sse/services/tokenRefresh";
-import { hasChatGptPlanScope } from "@omniroute/open-sse/config/chatgpt";
+import { getAccessToken, runWithOnPersist } from "@fluxgatellm/open-sse/services/tokenRefresh";
+import { hasChatGptPlanScope } from "@fluxgatellm/open-sse/config/chatgpt";
 import { updateProviderConnection } from "@/lib/db/providers";
 import { persistDiscoveredModels } from "./modelDiscovery";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch";
 import { resolveProxyForConnection } from "@/lib/db/settings";
 
 const catalogSchema = z.object({

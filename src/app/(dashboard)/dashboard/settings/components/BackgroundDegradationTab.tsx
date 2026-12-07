@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
-import { ScopeChip } from "@omniroute/ui-kit/scope-chip";
+import { ScopeChip } from "@fluxgatellm/ui-kit/scope-chip";
 import { Button, Card, Collapsible, Input, ModelSelectField, Toggle } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import IconChip from "@/shared/components/IconChip";

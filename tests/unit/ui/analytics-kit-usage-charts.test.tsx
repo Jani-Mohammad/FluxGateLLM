@@ -31,7 +31,7 @@ vi.mock("next/dynamic", () => ({
 
 const barProps: Array<Record<string, any>> = [];
 const areaProps: Array<Record<string, any>> = [];
-vi.mock("@omniroute/ui-kit/reporting-charts", () => ({
+vi.mock("@fluxgatellm/ui-kit/reporting-charts", () => ({
   StackedBarChart: (props: Record<string, any>) => {
     barProps.push(props);
     return <figure data-testid="kit-stacked-bar" aria-label={props.ariaLabel} />;

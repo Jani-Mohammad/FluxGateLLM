@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { resolvePublicCred } from "@omniroute/open-sse/utils/publicCreds.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { resolvePublicCred } from "@fluxgatellm/open-sse/utils/publicCreds.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 export const M365_NATIVE_REDIRECT_URI =
   "https://login.microsoftonline.com/common/oauth2/nativeclient";

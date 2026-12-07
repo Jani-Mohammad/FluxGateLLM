@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { Button, Card, ConfirmModal, EmptyState, Skeleton } from "@/shared/components";
 import CatalogBulkActionBar from "./CatalogBulkActionBar";
 import {

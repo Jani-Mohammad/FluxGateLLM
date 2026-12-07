@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import * as passive from "@omniroute/open-sse/services/tokenRefresh/passiveCodex.ts";
+import * as passive from "@fluxgatellm/open-sse/services/tokenRefresh/passiveCodex.ts";
 import { getCachedProviderConnectionById } from "@/lib/db/readCache";
 import { updateProviderConnection } from "@/lib/db/providers";
 import {
@@ -8,8 +8,8 @@ import {
   refreshCopilotToken,
   resolveCopilotTokenBaseUrl,
 } from "@/sse/services/tokenRefresh";
-import { rotationGroupFor } from "@omniroute/open-sse/services/refreshSerializer.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { rotationGroupFor } from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 type RefreshResult = {
   accessToken?: string;

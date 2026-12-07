@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
 import { getCachedProviderConnections } from "@/lib/db/readCache";
 import { getAllCircuitBreakerStatuses } from "@/shared/utils/circuitBreaker";
-import { isModelLocked, isAccountUnavailable } from "@omniroute/open-sse/services/accountFallback";
+import { isModelLocked, isAccountUnavailable } from "@fluxgatellm/open-sse/services/accountFallback";
 import { resolveProviderId } from "@/shared/constants/providers";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { getSyncedAvailableModelsByConnection } from "@/lib/db/models";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   classifyModelState,
   type ModelHealthState,

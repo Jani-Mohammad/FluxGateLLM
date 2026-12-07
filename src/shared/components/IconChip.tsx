@@ -9,5 +9,5 @@
  *
  * @module shared/components/IconChip
  */
-export { IconChip, IconChip as default } from "@omniroute/ui-kit/icon-chip";
-export type { IconChipTone } from "@omniroute/ui-kit/icon-chip";
+export { IconChip, IconChip as default } from "@fluxgatellm/ui-kit/icon-chip";
+export type { IconChipTone } from "@fluxgatellm/ui-kit/icon-chip";

@@ -5,16 +5,16 @@ import {
   adoptCodexConnectionFence,
   StaleCodexOperationError,
 } from "@/lib/db/codexConnectionFences";
-import * as passive from "@omniroute/open-sse/services/tokenRefresh/passiveCodex.ts";
-import type { BaseExecutor } from "@omniroute/open-sse/executors/base";
+import * as passive from "@fluxgatellm/open-sse/services/tokenRefresh/passiveCodex.ts";
+import type { BaseExecutor } from "@fluxgatellm/open-sse/executors/base";
 import {
   isUnrecoverableRefreshError,
   NO_REFRESH_NEEDED,
-} from "@omniroute/open-sse/services/tokenRefresh/shared.ts";
+} from "@fluxgatellm/open-sse/services/tokenRefresh/shared.ts";
 import {
   rotationGroupFor,
   serializeRefresh,
-} from "@omniroute/open-sse/services/refreshSerializer.ts";
+} from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
 
 type JsonRecord = Record<string, unknown>;
 

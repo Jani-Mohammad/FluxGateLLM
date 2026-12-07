@@ -1,6 +1,6 @@
 import { parseGeminiModelsList } from "@/lib/providerModels/geminiModelsParser";
 import { parseVertexPublisherModels } from "@/lib/providerModels/vertexPublisherModelsParser";
-import { getVertexHost } from "@omniroute/open-sse/config/vertexModels.ts";
+import { getVertexHost } from "@fluxgatellm/open-sse/config/vertexModels.ts";
 
 const GOOGLE_MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000";
 const VERTEX_PUBLISHER_PAGE_SIZE = 300;

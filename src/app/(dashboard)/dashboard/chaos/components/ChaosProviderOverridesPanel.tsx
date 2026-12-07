@@ -1,6 +1,6 @@
 "use client";
 
-import { Disclosure, DisclosureContent, DisclosureTrigger } from "@omniroute/ui-kit/disclosure";
+import { Disclosure, DisclosureContent, DisclosureTrigger } from "@fluxgatellm/ui-kit/disclosure";
 import { useTranslations } from "next-intl";
 import Card from "@/shared/components/Card";
 import Button from "@/shared/components/Button";

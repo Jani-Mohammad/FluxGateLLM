@@ -2,7 +2,7 @@
 
 import { Suspense, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 
 /**
  * Title of /dashboard/providers above the page content: the same title and description the

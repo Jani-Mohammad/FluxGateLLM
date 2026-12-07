@@ -8,7 +8,7 @@ import {
 import { NextResponse } from "next/server";
 import { getSettings } from "@/lib/db/settings";
 import { resolveResilienceSettings } from "@/lib/resilience/settings";
-import { isConnectionAutoProtected } from "@omniroute/open-sse/services/rateLimitManager/autoProtection.ts";
+import { isConnectionAutoProtected } from "@fluxgatellm/open-sse/services/rateLimitManager/autoProtection.ts";
 export const dynamic = "force-dynamic";
 import { getAuditRequestContext, logAuditEvent } from "@/lib/compliance/index";
 import {
@@ -40,12 +40,12 @@ import {
   batchUpdateProviderConnectionsSchema,
 } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
-import { normalizeQoderPatProviderData } from "@omniroute/open-sse/services/qoderCli";
-import { projectCodexAccountPool } from "@omniroute/open-sse/services/codexAccount/index.ts";
+import { normalizeQoderPatProviderData } from "@fluxgatellm/open-sse/services/qoderCli";
+import { projectCodexAccountPool } from "@fluxgatellm/open-sse/services/codexAccount/index.ts";
 import {
   CODEX_SPARK_QUOTA_SESSION,
   CODEX_SPARK_QUOTA_WEEKLY,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 import {
   normalizeProviderSpecificData,
   sanitizeProviderSpecificDataForResponse,
@@ -70,7 +70,7 @@ import { rejectRetiredCommonChatGptWebProvider } from "@/lib/providers/chatgptWe
 import {
   chatGptWebStorageStateFromCookieHeader,
   normalizeChatGptWebStorageState,
-} from "@omniroute/open-sse/utils/chatgptWebExecutorAdapter.ts";
+} from "@fluxgatellm/open-sse/utils/chatgptWebExecutorAdapter.ts";
 import { applyOperatorActivationIntent } from "@/lib/providers/operatorDisable";
 import { getRequestPeerLocality } from "@/shared/utils/apiAuth";
 import { hydrateCompatibleNodeCreation } from "@/lib/providers/compatibleNodeCreation";
@@ -79,7 +79,7 @@ import {
   inheritCompatibleQuotaCheck,
   isCompatibleQuotaProvider,
 } from "@/shared/utils/compatibleQuotaCheck";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getProviderNodeById } from "@/lib/db/providers/nodes";
 import {
   SYSTEM_ONE_NODE_ID_PREFIX,
@@ -345,7 +345,7 @@ export async function POST(request: Request) {
           : "";
       try {
         const { finalizeValidatedChatGptWebCodexSecrets } =
-          await import("@omniroute/open-sse/services/chatgptWebCodexAdmin.ts");
+          await import("@fluxgatellm/open-sse/services/chatgptWebCodexAdmin.ts");
         const finalized = finalizeValidatedChatGptWebCodexSecrets(apiKey || "", validationId);
         persistedApiKey = finalized.encodedCredential;
         providerSpecificData = { ...(providerSpecificData || {}) };

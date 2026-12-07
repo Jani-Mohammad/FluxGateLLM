@@ -1,7 +1,7 @@
 "use client";
 
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Icon from "@/shared/components/Icon";
 
 import { useMemo, useState } from "react";

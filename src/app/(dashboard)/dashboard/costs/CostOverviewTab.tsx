@@ -6,11 +6,11 @@ import { useLocale, useTranslations } from "next-intl";
 import { useDisplayTimeZone } from "@/shared/hooks/useDisplayTimeZone";
 import { dateKeyInTimeZone } from "@/shared/utils/displayTimeZone";
 import { useProviderNodeMap, resolveProviderName } from "@/lib/display/useProviderNodeMap";
-import { SortableTableHead } from "@omniroute/ui-kit/data-table-shell";
-import { MetricCard } from "@omniroute/ui-kit/metric-card";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Progress } from "@omniroute/ui-kit/progress";
-import type { StatProps } from "@omniroute/ui-kit/stat";
+import { SortableTableHead } from "@fluxgatellm/ui-kit/data-table-shell";
+import { MetricCard } from "@fluxgatellm/ui-kit/metric-card";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
+import type { StatProps } from "@fluxgatellm/ui-kit/stat";
 
 import {
   Table,
@@ -19,7 +19,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { EmptyState, SegmentedControl, CardSkeleton } from "@/shared/components";
 import Card from "@/shared/components/Card";
 import Badge from "@/shared/components/Badge";

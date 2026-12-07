@@ -1,7 +1,7 @@
 "use client";
 
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
-import { Skeleton } from "@omniroute/ui-kit/skeleton";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
+import { Skeleton } from "@fluxgatellm/ui-kit/skeleton";
 import { Button, Card, Checkbox, Input } from "@/shared/components";
 
 /**

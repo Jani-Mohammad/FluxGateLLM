@@ -64,17 +64,17 @@ export { SkillsConceptCard } from "./SkillsConceptCard";
 // they are, so a screen takes them from the same place as the adapters.
 // InlineCode: the chip for a model id, an env var, a flag or a path inside text. A command or
 // URL the reader copies is `CodePreview showHeader={false}` (./CodePreview, imported by path).
-export { InlineCode } from "@omniroute/ui-kit/inline-code";
+export { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 // ItemList / Item: a short list of rows (title, description, leading mark, meta, actions), in
 // place of bordered <div>s drawn by hand inside a `.map(`. `variant="divided"` for a list inside
 // a Card, `density="compact"` for 36px rows; `onActivate` or `asChild` make the whole row one
 // control. Three columns or more is a Table.
-export { ItemList, Item } from "@omniroute/ui-kit/item-list";
+export { ItemList, Item } from "@fluxgatellm/ui-kit/item-list";
 // Progress: every bar, in place of a track and a fill drawn by hand. Thin quota and share bars
 // take `size="xs"` (4px) or `"sm"` (6px) with `animate={false}`; a series colour goes in `color`;
 // parts of one total go in `segments`; quota, coverage and share are `semantics="meter"`, named
 // by `aria-label` with the reading in `aria-valuetext`.
-export { Progress } from "@omniroute/ui-kit/progress";
+export { Progress } from "@fluxgatellm/ui-kit/progress";
 
 // Layouts
 export * from "./layouts";

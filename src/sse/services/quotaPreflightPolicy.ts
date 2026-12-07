@@ -1,6 +1,6 @@
 import { hasCodexCreditOptIn } from "@/lib/providers/quotaCutoffOptIns";
-import { isQuotaPreflightEnabled } from "@omniroute/open-sse/services/quotaPreflight.ts";
-import { toCodexBaseQuotaWindowName } from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+import { isQuotaPreflightEnabled } from "@fluxgatellm/open-sse/services/quotaPreflight.ts";
+import { toCodexBaseQuotaWindowName } from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 
 export interface QuotaPreflightPolicy {
   enabled: boolean;

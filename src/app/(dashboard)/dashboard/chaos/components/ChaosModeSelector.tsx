@@ -1,6 +1,6 @@
 "use client";
 
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
 import Icon from "@/shared/components/Icon";
 
 /**

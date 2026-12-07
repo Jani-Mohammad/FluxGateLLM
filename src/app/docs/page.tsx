@@ -1,4 +1,4 @@
-import { Kbd } from "@omniroute/ui-kit/kbd";
+import { Kbd } from "@fluxgatellm/ui-kit/kbd";
 import Icon from "@/shared/components/Icon";
 import Link from "next/link";
 import { Metadata } from "next";

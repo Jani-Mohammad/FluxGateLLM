@@ -199,7 +199,7 @@ test("A: the API key filters are kit ToggleChips with a tone", () => {
   );
   const bar = SOURCES.find((s) => s.file === "api-manager/components/ApiKeyFilterBar.tsx");
   assert.ok(bar);
-  assert.match(bar.source, /from "@omniroute\/ui-kit\/toggle-chip"/);
+  assert.match(bar.source, /from "@fluxgatellm\/ui-kit\/toggle-chip"/);
   assert.match(bar.source, /<ToggleChip[^>]*\btone=/);
 });
 

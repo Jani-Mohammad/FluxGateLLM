@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { isTextOnlyChatTransport } from "@/shared/constants/visionModels";
-import { COMMAND_CODE_MAX_OUTPUT_TOKENS } from "@omniroute/open-sse/config/providers/registry/command-code/index.ts";
-import { parseModel } from "@omniroute/open-sse/services/model.ts";
+import { COMMAND_CODE_MAX_OUTPUT_TOKENS } from "@fluxgatellm/open-sse/config/providers/registry/command-code/index.ts";
+import { parseModel } from "@fluxgatellm/open-sse/services/model.ts";
 import { getModelInfo } from "@/sse/services/model";
 import { getModelAliases } from "@/lib/db/models";
 import {

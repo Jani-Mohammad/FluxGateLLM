@@ -1,7 +1,7 @@
-import { handleAdobeFireflyImageGeneration } from "@omniroute/open-sse/handlers/imageGeneration.ts";
-import { getImageProvider, parseImageModel } from "@omniroute/open-sse/config/imageRegistry.ts";
-import { errorResponse, unavailableResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { handleAdobeFireflyImageGeneration } from "@fluxgatellm/open-sse/handlers/imageGeneration.ts";
+import { getImageProvider, parseImageModel } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
+import { errorResponse, unavailableResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,

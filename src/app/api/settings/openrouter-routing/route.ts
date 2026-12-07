@@ -1,9 +1,9 @@
 import {
   OPENROUTER_ROUTING_SETTING,
   openRouterRoutingSchema,
-} from "@omniroute/open-sse/config/openRouterRouting.ts";
-import { readOpenRouterRouting } from "@omniroute/open-sse/services/openRouterRouting.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/config/openRouterRouting.ts";
+import { readOpenRouterRouting } from "@fluxgatellm/open-sse/services/openRouterRouting.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { updateSettings } from "@/lib/db/settings";
 

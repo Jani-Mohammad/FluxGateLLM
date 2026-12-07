@@ -10,7 +10,7 @@ export { toNumber } from "@/shared/utils/numeric";
 // #13130: shared TPS math (generation-time denominator, reasoning-aware numerator).
 import { resolveGenerationMs, resolveTpsOutputTokens } from "@/shared/utils/logTps";
 // Same plausibility rules (minimum window, maximum rate) as the per-call tok/s.
-import { tokensPerSecond } from "@omniroute/open-sse/utils/generationThroughput";
+import { tokensPerSecond } from "@fluxgatellm/open-sse/utils/generationThroughput";
 import { toNumber as toNumberValue } from "@/shared/utils/numeric";
 
 type JsonRecord = Record<string, unknown>;

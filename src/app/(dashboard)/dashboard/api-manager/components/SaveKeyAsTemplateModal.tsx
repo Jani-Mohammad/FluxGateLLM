@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { Checkbox } from "@omniroute/ui-kit/checkbox";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { Checkbox } from "@fluxgatellm/ui-kit/checkbox";
 import Card from "@/shared/components/Card";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";

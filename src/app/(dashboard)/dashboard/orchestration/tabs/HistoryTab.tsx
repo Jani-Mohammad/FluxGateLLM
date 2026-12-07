@@ -24,7 +24,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import Button from "@/shared/components/Button";
 import { OrchestrationDrawer } from "../drawer/OrchestrationDrawer";
 import { CompareRunsPanel } from "./CompareRunsPanel";

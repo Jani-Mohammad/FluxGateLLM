@@ -1,6 +1,6 @@
 "use client";
-import type { EngineConfigField } from "@omniroute/open-sse/services/compression/engines/types";
-import { Checkbox as KitCheckbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import type { EngineConfigField } from "@fluxgatellm/open-sse/services/compression/engines/types";
+import { Checkbox as KitCheckbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import Input from "../Input";
 import Select from "../Select";
 

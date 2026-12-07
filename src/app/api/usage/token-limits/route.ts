@@ -12,8 +12,8 @@
 import { NextResponse } from "next/server";
 import { setTokenLimitSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
-import { seedWindowUsageFromHistory } from "@omniroute/open-sse/services/tokenLimitCounter";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
+import { seedWindowUsageFromHistory } from "@fluxgatellm/open-sse/services/tokenLimitCounter";
 
 import {
   TokenLimit,

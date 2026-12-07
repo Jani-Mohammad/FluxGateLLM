@@ -1,7 +1,7 @@
 import { logicalCallSql } from "./logicalCallSql";
 import { getDbInstance } from "./core";
 import { NOAUTH_PROVIDERS } from "@/shared/constants/providers";
-import { SEARCH_PROVIDERS } from "@omniroute/open-sse/config/searchRegistry.ts";
+import { SEARCH_PROVIDERS } from "@fluxgatellm/open-sse/config/searchRegistry.ts";
 
 /**
  * Provider/model call statistics aggregated from `call_logs`.

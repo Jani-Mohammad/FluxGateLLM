@@ -1,19 +1,19 @@
 /**
  * Vision Bridge helper functions for image processing.
  */
-import { detectMediaParts, type MediaPart } from "@omniroute/open-sse/utils/mediaParts";
-import { normalizeDataUri } from "@omniroute/open-sse/utils/imageNormalize";
+import { detectMediaParts, type MediaPart } from "@fluxgatellm/open-sse/utils/mediaParts";
+import { normalizeDataUri } from "@fluxgatellm/open-sse/utils/imageNormalize";
 import { fetchRemoteImage } from "@/shared/network/remoteImageFetch";
-import { getGuardedDispatcher } from "@omniroute/open-sse/utils/connectGuardDispatcher";
+import { getGuardedDispatcher } from "@fluxgatellm/open-sse/utils/connectGuardDispatcher";
 import { getRuntimePorts } from "@/lib/runtime/ports";
 import { resolveSelfLoopBearer } from "@/shared/middleware/chatBodyAdmission";
-import { ownListenerSelfHopToken, SELF_HOP_HEADER } from "@omniroute/open-sse/utils/selfHop";
+import { ownListenerSelfHopToken, SELF_HOP_HEADER } from "@fluxgatellm/open-sse/utils/selfHop";
 import { getBestVisionModel, getFallbackModels, recordLatency } from "./visionBridgeRouter";
 import { combineCredentialChecks } from "./visionBridgeKeyScope";
-import { REGISTRY } from "@omniroute/open-sse/config/providers";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providers";
 import { fetch as undiciFetch } from "undici";
-import { isModelScoped400 } from "@omniroute/open-sse/services/modelAccessDenied.ts";
-import { lockModel } from "@omniroute/open-sse/services/accountFallback.ts";
+import { isModelScoped400 } from "@fluxgatellm/open-sse/services/modelAccessDenied.ts";
+import { lockModel } from "@fluxgatellm/open-sse/services/accountFallback.ts";
 /**
  * Provider to environment variable mapping for API key resolution.
  */

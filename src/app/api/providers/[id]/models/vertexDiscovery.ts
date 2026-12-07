@@ -6,7 +6,7 @@ import { SAFE_OUTBOUND_FETCH_PRESETS, safeOutboundFetch } from "@/shared/network
 import { getProviderOutboundGuard } from "@/shared/network/outboundUrlGuardPolicy";
 import type { VertexMetadataModel } from "@/lib/providerModels/vertexModelMetadata";
 import { asRecord, mergeLocalCatalogModels, toNonEmptyString } from "./discovery/helpers";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 import type { DiscoveryFailure } from "@/shared/discovery/degradedCause";
 
 interface DiscoveryWarnings {
@@ -102,7 +102,7 @@ async function resolveVertexDiscoveryAuth(options: {
     getAccessToken,
     looksLikeServiceAccountJson,
     resolveVertexAdcCredentials,
-  } = await import("@omniroute/open-sse/executors/vertexAuth.ts");
+  } = await import("@fluxgatellm/open-sse/executors/vertexAuth.ts");
   const credential = (typeof options.apiKey === "string" ? options.apiKey : "").trim();
   if (typeof options.accessToken === "string" && options.accessToken) {
     return { queryKey: null, bearerToken: options.accessToken };
@@ -139,7 +139,7 @@ async function handleVertexApiKeyCatalog(
 ): Promise<Response> {
   const { discoverVertexModelsWithApiKey } =
     await import("@/lib/providerModels/vertexModelDiscovery");
-  const { isVertexExpressModel } = await import("@omniroute/open-sse/config/vertexModels.ts");
+  const { isVertexExpressModel } = await import("@fluxgatellm/open-sse/config/vertexModels.ts");
   const discovery = await discoverVertexModelsWithApiKey({
     apiKey: queryKey,
     fetchImpl: vertexFetch(options.proxy),
@@ -223,7 +223,7 @@ async function vertexAdcFallbackResponse(
   error: unknown,
   options: VertexDiscoveryRouteOptions
 ): Promise<Response | null> {
-  const { VertexAdcError } = await import("@omniroute/open-sse/executors/vertexAuth.ts");
+  const { VertexAdcError } = await import("@fluxgatellm/open-sse/executors/vertexAuth.ts");
   if (!(error instanceof VertexAdcError)) return null;
   const warning = sanitizeErrorMessage(error.message);
   return (

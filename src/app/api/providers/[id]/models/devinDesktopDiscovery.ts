@@ -5,8 +5,8 @@ import {
   DEVIN_MODEL_CATALOG,
   discoverDevinDesktopModels,
   type DevinDesktopDiscoveredModel,
-} from "@omniroute/open-sse/services/devinDesktopModels.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/services/devinDesktopModels.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 interface DiscoveryWarnings {
   cacheWarning?: string;

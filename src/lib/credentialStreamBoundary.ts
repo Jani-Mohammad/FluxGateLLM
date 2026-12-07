@@ -1,7 +1,7 @@
 import {
   CREDENTIAL_PATTERNS,
   LABELLED_SECRET_TAIL,
-} from "@omniroute/open-sse/utils/credentialPatterns.ts";
+} from "@fluxgatellm/open-sse/utils/credentialPatterns.ts";
 
 const TOKEN_BOUNDARY = /[\s"'\\{}\[\],]/;
 const IMAGE_DATA = /data:image\/[a-zA-Z0-9.+-]+;base64,[a-zA-Z0-9+/=]*/g;

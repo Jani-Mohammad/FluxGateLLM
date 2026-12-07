@@ -27,8 +27,8 @@
  * takes an injectable clock, so tests are fully deterministic.
  */
 
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getProviderConnections } from "@/lib/db/providers";
 import { getSettings } from "@/lib/db/settings";
 import { spendExpiringResetCredits } from "@/lib/usage/codexResetCredits";

@@ -6,15 +6,15 @@ import {
   handleOpenAIImageEdit,
   handleOpenRouterImageEdit,
   handleSyntxImageGeneration,
-} from "@omniroute/open-sse/handlers/imageGeneration.ts";
+} from "@fluxgatellm/open-sse/handlers/imageGeneration.ts";
 import {
   falImageEditBody,
   falImageEditMaxReferences,
   handleFalAIImageEdit,
   isFalImageEditModel,
-} from "@omniroute/open-sse/handlers/imageGeneration/providers/fal.ts";
-import { handleLeonardoImageGeneration } from "@omniroute/open-sse/handlers/imageGeneration/providers/leonardo.ts";
-import { GEMINI_IMAGE_MAX_REFERENCES } from "@omniroute/open-sse/handlers/imageGeneration/providers/geminiInline.ts";
+} from "@fluxgatellm/open-sse/handlers/imageGeneration/providers/fal.ts";
+import { handleLeonardoImageGeneration } from "@fluxgatellm/open-sse/handlers/imageGeneration/providers/leonardo.ts";
+import { GEMINI_IMAGE_MAX_REFERENCES } from "@fluxgatellm/open-sse/handlers/imageGeneration/providers/geminiInline.ts";
 import { createInjectionGuard } from "@/middleware/promptInjectionGuard";
 import {
   buildAdobeFireflyEditDataUrls,
@@ -30,17 +30,17 @@ import {
   parseImageModel,
   getImageProvider,
   getImageModelEntry,
-} from "@omniroute/open-sse/config/imageRegistry.ts";
-import { errorResponse, unavailableResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/config/imageRegistry.ts";
+import { errorResponse, unavailableResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import { getComboByName, getCombos } from "@/lib/db/combos";
-import { resolveComboTargets } from "@omniroute/open-sse/services/combo.ts";
+import { resolveComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
 import {
   runImageComboTargets,
   type ImageComboDispatchResult,
-} from "@omniroute/open-sse/services/imageCombo.ts";
-import { projectComboForEndpoint } from "@omniroute/open-sse/services/combo/endpointCapabilities.ts";
-import { orderCapabilityTargets } from "@omniroute/open-sse/services/combo/capabilityTargetOrder.ts";
+} from "@fluxgatellm/open-sse/services/imageCombo.ts";
+import { projectComboForEndpoint } from "@fluxgatellm/open-sse/services/combo/endpointCapabilities.ts";
+import { orderCapabilityTargets } from "@fluxgatellm/open-sse/services/combo/capabilityTargetOrder.ts";
 import { isAllRateLimitedCredentials } from "@/app/api/v1/_shared/rateLimit";
 import {
   runImageRequestWithAccounting,
@@ -58,8 +58,8 @@ import {
 } from "@/lib/images/imageRouteModel";
 import { isMicrosoftDesignerWebProviderRetiredError } from "@/shared/constants/designerWebRetirement";
 import { resolveProxyForConnection } from "@/lib/db/settings";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
-import { isCodexFreePlan } from "@omniroute/open-sse/executors/codex/tools.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
+import { isCodexFreePlan } from "@fluxgatellm/open-sse/executors/codex/tools.ts";
 import { imageQuotaPreflightOptions } from "@/sse/services/imageQuotaSelectionPolicy";
 import { RequestBodyTooLargeError } from "@/shared/middleware/bodySizeGuard";
 import { readEditInput, type EditInput } from "./editInput.ts";

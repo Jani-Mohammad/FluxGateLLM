@@ -8,8 +8,8 @@
  */
 
 import { toNumber } from "@/shared/utils/numeric";
-import { splitCodexReasoningSuffix } from "@omniroute/open-sse/executors/codex/reasoningSuffix.ts";
-import { resolveClaudeEffortVariantBase } from "@omniroute/open-sse/handlers/chatCore/claudeEffortVariant.ts";
+import { splitCodexReasoningSuffix } from "@fluxgatellm/open-sse/executors/codex/reasoningSuffix.ts";
+import { resolveClaudeEffortVariantBase } from "@fluxgatellm/open-sse/handlers/chatCore/claudeEffortVariant.ts";
 import { isCreditMeteredProvider } from "./creditMeteredProviders";
 import { isFlatRateProvider } from "./flatRateProviders";
 

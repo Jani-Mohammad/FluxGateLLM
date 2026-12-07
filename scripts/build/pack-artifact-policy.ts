@@ -235,11 +235,11 @@ export const PACK_ARTIFACT_ROOT_ALLOWED_EXACT_PATHS: string[] = [
 ];
 
 export const PACK_ARTIFACT_ROOT_ALLOWED_PATH_PREFIXES: string[] = [
-  "@omniroute/opencode-plugin/",
+  "@fluxgatellm/opencode-plugin/",
   // #12870 shipped the v2 plugin beside its v1 sibling but never widened this
   // allowlist, so every packed file under it read as an unexpected artifact.
-  "@omniroute/opencode-plugin-v2/",
-  "@omniroute/opencode-provider/",
+  "@fluxgatellm/opencode-plugin-v2/",
+  "@fluxgatellm/opencode-provider/",
   "bin/cli/",
   // Broad open-sse + src source dirs added to package.json "files" in v3.8.21
   // to allow TypeScript-first imports from the published package.
@@ -411,7 +411,7 @@ export function parseJsonArrayOutput(
  * Paths that are NEVER publishable, whatever the allowlist says.
  *
  * Existence reason: the allowlist grants whole prefixes (e.g.
- * `@omniroute/opencode-provider/`), so a nested `node_modules` inside an allowed
+ * `@fluxgatellm/opencode-provider/`), so a nested `node_modules` inside an allowed
  * prefix used to be authorized by it. That shipped 79 MB of devDependencies
  * (tsup/esbuild/typescript) — 80% of the tarball — whenever the publish ran from
  * a machine where someone had installed inside that subpackage. `files[]` in

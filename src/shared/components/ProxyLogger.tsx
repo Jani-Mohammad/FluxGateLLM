@@ -12,9 +12,9 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { DataTableShell } from "@omniroute/ui-kit/data-table-shell";
-import { TableLoadingState } from "@omniroute/ui-kit/table-loading";
+} from "@fluxgatellm/ui-kit/table";
+import { DataTableShell } from "@fluxgatellm/ui-kit/data-table-shell";
+import { TableLoadingState } from "@fluxgatellm/ui-kit/table-loading";
 import { cn } from "@/shared/utils/cn";
 import Badge from "./Badge";
 import Button from "./Button";

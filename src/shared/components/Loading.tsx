@@ -2,13 +2,13 @@
 
 import type { HTMLAttributes } from "react";
 import { useTranslations } from "next-intl";
-import { Card, CardContent } from "@omniroute/ui-kit/card";
-import { LoadingState } from "@omniroute/ui-kit/loading-state";
-import { Skeleton as KitSkeleton } from "@omniroute/ui-kit/skeleton";
+import { Card, CardContent } from "@fluxgatellm/ui-kit/card";
+import { LoadingState } from "@fluxgatellm/ui-kit/loading-state";
+import { Skeleton as KitSkeleton } from "@fluxgatellm/ui-kit/skeleton";
 import {
   Spinner as KitSpinner,
   type SpinnerProps as KitSpinnerProps,
-} from "@omniroute/ui-kit/spinner";
+} from "@fluxgatellm/ui-kit/spinner";
 import { cn } from "@/shared/utils/cn";
 
 type SpinnerSize = "xs" | "sm" | "md" | "lg" | "xl";

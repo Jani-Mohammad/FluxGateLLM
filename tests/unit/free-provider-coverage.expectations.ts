@@ -1,4 +1,4 @@
-import type { FreeQuotaUnit } from "@omniroute/open-sse/config/freeModelCatalog.ts";
+import type { FreeQuotaUnit } from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 
 import type { ProviderExpectation, WaveRowExpectation } from "./_helpers/freeProviderWave.ts";
 

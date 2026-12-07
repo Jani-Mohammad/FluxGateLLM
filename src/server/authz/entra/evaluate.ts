@@ -8,7 +8,7 @@
  * to roughly once per user per apiKeyHelper refresh.
  */
 
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import * as log from "@/sse/utils/logger";
 import { getSsoShadowSecret, provisionSsoIdentity } from "@/lib/db/ssoIdentities";
 import { getEntraConfig } from "./config";

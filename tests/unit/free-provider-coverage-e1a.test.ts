@@ -5,8 +5,8 @@ import {
   FREE_MODEL_BUDGETS,
   FREE_TIER_BOOSTS,
   grantsFreeAccess,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { isValidModel } from "@/shared/constants/models.ts";
 
 import {

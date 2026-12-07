@@ -3,13 +3,13 @@ import { skillRegistry } from "./registry";
 import { builtinSkills } from "./builtins";
 import { memoryBuiltinHandlers, MEMORY_BUILTIN_TOOL_NAMES } from "./memoryBuiltins";
 import { detectProvider, decodeSkillToolName } from "./injection";
-import { OMNIROUTE_WEB_SEARCH_FALLBACK_TOOL_NAME } from "@omniroute/open-sse/services/webSearchFallback.ts";
-import { OMNIROUTE_WEB_FETCH_FALLBACK_TOOL_NAME } from "@omniroute/open-sse/services/webFetchInterception.ts";
+import { OMNIROUTE_WEB_SEARCH_FALLBACK_TOOL_NAME } from "@fluxgatellm/open-sse/services/webSearchFallback.ts";
+import { OMNIROUTE_WEB_FETCH_FALLBACK_TOOL_NAME } from "@fluxgatellm/open-sse/services/webFetchInterception.ts";
 import {
   toClaudeWebSearchResults,
   type ClaudeWebSearchResult,
-} from "@omniroute/open-sse/translator/helpers/claudeServerWebSearch.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+} from "@fluxgatellm/open-sse/translator/helpers/claudeServerWebSearch.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 import { runWithServerToolFence } from "./toolExecutionFence";
 import type { ExecutedToolResult, ToolCall, ExecutionContext } from "./toolLoopTypes";
 import { logger } from "../../../open-sse/utils/logger.ts";

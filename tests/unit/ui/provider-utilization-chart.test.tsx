@@ -8,7 +8,7 @@ import ProviderCharts from "@/app/(dashboard)/dashboard/analytics/components/Pro
 // The chart is the kit LineChart: the tooltip, the legend and their stacking order are the kit's.
 // The mock records what the screen hands to it.
 const chartProps: Array<Record<string, any>> = [];
-vi.mock("@omniroute/ui-kit/reporting-charts", () => ({
+vi.mock("@fluxgatellm/ui-kit/reporting-charts", () => ({
   LineChart: (props: Record<string, any>) => {
     chartProps.push(props);
     return (

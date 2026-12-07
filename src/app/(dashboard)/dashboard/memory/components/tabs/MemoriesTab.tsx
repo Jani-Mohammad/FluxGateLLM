@@ -9,7 +9,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import Icon from "@/shared/components/Icon";
 import Notice from "@/shared/components/Notice";
 import { Spinner } from "@/shared/components/Loading";

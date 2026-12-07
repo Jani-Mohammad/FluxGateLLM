@@ -10,7 +10,7 @@ import {
   SkillsShVersionSchema,
 } from "@/lib/skills/skillssh";
 import { getSkillsProviderSetting } from "@/lib/skills/providerSettings";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 const skillsshInstallSchema = z.object({
   name: z.string().min(1).max(64),

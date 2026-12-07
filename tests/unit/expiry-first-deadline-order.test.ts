@@ -20,7 +20,7 @@ import {
   resolveExpiryFirstConfig,
   resolveExpiryFirstDeadline,
   scoreExpiryFirstQuota,
-} from "@omniroute/open-sse/services/combo/quotaScoring.ts";
+} from "@fluxgatellm/open-sse/services/combo/quotaScoring.ts";
 import { updateSettingsSchema } from "@/shared/validation/settingsSchemas";
 
 const HOUR = 60 * 60 * 1000;

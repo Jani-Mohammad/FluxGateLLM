@@ -1,4 +1,4 @@
-import { antigravityClientEffortEnabled } from "@omniroute/open-sse/config/antigravityClientEffort.ts";
+import { antigravityClientEffortEnabled } from "@fluxgatellm/open-sse/config/antigravityClientEffort.ts";
 import { getAllActiveSyncedModels } from "@/lib/db/models/activeSyncedCatalog";
 import { getAllCustomModels, getAllSyncedAvailableModels, getModelIsHidden } from "@/lib/db/models";
 import { getCombos } from "@/lib/db/combos";
@@ -10,11 +10,11 @@ import { getResolvedModelCapabilities } from "@/lib/modelCapabilities";
 import { getSyncedCapabilities } from "@/lib/modelsDevSync";
 import { getModelsByProviderId } from "@/shared/constants/models";
 import { getWebComboTargets } from "@/shared/utils/webComboTargets";
-import { getImageProvider } from "@omniroute/open-sse/config/imageRegistry.ts";
+import { getImageProvider } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
 import {
   getSpeechProvider,
   getTranscriptionProvider,
-} from "@omniroute/open-sse/config/audioRegistry.ts";
+} from "@fluxgatellm/open-sse/config/audioRegistry.ts";
 import {
   AI_PROVIDERS,
   NOAUTH_PROVIDERS,
@@ -22,11 +22,11 @@ import {
   isClaudeCodeCompatibleProvider,
   isOpenAICompatibleProvider,
 } from "@/shared/constants/providers";
-import type { RegistryModel } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { getVideoProvider } from "@omniroute/open-sse/config/videoRegistry.ts";
-import { getMusicProvider } from "@omniroute/open-sse/config/musicRegistry.ts";
-import { getOcrProvider } from "@omniroute/open-sse/config/ocrRegistry.ts";
-import { appendSyncedEffortVariants } from "@omniroute/open-sse/utils/syncedEffortVariants";
+import type { RegistryModel } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { getVideoProvider } from "@fluxgatellm/open-sse/config/videoRegistry.ts";
+import { getMusicProvider } from "@fluxgatellm/open-sse/config/musicRegistry.ts";
+import { getOcrProvider } from "@fluxgatellm/open-sse/config/ocrRegistry.ts";
+import { appendSyncedEffortVariants } from "@fluxgatellm/open-sse/utils/syncedEffortVariants";
 
 type JsonRecord = Record<string, unknown>;
 

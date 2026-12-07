@@ -1,5 +1,5 @@
 import { getSupervisor } from "@/lib/services/registry";
-import { getProviderPluginManifestEntryForModel } from "@omniroute/open-sse/config/providerPluginManifestRegistry.ts";
+import { getProviderPluginManifestEntryForModel } from "@fluxgatellm/open-sse/config/providerPluginManifestRegistry.ts";
 
 export type RelayRoutingBackend = "ts" | "bifrost" | "auto";
 

@@ -1,7 +1,7 @@
 // #13593 follow-up: the own-listener self-hop token must be one value per process,
 // not one per module instance.
 //
-// Next.js bundles `@omniroute/open-sse` (it is in `transpilePackages`, not external), so
+// Next.js bundles `@fluxgatellm/open-sse` (it is in `transpilePackages`, not external), so
 // `open-sse/utils/selfHop.ts` gets one module instance per bundle/layer. The stamping
 // side is the global fetch patch, which `proxyFetch.ts` installs ONCE per process from
 // whichever copy loads first (`patchState.isPatched` lives on globalThis) — in production

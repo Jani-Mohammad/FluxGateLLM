@@ -8,7 +8,7 @@
 //   2. the specifier regex matched `import|export … from` only, so every dynamic
 //      `import("…")` was missed.
 //   3. `if (!specifier.startsWith(".")) continue` dropped every `@/` and
-//      `@omniroute/open-sse/` alias edge.
+//      `@fluxgatellm/open-sse/` alias edge.
 //
 // The live casualty is src/lib/db/settings.ts:359, which does
 // `await import("@/lib/config/runtimeSettings")` — invisible to this gate, but
@@ -52,8 +52,8 @@ const TSCONFIG = JSON.stringify({
     baseUrl: ".",
     paths: {
       "@/*": ["./src/*"],
-      "@omniroute/open-sse": ["./open-sse"],
-      "@omniroute/open-sse/*": ["./open-sse/*"],
+      "@fluxgatellm/open-sse": ["./open-sse"],
+      "@fluxgatellm/open-sse/*": ["./open-sse/*"],
     },
   },
 });
@@ -128,7 +128,7 @@ test("blind spot 2: await import() inside a function body closes the cycle", () 
 });
 
 // ---------------------------------------------------------------------------
-// Blind spot 3 — @/ and @omniroute/open-sse/ alias specifiers are dropped
+// Blind spot 3 — @/ and @fluxgatellm/open-sse/ alias specifiers are dropped
 // ---------------------------------------------------------------------------
 
 test("blind spot 3: a cycle closed through the @/ alias is detected", () => {
@@ -149,14 +149,14 @@ test("blind spot 3: a cycle closed through the @/ alias is detected", () => {
 
 test("blind spot 3: a cycle crossing trees through both alias forms is detected", () => {
   withTree((root) => {
-    // src → open-sse via `@omniroute/open-sse/*`, and back via `@/`. Both edges
+    // src → open-sse via `@fluxgatellm/open-sse/*`, and back via `@/`. Both edges
     // are invisible to the old `startsWith(".")` filter, so this cycle was
     // undetectable in exactly the shape the real repo uses (settings.ts ↔
     // runtimeSettings sit on opposite sides of the two trees).
     writeFile(
       root,
       "src/a.ts",
-      'import { b } from "@omniroute/open-sse/b";\nexport const a = () => b;\n'
+      'import { b } from "@fluxgatellm/open-sse/b";\nexport const a = () => b;\n'
     );
     writeFile(root, "open-sse/b.ts", 'import { a } from "@/a";\nexport const b = () => a;\n');
 
@@ -223,12 +223,12 @@ test("blind spot 1: the default roots include open-sse too", () => {
     writeFile(
       root,
       "open-sse/x.ts",
-      'import { y } from "@omniroute/open-sse/y";\nexport const x = () => y;\n'
+      'import { y } from "@fluxgatellm/open-sse/y";\nexport const x = () => y;\n'
     );
     writeFile(
       root,
       "open-sse/y.ts",
-      'import { x } from "@omniroute/open-sse/x";\nexport const y = () => x;\n'
+      'import { x } from "@fluxgatellm/open-sse/x";\nexport const y = () => x;\n'
     );
 
     const result = runGate(root);

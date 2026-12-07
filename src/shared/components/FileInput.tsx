@@ -7,13 +7,13 @@ import {
   FileInput as KitFileInput,
   type FileDropZoneProps,
   type FileInputProps,
-} from "@omniroute/ui-kit/file-input";
+} from "@fluxgatellm/ui-kit/file-input";
 
 export type {
   FileDropZoneProps,
   FileInputProps,
   FileRejection,
-} from "@omniroute/ui-kit/file-input";
+} from "@fluxgatellm/ui-kit/file-input";
 
 /**
  * FileTrigger — the kit wrapper that opens the native file picker from one child control,
@@ -23,10 +23,10 @@ export type {
  * `onFilesRejected`); the ref and any `data-*` attribute go to the hidden native input. Use it
  * instead of a hidden `<input type="file">` clicked through a ref.
  */
-export { FileTrigger } from "@omniroute/ui-kit/file-input";
+export { FileTrigger } from "@fluxgatellm/ui-kit/file-input";
 
 /**
- * FileInput — the kit file picker (`@omniroute/ui-kit/file-input`) with translated text
+ * FileInput — the kit file picker (`@fluxgatellm/ui-kit/file-input`) with translated text
  * defaults. The kit's `chooseLabel`, `emptyLabel` and `selectedLabel` default to English; this
  * adapter fills them from the `common` namespace, and any prop passed by the caller wins.
  * `onFilesChange` receives the files that passed `accept` / `maxSize` / `multiple`; the rest go to

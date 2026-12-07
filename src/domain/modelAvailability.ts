@@ -3,8 +3,8 @@ import {
   getModelLockoutInfo,
   clearModelLock,
   type ModelLockoutInfo,
-} from "@omniroute/open-sse/services/accountFallback";
-import { canonicalizeExactModel } from "@omniroute/open-sse/services/accountFallback/exactModelLock";
+} from "@fluxgatellm/open-sse/services/accountFallback";
+import { canonicalizeExactModel } from "@fluxgatellm/open-sse/services/accountFallback/exactModelLock";
 import { isModelExcludedByConnection } from "./connectionModelRules";
 
 export type AvailabilityReportItem = Pick<

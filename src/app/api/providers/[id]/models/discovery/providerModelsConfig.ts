@@ -1,14 +1,14 @@
 import { z } from "zod";
-import { getAntigravityModelsDiscoveryUrls } from "@omniroute/open-sse/config/antigravityUpstream.ts";
-import { isCheaperInferenceBatchVariant } from "@omniroute/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
+import { getAntigravityModelsDiscoveryUrls } from "@fluxgatellm/open-sse/config/antigravityUpstream.ts";
+import { isCheaperInferenceBatchVariant } from "@fluxgatellm/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
 import {
   getGrokBuildModelsHeaders,
   GROK_BUILD_MODELS_URL,
   GROK_BUILD_SUPPORTED_REASONING_EFFORTS,
-} from "@omniroute/open-sse/config/grokBuild.ts";
-import { grok_cliProvider } from "@omniroute/open-sse/config/providers/registry/grok-cli/index.ts";
-import { getWorkbuddyClientHeaders } from "@omniroute/open-sse/config/providerHeaderProfiles.ts";
-import { getAntigravityContentHeaders } from "@omniroute/open-sse/services/antigravityHeaders.ts";
+} from "@fluxgatellm/open-sse/config/grokBuild.ts";
+import { grok_cliProvider } from "@fluxgatellm/open-sse/config/providers/registry/grok-cli/index.ts";
+import { getWorkbuddyClientHeaders } from "@fluxgatellm/open-sse/config/providerHeaderProfiles.ts";
+import { getAntigravityContentHeaders } from "@fluxgatellm/open-sse/services/antigravityHeaders.ts";
 import { parseGeminiModelsList } from "@/lib/providerModels/geminiModelsParser";
 import { buildClaudeModelsHeaders } from "@/lib/providerModels/claudeModelsHeaders";
 import {
@@ -16,22 +16,22 @@ import {
   CLINEPASS_MODELS_ENDPOINT,
   parseClineModels,
   parseClinepassRecommendedModels,
-} from "@omniroute/open-sse/services/clinepassModels.ts";
-import { buildClaudeCodeCompatibleHeaders } from "@omniroute/open-sse/services/claudeCodeCompatible.ts";
+} from "@fluxgatellm/open-sse/services/clinepassModels.ts";
+import { buildClaudeCodeCompatibleHeaders } from "@fluxgatellm/open-sse/services/claudeCodeCompatible.ts";
 import {
   buildKimiCodeIdentityHeaders,
   getKimiCodeCliUserAgent,
   KIMI_CODING_MODELS_URL,
-} from "@omniroute/open-sse/config/providers/registry/kimi/coding/runtime.ts";
-import { ALIBABA_MODEL_STUDIO_MODELS } from "@omniroute/open-sse/config/providers/registry/alibaba/index.ts";
-import { QWEN_CLOUD_TEXT_MODELS } from "@omniroute/open-sse/config/providers/registry/qwen-cloud/index.ts";
-import { LLMTR_MODELS_URL } from "@omniroute/open-sse/config/providers/registry/llmtr/index.ts";
-import { filterAlibabaFreeEligibleModels } from "@omniroute/open-sse/services/alibabaFreeTierDiscovery.ts";
-import { shouldUseLiveAlibabaFreeModelDiscovery } from "@omniroute/open-sse/services/alibabaFreeTier.ts";
-import { isDashscopeTextModelId } from "@omniroute/open-sse/services/dashscopeTextModels.ts";
-import { extractZaiToken } from "@omniroute/open-sse/services/zaiWebCredentials.ts";
-import { buildOpencodeBackgroundHeaders } from "@omniroute/open-sse/utils/opencodeHeaders.ts";
-import { CODEBUDDY_CN_USER_AGENT } from "@omniroute/open-sse/config/providerHeaderProfiles.ts";
+} from "@fluxgatellm/open-sse/config/providers/registry/kimi/coding/runtime.ts";
+import { ALIBABA_MODEL_STUDIO_MODELS } from "@fluxgatellm/open-sse/config/providers/registry/alibaba/index.ts";
+import { QWEN_CLOUD_TEXT_MODELS } from "@fluxgatellm/open-sse/config/providers/registry/qwen-cloud/index.ts";
+import { LLMTR_MODELS_URL } from "@fluxgatellm/open-sse/config/providers/registry/llmtr/index.ts";
+import { filterAlibabaFreeEligibleModels } from "@fluxgatellm/open-sse/services/alibabaFreeTierDiscovery.ts";
+import { shouldUseLiveAlibabaFreeModelDiscovery } from "@fluxgatellm/open-sse/services/alibabaFreeTier.ts";
+import { isDashscopeTextModelId } from "@fluxgatellm/open-sse/services/dashscopeTextModels.ts";
+import { extractZaiToken } from "@fluxgatellm/open-sse/services/zaiWebCredentials.ts";
+import { buildOpencodeBackgroundHeaders } from "@fluxgatellm/open-sse/utils/opencodeHeaders.ts";
+import { CODEBUDDY_CN_USER_AGENT } from "@fluxgatellm/open-sse/config/providerHeaderProfiles.ts";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";
 import { applyConnectionCustomHeaders } from "./connectionCustomHeaders";
 import { asRecord, toNonEmptyString } from "./helpers";
@@ -40,7 +40,7 @@ import {
   nextCloudflareModelsPageUrl,
   parseCloudflareModelsSearch,
 } from "./cloudflareModels";
-import { buildChatPlaygroundModelsDiscoveryEntry } from "@omniroute/open-sse/services/chatplaygroundModels.ts";
+import { buildChatPlaygroundModelsDiscoveryEntry } from "@fluxgatellm/open-sse/services/chatplaygroundModels.ts";
 import {
   normalizeCodeBuddyCnModelsResponse,
   normalizeOpenAiLikeModelsResponse,

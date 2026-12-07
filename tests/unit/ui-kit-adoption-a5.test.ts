@@ -506,7 +506,7 @@ test("G: the compression KPI tiles are the compact kit Stat fed with numbers", (
 test("the provider utilization chart is the kit LineChart and the diversity gauge the kit RadialMeter", () => {
   const read = (rel: string) => fs.readFileSync(path.join(DASHBOARD, rel), "utf8");
   const chart = read("analytics/components/ProviderCharts.tsx");
-  assert.match(chart, /from "@omniroute\/ui-kit\/reporting-charts"/);
+  assert.match(chart, /from "@fluxgatellm\/ui-kit\/reporting-charts"/);
   assert.match(chart, /yDomain=\{\[0, 100\]\}/);
   assert.match(chart, /\bconnectNulls\b/);
   assert.doesNotMatch(chart, /from "recharts"/);

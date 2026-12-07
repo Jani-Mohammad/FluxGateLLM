@@ -1,9 +1,9 @@
 import { randomBytes } from "node:crypto";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { getDbInstance } from "./core";
 import { getExistingDbInstance } from "./singleton";
 import type { SqliteAdapter } from "./adapters/types";
-import type { PayloadDelta } from "@omniroute/open-sse/utils/proxyPayloadMetering";
+import type { PayloadDelta } from "@fluxgatellm/open-sse/utils/proxyPayloadMetering";
 
 export type TrafficRoute = {
   key: string;

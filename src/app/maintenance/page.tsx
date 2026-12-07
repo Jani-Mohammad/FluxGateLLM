@@ -5,7 +5,7 @@
 import Icon from "@/shared/components/Icon";
 import { OmniRouteLockup } from "@/shared/components/OmniRouteLogo";
 import Link from "next/link";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import Card from "@/shared/components/Card";
 import { useTranslations } from "next-intl";
 

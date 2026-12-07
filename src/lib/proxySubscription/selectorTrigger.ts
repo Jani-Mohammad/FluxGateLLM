@@ -40,7 +40,7 @@ import {
   noteProxyMemberRefusal,
   snapshotProxySetAside,
   type ProxyRefusalKind,
-} from "@omniroute/open-sse/utils/proxyRefusalMemory.ts";
+} from "@fluxgatellm/open-sse/utils/proxyRefusalMemory.ts";
 import { parseSelectorTag } from "./selectorEndpoint";
 import { noteSelectorEarlyReason } from "./selectorEarlyReasons";
 import { getGroupMembers, switchSelector, type SelectorSwitchReason } from "./selectorClient";

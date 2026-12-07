@@ -11,13 +11,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 
-import { mistralProvider } from "@omniroute/open-sse/config/providers/registry/mistral/index.ts";
-import { getUnsupportedParams } from "@omniroute/open-sse/config/providerRegistry.ts";
-import DefaultExecutor from "@omniroute/open-sse/executors/default.ts";
-import { stripUnsupportedParams } from "@omniroute/open-sse/translator/paramSupport.ts";
-import { sanitizeReasoningEffortForProvider } from "@omniroute/open-sse/executors/base/reasoningEffort.ts";
+import { mistralProvider } from "@fluxgatellm/open-sse/config/providers/registry/mistral/index.ts";
+import { getUnsupportedParams } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import DefaultExecutor from "@fluxgatellm/open-sse/executors/default.ts";
+import { stripUnsupportedParams } from "@fluxgatellm/open-sse/translator/paramSupport.ts";
+import { sanitizeReasoningEffortForProvider } from "@fluxgatellm/open-sse/executors/base/reasoningEffort.ts";
 import { normalizeDiscoveredModels } from "@/lib/providerModels/modelDiscovery";
-import { handleModeration } from "@omniroute/open-sse/handlers/moderations.ts";
+import { handleModeration } from "@fluxgatellm/open-sse/handlers/moderations.ts";
 
 test("mistralProvider declares toolNameMaxLength of 64", () => {
   assert.equal(mistralProvider.toolNameMaxLength, 64);

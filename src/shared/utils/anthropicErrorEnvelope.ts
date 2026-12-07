@@ -8,7 +8,7 @@
  * @module shared/utils/anthropicErrorEnvelope
  */
 
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 
 export type AnthropicErrorType =
   "authentication_error" | "permission_error" | "invalid_request_error";

@@ -14,7 +14,7 @@ vi.unmock("next-intl");
 vi.mock("@/shared/components/Modal", () => ({
   default: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
 }));
-vi.mock("@omniroute/ui-kit/slider", () => ({
+vi.mock("@fluxgatellm/ui-kit/slider", () => ({
   Slider: ({ disabled }: { disabled: boolean }) => <input type="range" disabled={disabled} />,
 }));
 vi.mock("@/shared/components/Icon", () => ({ default: () => null }));

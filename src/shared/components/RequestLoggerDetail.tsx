@@ -7,8 +7,8 @@ import { sortRelatedLogs } from "./requestLoggerGroups";
 import { useState, useEffect, useMemo, useRef, type ComponentProps } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useDisplayTimeZone } from "@/shared/hooks/useDisplayTimeZone";
-import { Sheet, SheetContent, SheetTitle } from "@omniroute/ui-kit/sheet";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { Sheet, SheetContent, SheetTitle } from "@fluxgatellm/ui-kit/sheet";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 import JsonTree from "@/shared/components/JsonTree";
 import { PROVIDER_COLORS, getProtocolColor, neutralBadge } from "@/shared/constants/colors";
 import {

@@ -17,7 +17,7 @@
 import { logicalCallSql } from "./logicalCallSql";
 import { getDbInstance } from "./core";
 import { normalizeProxyHostForLog } from "../proxyLogHost";
-import { sanitizeTimingMs } from "@omniroute/open-sse/utils/timingMs.ts";
+import { sanitizeTimingMs } from "@fluxgatellm/open-sse/utils/timingMs.ts";
 
 // ---------------------------------------------------------------------------
 // Queries

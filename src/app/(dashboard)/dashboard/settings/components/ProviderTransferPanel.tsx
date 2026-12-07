@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 import {
   Badge,
   Button,

@@ -1,9 +1,9 @@
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import {
   errorResponse,
   modelCooldownResponse,
   unavailableResponse,
-} from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/utils/error.ts";
 import { echoableModelLockStatus } from "../services/modelLockUpstreamStatus.ts";
 import * as log from "../utils/logger";
 

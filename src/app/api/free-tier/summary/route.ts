@@ -1,12 +1,12 @@
 import {
   computePublicFreeHeadline,
   computeRowSumMirror,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 import {
   FREE_CATALOG_CURATED_AT,
   FREE_MODEL_BUDGETS,
-} from "@omniroute/open-sse/config/freeModelCatalog.data.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.data.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import type { RadarFeedRowSum } from "@/lib/radar/feedSchema";
 import { getRadarCatalog } from "@/lib/radar";
 import { getActivePromotionsSummary } from "@/lib/radar/promotions";

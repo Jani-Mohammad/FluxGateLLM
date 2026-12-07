@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import Button from "@/shared/components/Button";
 import Modal from "@/shared/components/Modal";
 import { focusFirstInvalidField } from "@/shared/utils/focusFirstInvalidField";

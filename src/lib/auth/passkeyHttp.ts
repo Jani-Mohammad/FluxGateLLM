@@ -5,7 +5,7 @@
  */
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { shouldUseSecureAuthCookie } from "@/server/auth/mfaRouteSupport";
 import type { JWTPayload } from "jose";
 import {

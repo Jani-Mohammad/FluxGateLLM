@@ -1,7 +1,7 @@
 /**
  * tests/unit/cli-setup-opencode.test.ts
  *
- * `omniroute setup opencode` wires the bundled @omniroute/opencode-plugin into a
+ * `omniroute setup opencode` wires the bundled @fluxgatellm/opencode-plugin into a
  * local OpenCode install: copies the built plugin into `<config>/plugins/omniroute/`
  * and registers a tuple entry in `opencode.json` (idempotent, replacing the legacy
  * `opencode-omniroute-auth` entry from issue #3711).
@@ -30,7 +30,7 @@ function makeFakePluginDist() {
   fs.mkdirSync(path.join(FAKE_PLUGIN_DIR, "dist"), { recursive: true });
   fs.writeFileSync(
     path.join(FAKE_PLUGIN_DIR, "package.json"),
-    JSON.stringify({ name: "@omniroute/opencode-plugin", version: "0.0.0-test" })
+    JSON.stringify({ name: "@fluxgatellm/opencode-plugin", version: "0.0.0-test" })
   );
   fs.writeFileSync(path.join(FAKE_PLUGIN_DIR, "dist", "index.js"), "export {};\n");
   fs.writeFileSync(path.join(FAKE_PLUGIN_DIR, "dist", "index.cjs"), "module.exports = {};\n");

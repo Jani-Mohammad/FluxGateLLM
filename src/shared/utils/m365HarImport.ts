@@ -2,7 +2,7 @@ import {
   inspectM365ChatHubUrl,
   type M365CredentialParts,
   serializeM365Credential,
-} from "@omniroute/open-sse/utils/m365Credentials.ts";
+} from "@fluxgatellm/open-sse/utils/m365Credentials.ts";
 
 /**
  * Pure, transport-free helpers that extract a `copilot-m365-web` credential

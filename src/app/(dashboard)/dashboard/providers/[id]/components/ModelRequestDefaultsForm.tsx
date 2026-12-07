@@ -7,7 +7,7 @@ import {
   modelRequestDefaultsSchema,
   type ModelRequestDefaults,
   type ModelRequestDefaultsProfile,
-} from "@omniroute/open-sse/config/modelRequestDefaults";
+} from "@fluxgatellm/open-sse/config/modelRequestDefaults";
 
 type Draft = Partial<Record<keyof ModelRequestDefaults, string>>;
 type DefaultsStatus = "loading" | "loadError" | "saving" | "saved" | "invalid" | "error";

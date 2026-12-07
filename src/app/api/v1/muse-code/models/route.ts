@@ -10,8 +10,8 @@
  * modalities, limit, cost.
  */
 
-import { muse_codeProvider } from "@omniroute/open-sse/config/providers/registry/muse-code/index.ts";
-import { stripStaleEncodingHeaders } from "@omniroute/open-sse/utils/upstreamResponseHeaders.ts";
+import { muse_codeProvider } from "@fluxgatellm/open-sse/config/providers/registry/muse-code/index.ts";
+import { stripStaleEncodingHeaders } from "@fluxgatellm/open-sse/utils/upstreamResponseHeaders.ts";
 import { GET as getProviderModels } from "../../providers/[provider]/models/route";
 
 const MUSECODE_TIMESTAMP = Math.floor(Date.now() / 1000);

@@ -2,8 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Progress } from "@omniroute/ui-kit/progress";
-import { Slider } from "@omniroute/ui-kit/slider";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 import Modal from "@/shared/components/Modal";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";

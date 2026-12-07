@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import ts from "typescript";
-import { BaseExecutor } from "@omniroute/open-sse/executors/base.ts";
-import { DefaultExecutor } from "@omniroute/open-sse/executors/default.ts";
-import { getDefaultExecutor } from "@omniroute/open-sse/executors/defaultResolver.ts";
+import { BaseExecutor } from "@fluxgatellm/open-sse/executors/base.ts";
+import { DefaultExecutor } from "@fluxgatellm/open-sse/executors/default.ts";
+import { getDefaultExecutor } from "@fluxgatellm/open-sse/executors/defaultResolver.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const EXTENSIONS = [".ts", ".tsx", ".mts", ".cts", ".js", ".mjs", ".jsx", ".cjs"];
@@ -71,8 +71,8 @@ function isInternal(spec: string): boolean {
   return (
     spec.startsWith(".") ||
     spec.startsWith("@/") ||
-    spec.startsWith("@omniroute/open-sse") ||
-    spec.startsWith("@omniroute/browser-pool")
+    spec.startsWith("@fluxgatellm/open-sse") ||
+    spec.startsWith("@fluxgatellm/browser-pool")
   );
 }
 
@@ -100,12 +100,12 @@ function resolveFile(abs: string): string | null {
 
 function resolveSpecifier(fromFile: string, spec: string): string | null {
   if (spec.startsWith(".")) return resolveFile(path.resolve(path.dirname(fromFile), spec));
-  if (spec === "@omniroute/open-sse") return resolveFile(path.resolve(ROOT, "open-sse", "index"));
-  if (spec === "@omniroute/browser-pool") {
+  if (spec === "@fluxgatellm/open-sse") return resolveFile(path.resolve(ROOT, "open-sse", "index"));
+  if (spec === "@fluxgatellm/browser-pool") {
     return resolveFile(path.resolve(ROOT, "packages/browser-pool/src/index"));
   }
-  if (spec.startsWith("@omniroute/open-sse/")) {
-    return resolveFile(path.resolve(ROOT, "open-sse", spec.slice("@omniroute/open-sse/".length)));
+  if (spec.startsWith("@fluxgatellm/open-sse/")) {
+    return resolveFile(path.resolve(ROOT, "open-sse", spec.slice("@fluxgatellm/open-sse/".length)));
   }
   if (spec.startsWith("@/")) return resolveFile(path.resolve(ROOT, "src", spec.slice(2)));
   return null;

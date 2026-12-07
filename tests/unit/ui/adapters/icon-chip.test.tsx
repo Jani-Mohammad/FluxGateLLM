@@ -10,7 +10,7 @@ import { afterEach, describe, expect, it } from "vitest";
 // other adapters and get the kit's tones, sizes and shapes as they are.
 const IconChipModule = await import("@/shared/components/IconChip");
 const IconChip = IconChipModule.default;
-const { IconChip: KitIconChip } = await import("@omniroute/ui-kit/icon-chip");
+const { IconChip: KitIconChip } = await import("@fluxgatellm/ui-kit/icon-chip");
 const { default: Icon } = await import("@/shared/components/Icon");
 
 afterEach(() => cleanup());

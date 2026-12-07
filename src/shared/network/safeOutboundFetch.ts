@@ -3,12 +3,12 @@ import {
   runWithProxyContext,
   getOriginalFetch,
   resolveProxyForRequest,
-} from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import {
   registerSafeOutboundFetch,
   type RegisteredSafeOutboundFetch,
-} from "@omniroute/open-sse/utils/registeredSafeOutboundFetch.ts";
-import { isConnectGuardRefusal } from "@omniroute/open-sse/utils/connectGuardDispatcher.ts";
+} from "@fluxgatellm/open-sse/utils/registeredSafeOutboundFetch.ts";
+import { isConnectGuardRefusal } from "@fluxgatellm/open-sse/utils/connectGuardDispatcher.ts";
 import { FetchTimeoutError, fetchWithTimeout } from "@/shared/utils/fetchTimeout";
 import {
   bareHostname,

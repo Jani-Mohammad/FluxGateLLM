@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { FREE_TIER_TOS } from "@omniroute/open-sse/config/freeTierCatalog";
+import { FREE_TIER_TOS } from "@fluxgatellm/open-sse/config/freeTierCatalog";
 
 /** Explain the global auto policy without changing the provider connection flow. */
 export default function ProviderTosNotice({ providerId }: { providerId: string }) {

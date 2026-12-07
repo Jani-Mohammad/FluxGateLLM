@@ -1,9 +1,9 @@
-import { getGitHubCopilotChatUserAgent } from "@omniroute/open-sse/config/providerHeaderProfiles.ts";
+import { getGitHubCopilotChatUserAgent } from "@fluxgatellm/open-sse/config/providerHeaderProfiles.ts";
 import { GITHUB_CONFIG } from "../constants/oauth";
 import {
   discoverCopilotCapabilities,
   buildDefaultCapabilityRecord,
-} from "@omniroute/open-sse/services/githubCopilotCapabilities.ts";
+} from "@fluxgatellm/open-sse/services/githubCopilotCapabilities.ts";
 
 export const github = {
   config: GITHUB_CONFIG,

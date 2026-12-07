@@ -55,7 +55,7 @@ describe("AnimatedNumber source", () => {
   const source = readFileSync("src/shared/components/AnimatedNumber.tsx", "utf8");
 
   it("is the kit NumberTicker, with no animation loop of its own", () => {
-    expect(source).toMatch(/from "@omniroute\/ui-kit\/number-ticker"/);
+    expect(source).toMatch(/from "@fluxgatellm\/ui-kit\/number-ticker"/);
     expect(source).toMatch(/<NumberTicker\b/);
     expect(source).toMatch(/from="previous"/);
     expect(source).toMatch(/initial="static"/);

@@ -1,5 +1,5 @@
-import { createBuiltinAutoCombo } from "@omniroute/open-sse/services/autoCombo/builtinCatalog.ts";
-import { isClaudeCodeClient } from "@omniroute/open-sse/utils/cacheControlPolicy.ts";
+import { createBuiltinAutoCombo } from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog.ts";
+import { isClaudeCodeClient } from "@fluxgatellm/open-sse/utils/cacheControlPolicy.ts";
 
 /** Claude Code's default tier: plain "auto" from Claude Code is served from this family first. */
 export const CLAUDE_CODE_AUTO_ROUTE = "auto/claude-sonnet";

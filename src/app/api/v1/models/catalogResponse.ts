@@ -12,19 +12,19 @@ import {
   appendNoThinkingVariants,
   isNoThinkingAlias,
   stripNoThinkingAlias,
-} from "@omniroute/open-sse/utils/noThinkingAlias";
-import { appendClaudeEffortVariants } from "@omniroute/open-sse/utils/claudeEffortVariants";
-import { appendSyncedEffortVariants } from "@omniroute/open-sse/utils/syncedEffortVariants";
+} from "@fluxgatellm/open-sse/utils/noThinkingAlias";
+import { appendClaudeEffortVariants } from "@fluxgatellm/open-sse/utils/claudeEffortVariants";
+import { appendSyncedEffortVariants } from "@fluxgatellm/open-sse/utils/syncedEffortVariants";
 import {
   appendCcDiscoveryAliases,
   CC_DISCOVERY_PREFIX,
   isCcDiscoveryAlias,
-} from "@omniroute/open-sse/utils/ccDiscoveryAliases";
-import { isResolvableBuiltinAutoId } from "@omniroute/open-sse/services/autoCombo/builtinCatalog";
+} from "@fluxgatellm/open-sse/utils/ccDiscoveryAliases";
+import { isResolvableBuiltinAutoId } from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog";
 import {
   appendFunctionalGatewayMirrors,
   isFunctionalGatewayMirror,
-} from "@omniroute/open-sse/utils/functionalGatewayMirrors";
+} from "@fluxgatellm/open-sse/utils/functionalGatewayMirrors";
 import { isCcAliasGlobalEnabled, getCcAliasSettingsBulk } from "@/lib/db/ccDiscoveryAliases";
 import { buildCcAliasPredicate } from "./ccAliasPredicate";
 import {
@@ -32,7 +32,7 @@ import {
   getFunctionalGatewaySettingsBulk,
 } from "@/lib/db/functionalGatewayMirrors";
 import { buildFunctionalGatewayPredicate } from "./functionalGatewayPredicate";
-import { getPassthroughProviders, REGISTRY } from "@omniroute/open-sse/config/providerRegistry";
+import { getPassthroughProviders, REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry";
 import { hasEligibleConnectionForModel } from "@/domain/connectionModelRules";
 import { getActiveSyncedCatalog } from "@/lib/db/models/activeSyncedCatalog";
 import { getCustomModels } from "@/lib/db/models";

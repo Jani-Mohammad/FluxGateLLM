@@ -2,7 +2,7 @@
 
 import React from "react";
 import { useTranslations } from "next-intl";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import { Skeleton as KitSkeleton } from "@/shared/components/Loading";

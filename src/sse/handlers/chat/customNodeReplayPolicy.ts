@@ -23,8 +23,8 @@
  * without cooling the connection, and the combo latch (open-sse/services/combo/noReplayLatch.ts)
  * makes it the combo's final answer instead of resending the request to the next target.
  */
-import { markNoReplayResponse } from "@omniroute/open-sse/utils/noReplayResponse.ts";
-import { isPreSendConnectionError } from "@omniroute/open-sse/utils/proxyFetchTransportSupport.ts";
+import { markNoReplayResponse } from "@fluxgatellm/open-sse/utils/noReplayResponse.ts";
+import { isPreSendConnectionError } from "@fluxgatellm/open-sse/utils/proxyFetchTransportSupport.ts";
 
 const CUSTOM_OPENAI_COMPATIBLE_PREFIX = "openai-compatible-";
 

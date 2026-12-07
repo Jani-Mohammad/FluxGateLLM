@@ -8,7 +8,7 @@
  * @module shared/utils/apiKeyPolicy
  */
 
-import type { CompressionEngineId } from "@omniroute/open-sse/services/compression/types.ts";
+import type { CompressionEngineId } from "@fluxgatellm/open-sse/services/compression/types.ts";
 import { extractApiKey } from "@/sse/services/auth";
 import { resolveClientApiKey } from "@/sse/services/clientApiKeyResolver";
 import { getApiKeyMetadata, isModelAllowedForKey, getApiKeyById } from "@/lib/db/apiKeys";
@@ -18,19 +18,19 @@ import {
 } from "@/lib/db/apiKeySelfServiceSettings";
 import { isReservedComboName } from "@/lib/combos/autoNames";
 import { resolveStoredAutoCombo } from "@/lib/combos/storedAutoCombo";
-import { isBuiltInAutoRoute } from "@omniroute/open-sse/services/autoCombo/builtinCatalog";
+import { isBuiltInAutoRoute } from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog";
 import { getCachedComboByName, getCachedComboForModel } from "@/lib/db/readCache";
 import { isDashboardSessionAuthenticated } from "./apiAuth";
 import { isAnthropicMessagesRequest } from "./anthropicErrorEnvelope";
 import { checkBudget } from "@/domain/costRules";
 import { checkKeyQuota } from "@/domain/keyQuota";
-import { checkTokenLimits } from "@omniroute/open-sse/services/tokenLimitCounter.ts";
+import { checkTokenLimits } from "@fluxgatellm/open-sse/services/tokenLimitCounter.ts";
 import {
   errorResponse,
   buildErrorBody,
   sanitizeErrorMessage,
-} from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 import { getSsoShadowSecret } from "@/lib/db/ssoIdentities";
 import { AUTHZ_HEADER_AUTH_ID, AUTHZ_HEADER_AUTH_KIND } from "@/server/authz/headers";

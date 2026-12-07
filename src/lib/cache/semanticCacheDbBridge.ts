@@ -1,8 +1,8 @@
 import { getUserDatabaseSettings } from "@/lib/db/databaseSettings";
 import { getDbInstance } from "@/lib/db/core";
 import { decryptConnectionFields } from "@/lib/db/encryption";
-import { registerSemanticCacheConfigResolver } from "@omniroute/open-sse/config/semanticCacheConfig.ts";
-import { resolveEmbeddingCredentials } from "@omniroute/open-sse/services/cache/embeddingEndpoint";
+import { registerSemanticCacheConfigResolver } from "@fluxgatellm/open-sse/config/semanticCacheConfig.ts";
+import { resolveEmbeddingCredentials } from "@fluxgatellm/open-sse/services/cache/embeddingEndpoint";
 
 let registered = false;
 

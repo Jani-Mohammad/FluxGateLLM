@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { resolveAntigravityCreditsMode } from "@omniroute/open-sse/services/antigravityCredits.ts";
+import { resolveAntigravityCreditsMode } from "@fluxgatellm/open-sse/services/antigravityCredits.ts";
 import {
   getSettings,
   getSettingsRevision,
@@ -26,7 +26,7 @@ import {
   getUpstreamProxyConfig,
 } from "@/lib/db/upstreamProxy";
 import { getProviderConnections } from "@/lib/db/providers";
-import { clearCliproxyapiUrlCache } from "@omniroute/open-sse/executors/cliproxyapi.ts";
+import { clearCliproxyapiUrlCache } from "@fluxgatellm/open-sse/executors/cliproxyapi.ts";
 import {
   ensurePersistentManagementPasswordHash,
   getStoredManagementPassword,

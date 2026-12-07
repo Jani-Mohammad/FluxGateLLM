@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import ReactMarkdown, { type Components } from "react-markdown";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import { Button, Card } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { ViewerStatus } from "./ChangelogStates";

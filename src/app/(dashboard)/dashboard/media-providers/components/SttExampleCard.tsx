@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import Button from "@/shared/components/Button";
 import { FileTrigger, type FileRejection } from "@/shared/components/FileInput";
 import Select from "@/shared/components/Select";

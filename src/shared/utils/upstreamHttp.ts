@@ -1,1 +1,1 @@
-export * from "@omniroute/open-sse/utils/upstreamHttp.ts";
+export * from "@fluxgatellm/open-sse/utils/upstreamHttp.ts";

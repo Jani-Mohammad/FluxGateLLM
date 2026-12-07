@@ -11,8 +11,8 @@ import { spawn, type ChildProcess } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { isLoopbackHostname } from "@omniroute/open-sse/utils/urlHost.ts";
-import { freeTierRelayUrl } from "@omniroute/open-sse/executors/opencodeFreeTierContract.ts";
+import { isLoopbackHostname } from "@fluxgatellm/open-sse/utils/urlHost.ts";
+import { freeTierRelayUrl } from "@fluxgatellm/open-sse/executors/opencodeFreeTierContract.ts";
 
 let child: ChildProcess | null = null;
 

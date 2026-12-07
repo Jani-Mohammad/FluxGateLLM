@@ -9,7 +9,7 @@
  */
 
 import { randomBytes } from "crypto";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { v4 as uuidv4 } from "uuid";
 import { getDbInstance, rowToCamel } from "./core";
 

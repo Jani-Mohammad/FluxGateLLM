@@ -348,7 +348,7 @@ const WORD_CHAR_RE = /[A-Za-z0-9_$]/;
 const WHITESPACE_RE = /\s/;
 const MODULE_FILE_RE = /\.[cm]?[jt]sx?$/;
 const ALIASES = [
-  ["@omniroute/open-sse/", "open-sse/"],
+  ["@fluxgatellm/open-sse/", "open-sse/"],
   ["@/", "src/"],
 ];
 // Bounded whitespace: two adjacent unbounded \s* around the optional "(" would backtrack.

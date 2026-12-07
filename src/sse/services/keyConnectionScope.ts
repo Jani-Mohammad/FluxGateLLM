@@ -26,8 +26,8 @@
  * Unrestricted keys and keyless/local callers get `allowedConnections: null`
  * and no combo gate, so their selection is exactly what it was before.
  */
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import { isModelAllowedForKey } from "@/lib/db/apiKeys";
 import { constrainConnectionsToQuota, resolveQuotaKeyScope } from "@/lib/quota/quotaKey";
 import { intersectAllowedConnectionIds } from "@/sse/handlers/chat/connectionConstraints";
@@ -48,7 +48,7 @@ export {
   scopeComboTargetsForKey,
   withoutKeyScopeBlocked,
   type ComboKeyScope,
-} from "@omniroute/open-sse/services/comboKeyScope.ts";
+} from "@fluxgatellm/open-sse/services/comboKeyScope.ts";
 
 /**
  * Never matches a real connection id. An empty allow-list means "no filter"

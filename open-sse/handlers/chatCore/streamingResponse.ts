@@ -71,7 +71,7 @@ import { appendGoogleDailyQuotaViolation } from "../../services/googleDailyQuota
 import { captureQuotaFailureForCallLog } from "./quotaFailureLogging.ts";
 
 import { updateProviderConnection, getProviderConnectionById } from "@/lib/db/providers";
-import { wasRefreshTokenRotated } from "@omniroute/open-sse/services/refreshSerializer.ts";
+import { wasRefreshTokenRotated } from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
 
 import {
   createSafeAbortError,

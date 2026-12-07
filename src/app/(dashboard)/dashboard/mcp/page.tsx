@@ -2,10 +2,10 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { interpolateNodes, nodeArgs } from "@/shared/utils/interpolateNodes";
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
-import { Switch } from "@omniroute/ui-kit/switch";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
+import { Switch } from "@fluxgatellm/ui-kit/switch";
 import { Card } from "@/shared/components";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";

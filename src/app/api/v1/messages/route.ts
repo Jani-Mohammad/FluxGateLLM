@@ -1,7 +1,7 @@
 import { handleChat } from "@/sse/handlers/chat";
 import { generateRequestId } from "@/shared/utils/requestId";
 import { resolveIncomingCorrelationId } from "@/shared/utils/correlationPreserve.ts";
-import { initTranslators } from "@omniroute/open-sse/translator/index.ts";
+import { initTranslators } from "@fluxgatellm/open-sse/translator/index.ts";
 import { withInjectionGuard } from "@/middleware/promptInjectionGuard";
 import { withChatAdmission } from "@/shared/middleware/withChatAdmission";
 import { requireJsonContentType } from "@/shared/middleware/requireJsonContentType";
@@ -9,10 +9,10 @@ import { enforceClientApiRouteAuth } from "@/shared/utils/clientApiRouteAuth";
 import {
   withEarlyStreamKeepalive,
   ANTHROPIC_PING_FRAME,
-} from "@omniroute/open-sse/utils/earlyStreamKeepalive";
-import { createStreamDeadlineSignal } from "@omniroute/open-sse/utils/streamDeadlineSignal";
-import { resolveKeepaliveThreshold } from "@omniroute/open-sse/utils/keepaliveThreshold";
-import { resolveStreamFlag } from "@omniroute/open-sse/utils/aiSdkCompat";
+} from "@fluxgatellm/open-sse/utils/earlyStreamKeepalive";
+import { createStreamDeadlineSignal } from "@fluxgatellm/open-sse/utils/streamDeadlineSignal";
+import { resolveKeepaliveThreshold } from "@fluxgatellm/open-sse/utils/keepaliveThreshold";
+import { resolveStreamFlag } from "@fluxgatellm/open-sse/utils/aiSdkCompat";
 import {
   getBifrostRoutingConfig,
   resolveRelayRoutingBackend,

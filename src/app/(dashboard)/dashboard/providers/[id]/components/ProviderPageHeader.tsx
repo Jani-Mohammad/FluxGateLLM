@@ -5,7 +5,7 @@ import Icon from "@/shared/components/Icon";
 // Phase 1t.1 extraction — Issue #3501
 import Link from "next/link";
 import type { ComponentProps } from "react";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { Button } from "@/shared/components";
 import ProviderIcon from "@/shared/components/ProviderIcon";
 import { flowColorAlpha } from "@/shared/components/flow/edgeStyles";

@@ -6,7 +6,7 @@ import Icon from "@/shared/components/Icon";
 import Badge from "@/shared/components/Badge";
 import type { AgentSkill } from "@/lib/agentSkills/types";
 import type { JSX } from "react";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import IconChip from "@/shared/components/IconChip";
 
 interface SkillCardProps {

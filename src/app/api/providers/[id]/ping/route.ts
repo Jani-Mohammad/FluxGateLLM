@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { pingCodexAccountNow, type ManualPingResult } from "@/lib/services/quotaAutoPingManual";
 
 /**

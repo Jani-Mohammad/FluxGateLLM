@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Tile } from "@omniroute/ui-kit/tile";
+import { Tile } from "@fluxgatellm/ui-kit/tile";
 import { aggregateComboEventsToSets } from "@/app/(dashboard)/dashboard/combos/live/fleetAggregation";
 import type { ComboEventInput } from "@/app/(dashboard)/dashboard/combos/live/comboFlowModel";
 import Button from "@/shared/components/Button";

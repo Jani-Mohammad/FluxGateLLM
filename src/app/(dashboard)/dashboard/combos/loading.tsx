@@ -1,4 +1,4 @@
-import { Skeleton } from "@omniroute/ui-kit/skeleton";
+import { Skeleton } from "@fluxgatellm/ui-kit/skeleton";
 import { CardSkeleton } from "@/shared/components/Loading";
 
 export default function Loading() {

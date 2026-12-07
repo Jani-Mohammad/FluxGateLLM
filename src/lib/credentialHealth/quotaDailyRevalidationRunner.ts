@@ -21,7 +21,7 @@ import {
   clearModelLock,
   getAllModelLockouts,
   type ModelLockoutInfo,
-} from "@omniroute/open-sse/services/accountFallback.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";
 import {
   probeLockedModel,
@@ -34,7 +34,7 @@ import {
   MAX_DAILY_REVALIDATIONS_PER_SWEEP,
   selectDailyRevalidations,
   type DailyRevalidationCandidate,
-} from "@omniroute/open-sse/services/quotaDailyRevalidation.ts";
+} from "@fluxgatellm/open-sse/services/quotaDailyRevalidation.ts";
 
 export const QUOTA_DAILY_REVALIDATION_FLAG = "QUOTA_DAILY_REVALIDATION";
 

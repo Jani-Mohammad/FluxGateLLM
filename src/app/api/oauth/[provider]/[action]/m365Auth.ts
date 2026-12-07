@@ -5,8 +5,8 @@ import { M365_NATIVE_REDIRECT_URI } from "@/lib/oauth/providers/copilot-m365-web
 import { persistOAuthConnection } from "@/lib/oauth/connectionPersistence";
 import { getProviderConnections } from "@/lib/db/providers";
 import { resolveProxyForProvider } from "@/models";
-import { runWithProxyContextOrDirect } from "@omniroute/open-sse/utils/proxyFetch.ts";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { runWithProxyContextOrDirect } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 
 const provider = "copilot-m365-web";
 const id = z.string().min(1).max(256).optional();

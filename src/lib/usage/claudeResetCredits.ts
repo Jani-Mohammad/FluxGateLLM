@@ -10,14 +10,14 @@ import {
   parseAllClaudeResetCredits,
   resolveClaudeOrganizationUuid,
   type ClaudeResetCreditList,
-} from "@omniroute/open-sse/services/claudeLimitReset.ts";
+} from "@fluxgatellm/open-sse/services/claudeLimitReset.ts";
 import {
   fetchAndSeedClaudeResetCreditUsage,
   forgetClaudeResetCreditCount,
-} from "@omniroute/open-sse/services/claudeResetCreditCount.ts";
-import { expireClaudeUsageCache } from "@omniroute/open-sse/services/usage/claude.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/services/claudeResetCreditCount.ts";
+import { expireClaudeUsageCache } from "@fluxgatellm/open-sse/services/usage/claude.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 
 export type { ClaudeResetCreditList };
 

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer } from "recharts";
-import { chartTheme } from "@omniroute/ui-kit/chart-theme";
+import { chartTheme } from "@fluxgatellm/ui-kit/chart-theme";
 import type { PoolUsageSnapshot } from "@/lib/quota/types";
 
 export interface BurnRateChartInnerProps {

@@ -251,7 +251,7 @@ test("CLI: plan reads stdin and prints the Vitest command of real colocated test
     "tests/unit/ui/compression-guidance-7530.test.tsx",
     "src/app/(dashboard)/dashboard/cache/__tests__/CachePage.test.tsx",
     "open-sse/mcp-server/__tests__/a2aLifecycle.test.ts",
-    "@omniroute/opencode-plugin-v2/tests/api-package.test.ts",
+    "@fluxgatellm/opencode-plugin-v2/tests/api-package.test.ts",
   ];
   for (const file of files) assert.ok(fs.existsSync(path.join(REPO_ROOT, file)), file);
   const { NODE_TEST_CONTEXT: _context, GITHUB_STEP_SUMMARY: _summary, ...env } = process.env;
@@ -285,7 +285,7 @@ test("CLI: plan reads stdin and prints the Vitest command of real colocated test
   assert.ok(!mcp.includes("tests/unit/ui/compression-guidance-7530.test.tsx"));
   // Collected by no suite of this job: listed, never run.
   const rest = run.stdout.slice(run.stdout.indexOf("- not run here"));
-  assert.ok(rest.includes("@omniroute/opencode-plugin-v2/tests/api-package.test.ts"));
+  assert.ok(rest.includes("@fluxgatellm/opencode-plugin-v2/tests/api-package.test.ts"));
   assert.doesNotMatch(run.stdout, /Test Files|RUN {2}v/, "plan must not start Vitest");
 });
 

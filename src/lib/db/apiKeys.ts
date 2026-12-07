@@ -6,8 +6,8 @@ import {
   parseApiKeyCodexServiceMode,
   type ApiKeyCodexServiceMode,
 } from "../../shared/constants/codexServiceMode";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
-import type { CompressionEngineId } from "@omniroute/open-sse/services/compression/types.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
+import type { CompressionEngineId } from "@fluxgatellm/open-sse/services/compression/types.ts";
 import { v4 as uuidv4 } from "uuid";
 import { getDbInstance } from "./core";
 import { backupDbFile } from "./backup";
@@ -23,8 +23,8 @@ import {
   parseApiKeyUsageLimitFields,
 } from "./apiKeyUsageLimitFields";
 import { setNoLog } from "../compliance/noLog";
-import { resolveModelAlias } from "@omniroute/open-sse/services/modelDeprecation.ts";
-import { stripNoThinkingAlias } from "@omniroute/open-sse/utils/noThinkingAlias.ts";
+import { resolveModelAlias } from "@fluxgatellm/open-sse/services/modelDeprecation.ts";
+import { stripNoThinkingAlias } from "@fluxgatellm/open-sse/utils/noThinkingAlias.ts";
 import { getProviderAlias, resolveProviderId } from "@/shared/constants/providers";
 import { isReservedProviderPrefix } from "@/shared/constants/reservedProviderPrefixes";
 import { evaluateModelAccess } from "@/domain/modelAccessPolicy";

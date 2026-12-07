@@ -10,8 +10,8 @@
  */
 import type { PrepareFalInput } from "../handlers/fal/compatibility.ts";
 import { getComboByName, getCombos } from "@/lib/db/combos";
-import { resolveComboTargets } from "@omniroute/open-sse/services/combo.ts";
-import { getImageModelEntry, parseImageModel } from "@omniroute/open-sse/config/imageRegistry.ts";
+import { resolveComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
+import { getImageModelEntry, parseImageModel } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,
@@ -22,8 +22,8 @@ import {
   isKeyScopeBlockedCredentials,
   scopeComboTargetsForKey,
   type ComboKeyScope,
-} from "@omniroute/open-sse/services/comboKeyScope.ts";
-import { handleImageGeneration } from "@omniroute/open-sse/handlers/imageGeneration.ts";
+} from "@fluxgatellm/open-sse/services/comboKeyScope.ts";
+import { handleImageGeneration } from "@fluxgatellm/open-sse/handlers/imageGeneration.ts";
 import { attachOmniRouteMetaHeaders } from "@/domain/omnirouteResponseMeta";
 import { generateRequestId } from "@/shared/utils/requestId";
 import {
@@ -31,8 +31,8 @@ import {
   runImageRequestWithAccounting,
 } from "@/lib/usage/imageRequestAccounting";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import * as logger from "@/sse/utils/logger";
 import {
   isTerminalMediaFailure,

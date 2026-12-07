@@ -11,7 +11,7 @@
 import { BaseGuardrail, type GuardrailContext, type GuardrailResult } from "./base";
 import { isReservedComboName } from "@/lib/combos/autoNames";
 import { resolveStoredAutoCombo } from "@/lib/combos/storedAutoCombo";
-import { isBuiltInAutoRoute } from "@omniroute/open-sse/services/autoCombo/builtinCatalog";
+import { isBuiltInAutoRoute } from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog";
 import { getSettings as defaultGetSettings } from "@/lib/db/settings";
 import { getResolvedModelCapabilities } from "@/lib/modelCapabilities";
 import { getProviderNodePrefixSync } from "@/lib/db/providers/nodePrefix";
@@ -27,7 +27,7 @@ import {
   ensureBase64ImagesForClaudeWire,
 } from "./visionBridgeHelpers";
 import { fetch as undiciFetch } from "undici";
-import { detectMediaParts } from "@omniroute/open-sse/utils/mediaParts";
+import { detectMediaParts } from "@fluxgatellm/open-sse/utils/mediaParts";
 import {
   getVisionBridgeConfig,
   isVisionBridgeForcedModel,
@@ -40,7 +40,7 @@ import {
   isProviderConnectionUsable,
   hasUsableCredentialsForModel,
 } from "./visionBridgeCredentials";
-import { MAX_COMBO_DEPTH } from "@omniroute/open-sse/services/combo/comboPredicates.ts";
+import { MAX_COMBO_DEPTH } from "@fluxgatellm/open-sse/services/combo/comboPredicates.ts";
 import { combineCredentialChecks, resolveVisionBridgeKeyScope } from "./visionBridgeKeyScope";
 
 export { isProviderConnectionUsable, hasUsableCredentialsForModel };

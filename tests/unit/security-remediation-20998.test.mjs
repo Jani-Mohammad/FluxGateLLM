@@ -25,7 +25,7 @@
 //
 // Follow-up review findings (independent review of the first cut, REQUEST_CHANGES):
 //   #20999 — the undici guards must cover EVERY audit scope lockfile (electron and
-//            @omniroute/opencode-plugin-v2 shipped affected copies too).
+//            @fluxgatellm/opencode-plugin-v2 shipped affected copies too).
 //   #21001 — the transitive postinstall warm-up (scripts/postinstall.mjs →
 //            bin/cli/runtime/sqliteRuntime.mjs) also performed an unpinned
 //            `npm install better-sqlite3@^13.0.2`; the Android rebuild must
@@ -143,7 +143,7 @@ test("undici: every locked release line in every scope is at or above its fixed 
 });
 
 test("undici: the root and every scoped lockfile agree on the fixed release lines", () => {
-  // electron ships the 7.x line, @omniroute/opencode-plugin-v2 the 8.x line;
+  // electron ships the 7.x line, @fluxgatellm/opencode-plugin-v2 the 8.x line;
   // both were missed by the first cut of this fix (#20999).
   const electron = lockedUndiciEntries("electron");
   assert.ok(electron.length > 0, "electron/package-lock.json must lock undici");
@@ -151,7 +151,7 @@ test("undici: the root and every scoped lockfile agree on the fixed release line
     assert.equal(tuple(entry.version)[0], 7, `electron stays on the 7.x line: ${entry.version}`);
     assert.ok(atLeast(entry.version, UNDICI_FIXED[7]));
   }
-  const pluginV2 = lockedUndiciEntries("@omniroute/opencode-plugin-v2");
+  const pluginV2 = lockedUndiciEntries("@fluxgatellm/opencode-plugin-v2");
   assert.ok(pluginV2.length > 0, "opencode-plugin-v2/package-lock.json must lock undici");
   for (const entry of pluginV2) {
     if (entry.path.includes("node-gyp")) continue; // 6.x, outside the advisory
@@ -183,7 +183,7 @@ test("undici: manifest floors cannot resolve back to a vulnerable version", () =
   );
 
   // #20999: the scoped manifests need their own floors, otherwise a fresh
-  // `npm install` inside electron/ or @omniroute/opencode-plugin-v2/ re-resolves
+  // `npm install` inside electron/ or @fluxgatellm/opencode-plugin-v2/ re-resolves
   // the vulnerable version even though the root lockfile is clean.
   const electron = readJson("electron/package.json");
   const electronRange = electron.overrides?.undici;
@@ -191,7 +191,7 @@ test("undici: manifest floors cannot resolve back to a vulnerable version", () =
     electronRange && atLeast(rangeFloor(electronRange), UNDICI_FIXED[7]),
     `electron overrides.undici "${electronRange}" still allows 7.30.1 — raise it to ^7.30.2+`
   );
-  const pluginV2 = readJson("@omniroute/opencode-plugin-v2/package.json");
+  const pluginV2 = readJson("@fluxgatellm/opencode-plugin-v2/package.json");
   const pluginRange =
     pluginV2.overrides?.["undici@8"] ?? pluginV2.overrides?.undici ?? pluginV2.dependencies?.undici;
   assert.ok(
@@ -514,10 +514,10 @@ test("lockfiles: every undici entry in every scope is registry-pinned with sha51
 });
 
 test("lockfiles: the scoped undici copies sit on their fixed release lines", () => {
-  // electron ships the 7.x line and @omniroute/opencode-plugin-v2 the 8.x line;
+  // electron ships the 7.x line and @fluxgatellm/opencode-plugin-v2 the 8.x line;
   // both must be at/above the advisory's fixed version, and the unrelated 6.x
   // copy under node-gyp must stay untouched (outside the affected ranges).
-  for (const scope of ["electron", "@omniroute/opencode-plugin-v2"]) {
+  for (const scope of ["electron", "@fluxgatellm/opencode-plugin-v2"]) {
     const lock = readJson(`${scope}/package-lock.json`);
     const entries = Object.entries(lock.packages ?? {}).filter(([p]) =>
       /(^|\/)node_modules\/undici$/.test(p)

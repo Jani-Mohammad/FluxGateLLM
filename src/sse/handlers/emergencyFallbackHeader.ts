@@ -1,12 +1,12 @@
-import { inheritLocalProcessPressureResponse } from "@omniroute/open-sse/utils/localPressureResponse.ts";
-import { inheritTrustedLocalRateLimitResponse } from "@omniroute/open-sse/services/rateLimitManager/errors.ts";
+import { inheritLocalProcessPressureResponse } from "@fluxgatellm/open-sse/utils/localPressureResponse.ts";
+import { inheritTrustedLocalRateLimitResponse } from "@fluxgatellm/open-sse/services/rateLimitManager/errors.ts";
 import {
   EMERGENCY_FALLBACK_CONFIG,
   isFallbackDecision,
   shouldUseFallback,
   type EmergencyFallbackConfig,
   type FallbackResult,
-} from "@omniroute/open-sse/services/emergencyFallback.ts";
+} from "@fluxgatellm/open-sse/services/emergencyFallback.ts";
 import {
   catalogContainsModel,
   getActiveSyncedCatalog,

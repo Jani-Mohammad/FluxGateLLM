@@ -4,22 +4,22 @@ import { handleChat } from "@/sse/handlers/chat";
 import { logAdmissionRejection } from "@/sse/handlers/admissionRejectionLog";
 import { generateRequestId } from "@/shared/utils/requestId";
 import { resolveIncomingCorrelationId } from "@/shared/utils/correlationPreserve.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { resolveRequestAutoControls } from "@omniroute/open-sse/services/autoCombo/requestControls.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { resolveRequestAutoControls } from "@fluxgatellm/open-sse/services/autoCombo/requestControls.ts";
 import {
   handleSelfHostedCompletions,
   isSelfHostedEntryConfigured,
-} from "@omniroute/open-sse/services/selfHostedEntry.ts";
-import { initTranslators } from "@omniroute/open-sse/translator/index.ts";
+} from "@fluxgatellm/open-sse/services/selfHostedEntry.ts";
+import { initTranslators } from "@fluxgatellm/open-sse/translator/index.ts";
 import { createInjectionGuard } from "@/middleware/promptInjectionGuard";
-import { acceptHeaderForcesStream } from "@omniroute/open-sse/utils/aiSdkCompat.ts";
+import { acceptHeaderForcesStream } from "@fluxgatellm/open-sse/utils/aiSdkCompat.ts";
 import {
   OPENAI_CHAT_ERROR_FRAME,
   OPENAI_KEEPALIVE_FRAME,
   OPENAI_STARTUP_FRAME,
-} from "@omniroute/open-sse/utils/earlyStreamKeepalive";
-import { createStreamDeadlineSignal } from "@omniroute/open-sse/utils/streamDeadlineSignal";
-import { resolveKeepaliveThreshold } from "@omniroute/open-sse/utils/keepaliveThreshold";
+} from "@fluxgatellm/open-sse/utils/earlyStreamKeepalive";
+import { createStreamDeadlineSignal } from "@fluxgatellm/open-sse/utils/streamDeadlineSignal";
+import { resolveKeepaliveThreshold } from "@fluxgatellm/open-sse/utils/keepaliveThreshold";
 import {
   admitChatRequest,
   admitChatStructure,

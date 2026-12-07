@@ -5,16 +5,16 @@
  * Static registrations are positive evidence. Unknown dynamic/gateway providers
  * remain "unknown", not falsely labeled supported or rejected.
  */
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry";
-import { getEmbeddingProvider } from "@omniroute/open-sse/config/embeddingRegistry";
-import { getRerankProvider } from "@omniroute/open-sse/config/rerankRegistry";
-import { getImageProvider } from "@omniroute/open-sse/config/imageRegistry";
-import { getVideoProvider } from "@omniroute/open-sse/config/videoRegistry";
-import { getMusicProvider } from "@omniroute/open-sse/config/musicRegistry";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry";
+import { getEmbeddingProvider } from "@fluxgatellm/open-sse/config/embeddingRegistry";
+import { getRerankProvider } from "@fluxgatellm/open-sse/config/rerankRegistry";
+import { getImageProvider } from "@fluxgatellm/open-sse/config/imageRegistry";
+import { getVideoProvider } from "@fluxgatellm/open-sse/config/videoRegistry";
+import { getMusicProvider } from "@fluxgatellm/open-sse/config/musicRegistry";
 import {
   getSpeechProvider,
   getTranscriptionProvider,
-} from "@omniroute/open-sse/config/audioRegistry";
+} from "@fluxgatellm/open-sse/config/audioRegistry";
 import {
   isTrustedEndpointCapabilitySource,
   normalizeModelSupportedEndpoints,

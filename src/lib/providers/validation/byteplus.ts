@@ -1,6 +1,6 @@
-import { getByteplusBaseUrl } from "@omniroute/open-sse/config/byteplus.ts";
-import { byteplusProvider } from "@omniroute/open-sse/config/providers/registry/byteplus/index.ts";
-import { parseUpstreamError, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { getByteplusBaseUrl } from "@fluxgatellm/open-sse/config/byteplus.ts";
+import { byteplusProvider } from "@fluxgatellm/open-sse/config/providers/registry/byteplus/index.ts";
+import { parseUpstreamError, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { buildBearerHeaders } from "./headers";
 import { validateOpenAILikeProvider } from "./openaiFormat";
 import { validationWrite } from "./transport";

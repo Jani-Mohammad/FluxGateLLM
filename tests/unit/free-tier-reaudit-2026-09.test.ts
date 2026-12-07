@@ -6,9 +6,9 @@ import {
   FREE_MODEL_BUDGETS,
   RETIRED_FREE_ROWS,
   computeFreeModelTotals,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { FREE_TIER_BUDGETS } from "@omniroute/open-sse/config/freeTierCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { FREE_TIER_BUDGETS } from "@fluxgatellm/open-sse/config/freeTierCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 
 /**
  * 2026-09-02 re-audit against the providers' own pages — the official pages

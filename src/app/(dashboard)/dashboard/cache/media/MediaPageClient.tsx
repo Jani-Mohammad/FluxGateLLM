@@ -1,13 +1,13 @@
 "use client";
 
-import { Disclosure, DisclosureContent, DisclosureTrigger } from "@omniroute/ui-kit/disclosure";
+import { Disclosure, DisclosureContent, DisclosureTrigger } from "@fluxgatellm/ui-kit/disclosure";
 import { useId, useRef, useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { Field } from "@omniroute/ui-kit/field";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Icon from "@/shared/components/Icon";
@@ -18,13 +18,13 @@ import SegmentedControl, {
 } from "@/shared/components/SegmentedControl";
 import Select from "@/shared/components/Select";
 import Textarea from "@/shared/components/Textarea";
-import { IMAGE_PROVIDERS } from "@omniroute/open-sse/config/imageRegistryData.ts";
-import { VIDEO_PROVIDERS } from "@omniroute/open-sse/config/videoRegistry.ts";
-import { MUSIC_PROVIDERS } from "@omniroute/open-sse/config/musicRegistry.ts";
+import { IMAGE_PROVIDERS } from "@fluxgatellm/open-sse/config/imageRegistryData.ts";
+import { VIDEO_PROVIDERS } from "@fluxgatellm/open-sse/config/videoRegistry.ts";
+import { MUSIC_PROVIDERS } from "@fluxgatellm/open-sse/config/musicRegistry.ts";
 import {
   AUDIO_SPEECH_PROVIDERS,
   AUDIO_TRANSCRIPTION_PROVIDERS,
-} from "@omniroute/open-sse/config/audioRegistry.ts";
+} from "@fluxgatellm/open-sse/config/audioRegistry.ts";
 import { toProviderModels, type ProviderModelGroup } from "./mediaProviderModels";
 import {
   collectConnectedProviderIds,

@@ -1,16 +1,16 @@
 /** Web endpoints use the existing combo engine, with native search/fetch dispatch callbacks. */
-import { handleComboChat } from "@omniroute/open-sse/services/combo.ts";
-import type { ComboLike, ResolvedComboTarget } from "@omniroute/open-sse/services/combo/types.ts";
+import { handleComboChat } from "@fluxgatellm/open-sse/services/combo.ts";
+import type { ComboLike, ResolvedComboTarget } from "@fluxgatellm/open-sse/services/combo/types.ts";
 import {
   narrowMediaConnectionScope,
   pinnedConnectionIds,
-} from "@omniroute/open-sse/services/mediaComboFallback.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/services/mediaComboFallback.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getComboByName, getCombos } from "@/lib/db/combos";
 import { createComboTargetKeyGate } from "@/sse/services/keyConnectionScope";
 import * as log from "@/sse/utils/logger";
 import type { ApiKeyPolicyResult } from "@/shared/utils/apiKeyPolicy";
-import { targetProvider } from "@omniroute/open-sse/services/combo/endpointCapabilities.ts";
+import { targetProvider } from "@fluxgatellm/open-sse/services/combo/endpointCapabilities.ts";
 
 interface WebComboOptions {
   name: string;

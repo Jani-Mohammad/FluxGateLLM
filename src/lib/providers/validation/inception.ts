@@ -9,7 +9,7 @@
  * `POST /v1/chat/completions` is the authenticated route (401 for a bad key), so a single
  * 1-token probe there is the correct auth check — the same remedy applied to Zylo (#13828).
  */
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { normalizeBaseUrl, resolveV1ChatCompletionsUrl } from "./urlHelpers";
 import { buildBearerHeaders } from "./headers";
 import { validateDirectChatProvider } from "./directChatProbe";

@@ -6,13 +6,13 @@
  * connection/reasoning overrides resolve to a concrete model afterwards, so the
  * same key must admit that concrete model too before any upstream dispatch.
  */
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import { isModelAllowedForKey, isModelBlockedByPatterns } from "@/lib/db/apiKeys";
 import { resolveEnforcedPolicyKey } from "@/shared/utils/apiKeyPolicy";
 import { usesNativeRequiredApiKeyTransport } from "@/shared/utils/requiredApiKeyContext";
 import { rejectUnavailableRequiredApiKeyStream } from "@/shared/utils/requiredApiKeyTransport";
-import { getProviderSearchPool } from "@omniroute/open-sse/services/providerConnectionPool.ts";
+import { getProviderSearchPool } from "@fluxgatellm/open-sse/services/providerConnectionPool.ts";
 import { getCachedProviderNodes } from "@/lib/db/readCache";
 import { getProviderById, resolveProviderId } from "@/shared/constants/providers";
 import { withHiddenModelGate } from "./hiddenModelGate.ts";

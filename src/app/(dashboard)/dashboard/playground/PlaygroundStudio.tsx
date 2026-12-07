@@ -6,7 +6,7 @@ import dynamic from "next/dynamic";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import type { StreamMetrics } from "@/shared/schemas/playground";
 import { SegmentedPanel, SegmentedTabs } from "@/shared/components/SegmentedControl";
 import StudioTopBar, { type StudioTab } from "./components/StudioTopBar";

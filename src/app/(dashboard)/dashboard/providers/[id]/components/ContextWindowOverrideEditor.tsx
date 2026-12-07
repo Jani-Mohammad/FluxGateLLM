@@ -10,7 +10,7 @@
  * Opt-in: a row without an `onSave` callback renders nothing from this module.
  */
 import React, { useEffect, useRef, useState } from "react";
-import { Input as KitInput, type InputProps as KitInputProps } from "@omniroute/ui-kit/input";
+import { Input as KitInput, type InputProps as KitInputProps } from "@fluxgatellm/ui-kit/input";
 import { Button, CapabilityBadge } from "@/shared/components";
 import { parseContextWindowOverrideInput, providerText } from "../providerPageHelpers";
 

@@ -7,7 +7,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import type { EncoderComparison } from "./compressionFlowModel";
 
 const fmt = (n: number) => n.toLocaleString("en-US");

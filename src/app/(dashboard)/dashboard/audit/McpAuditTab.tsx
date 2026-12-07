@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { DataTableFooter, DataTableShell } from "@omniroute/ui-kit/data-table-shell";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { DataTableFooter, DataTableShell } from "@fluxgatellm/ui-kit/data-table-shell";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import {
   Table,
   TableBody,
@@ -11,8 +11,8 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { TableLoadingState } from "@omniroute/ui-kit/table-loading";
+} from "@fluxgatellm/ui-kit/table";
+import { TableLoadingState } from "@fluxgatellm/ui-kit/table-loading";
 import { Badge, Button, Card, EmptyState, Input, Select } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import Pager from "@/shared/components/Pager";

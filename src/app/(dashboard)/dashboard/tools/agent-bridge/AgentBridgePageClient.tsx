@@ -3,9 +3,9 @@
 import { useCallback, useState } from "react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import Card from "@/shared/components/Card";
 import Icon from "@/shared/components/Icon";
 import { RiskNoticeBanner } from "./components/RiskNoticeBanner";

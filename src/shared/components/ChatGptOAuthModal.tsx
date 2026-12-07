@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { parseChatGptManualCallback } from "@/shared/utils/chatgptCallback";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import Modal from "./Modal";
 import Button from "./Button";
 import Textarea from "./Textarea";

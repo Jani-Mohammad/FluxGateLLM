@@ -13,13 +13,13 @@
 import { getProviderConnectionById } from "@/lib/db/providers";
 import { hasUsableQuota } from "@/lib/usage/providerLimits";
 import { clearAccountError } from "@/sse/services/auth";
-import { RateLimitReason } from "@omniroute/open-sse/config/constants.ts";
+import { RateLimitReason } from "@fluxgatellm/open-sse/config/constants.ts";
 import {
   clearModelLock,
   getAllModelLockouts,
-} from "@omniroute/open-sse/services/accountFallback.ts";
-import { isCodexChildUnavailable } from "@omniroute/open-sse/services/codexAccount/index.ts";
-import { PROVIDER_ERROR_TYPES } from "@omniroute/open-sse/services/errorClassifier.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { isCodexChildUnavailable } from "@fluxgatellm/open-sse/services/codexAccount/index.ts";
+import { PROVIDER_ERROR_TYPES } from "@fluxgatellm/open-sse/services/errorClassifier.ts";
 
 type JsonRecord = Record<string, unknown>;
 

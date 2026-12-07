@@ -1,9 +1,9 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { CHATGPT_USAGE_URL, hasChatGptPlanScope } from "@omniroute/open-sse/config/chatgpt";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { CHATGPT_USAGE_URL, hasChatGptPlanScope } from "@fluxgatellm/open-sse/config/chatgpt";
 import type { ConnectionLocalUsage } from "@/shared/types/connectionLocalUsage";
 import Badge from "./Badge";
 import Button from "./Button";

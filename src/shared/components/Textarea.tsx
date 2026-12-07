@@ -1,8 +1,8 @@
 "use client";
 
 import { forwardRef, useId } from "react";
-import { Field } from "@omniroute/ui-kit/field";
-import { Textarea as KitTextarea } from "@omniroute/ui-kit/textarea";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { Textarea as KitTextarea } from "@fluxgatellm/ui-kit/textarea";
 import { cn } from "@/shared/utils/cn";
 
 interface TextareaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {

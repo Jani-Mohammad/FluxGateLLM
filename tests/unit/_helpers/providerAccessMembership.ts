@@ -1,4 +1,4 @@
-import type { ProviderAccessMembership } from "@omniroute/open-sse/config/freeModelCatalog.counts.ts";
+import type { ProviderAccessMembership } from "@fluxgatellm/open-sse/config/freeModelCatalog.counts.ts";
 import {
   NOAUTH_PROVIDERS,
   OAUTH_PROVIDERS,

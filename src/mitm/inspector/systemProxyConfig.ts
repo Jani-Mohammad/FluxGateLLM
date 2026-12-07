@@ -16,7 +16,7 @@
 
 import { execFile, type ExecFileOptions } from "node:child_process";
 import os from "node:os";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 export type Platform = "linux" | "macos" | "windows";
 

@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import {
   Table,
   TableBody,
@@ -10,9 +10,9 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { TableLoadingRegion } from "@omniroute/ui-kit/table-loading";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+} from "@fluxgatellm/ui-kit/table";
+import { TableLoadingRegion } from "@fluxgatellm/ui-kit/table-loading";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

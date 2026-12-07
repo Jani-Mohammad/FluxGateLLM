@@ -36,6 +36,6 @@ test("the logo wrappers import the kit brand module, not the package barrel", ()
   // The barrel evaluates all kit modules (Radix, charts…) in every importer of the logo;
   // in vitest that alone pushed the Sidebar import past the 5 s test timeout.
   const src = read("src/shared/components/OmniRouteLogo.tsx");
-  assert.match(src, /from "@omniroute\/ui-kit\/keak-brand"/);
-  assert.doesNotMatch(src, /from "@omniroute\/ui-kit"/);
+  assert.match(src, /from "@fluxgatellm\/ui-kit\/keak-brand"/);
+  assert.doesNotMatch(src, /from "@fluxgatellm\/ui-kit"/);
 });

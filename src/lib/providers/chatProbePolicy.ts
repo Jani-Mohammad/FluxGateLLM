@@ -1,6 +1,6 @@
-import { getExecutor } from "@omniroute/open-sse/executors/index.ts";
-import { chatProbeIsolationOf } from "@omniroute/open-sse/executors/chatProbeIsolation.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { getExecutor } from "@fluxgatellm/open-sse/executors/index.ts";
+import { chatProbeIsolationOf } from "@fluxgatellm/open-sse/executors/chatProbeIsolation.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { requiresWebSessionCredential } from "@/shared/providers/webSessionCredentials";
 
 /**

@@ -8,7 +8,7 @@ import {
   MANUAL_CALLBACK_ONLY_PROVIDERS,
 } from "./oauthCallbackState";
 import { useTranslations } from "next-intl";
-import { Tabs, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { Tabs, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 
 import Modal from "./Modal";
 import M365OAuthModal from "./M365OAuthModal";
@@ -32,7 +32,7 @@ import OAuthErrorStep from "@/shared/components/oauthModal/OAuthErrorStep";
 import OAuthWaitingStep from "@/shared/components/oauthModal/OAuthWaitingStep";
 import CopilotPolicyStep from "@/shared/components/oauthModal/CopilotPolicyStep";
 import { getPasteTokenCopyKeys } from "@/shared/components/oauthModal/pasteTokenCopy";
-import { isCodexPersonalAccessToken } from "@omniroute/open-sse/services/codexAccountHeaders.ts";
+import { isCodexPersonalAccessToken } from "@fluxgatellm/open-sse/services/codexAccountHeaders.ts";
 import { parseGrokCliPasteToken } from "@/lib/oauth/utils/grokCliAuthJson";
 import { buildGoogleLoopbackHint } from "@/lib/oauth/utils/googleLoopbackHint";
 import { errorMessageFromBody } from "@/shared/utils/fetchError";

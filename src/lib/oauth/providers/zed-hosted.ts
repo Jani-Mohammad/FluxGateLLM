@@ -6,7 +6,7 @@ import {
   decryptZedAccessToken,
   fetchZedAuthenticatedUser,
   resolveZedOrganizationId,
-} from "@omniroute/open-sse/shared/zedAuth.ts";
+} from "@fluxgatellm/open-sse/shared/zedAuth.ts";
 
 /**
  * Zed Hosted Models OAuth provider.

@@ -3,7 +3,7 @@
 import { NextResponse } from "next/server";
 import { getSupervisor } from "@/lib/services/registry";
 import { persistStoppedWithoutSupervisor } from "@/lib/services/persistedState";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 import { parseVersionManagerToolRequest } from "../request";
 

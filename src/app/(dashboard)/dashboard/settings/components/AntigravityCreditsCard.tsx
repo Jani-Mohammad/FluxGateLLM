@@ -2,12 +2,12 @@
 
 import { useId, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
 import {
   ANTIGRAVITY_CREDITS_MODES,
   isAntigravityCreditsMode,
   type CreditsMode,
-} from "@omniroute/open-sse/config/antigravityCreditsMode.ts";
+} from "@fluxgatellm/open-sse/config/antigravityCreditsMode.ts";
 import { Button, Card } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import IconChip from "@/shared/components/IconChip";

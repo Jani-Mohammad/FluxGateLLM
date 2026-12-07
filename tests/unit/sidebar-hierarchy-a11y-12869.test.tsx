@@ -42,13 +42,13 @@ vi.mock("next/navigation", () => ({
 
 type Loaded = {
   Sidebar: React.ComponentType<any>;
-  kit: typeof import("@omniroute/ui-kit/sidebar");
+  kit: typeof import("@fluxgatellm/ui-kit/sidebar");
 };
 
 // The kit is imported after vi.resetModules() together with the Sidebar so both share one
 // SidebarContext instance.
 async function loadSidebar(): Promise<Loaded> {
-  const kit = await import("@omniroute/ui-kit/sidebar");
+  const kit = await import("@fluxgatellm/ui-kit/sidebar");
   const { default: Sidebar } = await import("@/shared/components/Sidebar");
   return { Sidebar, kit };
 }

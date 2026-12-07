@@ -1,10 +1,10 @@
-import { handleImageUpscale } from "@omniroute/open-sse/handlers/imageUpscale.ts";
+import { handleImageUpscale } from "@fluxgatellm/open-sse/handlers/imageUpscale.ts";
 import {
   getUpscaleProvider,
   getAllUpscaleModels,
   parseUpscaleModel,
-} from "@omniroute/open-sse/config/upscaleRegistry.ts";
-import { extractUpscaleSourceImage } from "@omniroute/open-sse/handlers/imageUpscale/shared.ts";
+} from "@fluxgatellm/open-sse/config/upscaleRegistry.ts";
+import { extractUpscaleSourceImage } from "@fluxgatellm/open-sse/handlers/imageUpscale/shared.ts";
 import { withInjectionGuard } from "@/middleware/promptInjectionGuard";
 import {
   getProviderCredentialsWithQuotaPreflight,
@@ -14,15 +14,15 @@ import {
   errorResponse,
   sanitizeErrorMessage,
   unavailableResponse,
-} from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import { v1ImageUpscaleSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { resolveProxyForConnection } from "@/lib/db/settings";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import { attachOmniRouteMetaHeaders } from "@/domain/omnirouteResponseMeta";
 import { calculateModalCost } from "@/lib/usage/costCalculator";
 import { recordModalCallCost } from "@/domain/costRules";

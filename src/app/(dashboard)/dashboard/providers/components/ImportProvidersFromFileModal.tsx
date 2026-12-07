@@ -8,7 +8,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { Button, Checkbox, FileTrigger, Modal } from "@/shared/components";
 import type {
   ParsedProviderImportEntry,

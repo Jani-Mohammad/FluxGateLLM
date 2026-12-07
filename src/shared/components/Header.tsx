@@ -2,9 +2,9 @@
 
 import { useSyncExternalStore } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { Kbd, KbdGroup } from "@omniroute/ui-kit/kbd";
-import { ProductSwitcher } from "@omniroute/ui-kit/keak-brand";
-import { SidebarTrigger, useSidebar } from "@omniroute/ui-kit/sidebar";
+import { Kbd, KbdGroup } from "@fluxgatellm/ui-kit/kbd";
+import { ProductSwitcher } from "@fluxgatellm/ui-kit/keak-brand";
+import { SidebarTrigger, useSidebar } from "@fluxgatellm/ui-kit/sidebar";
 
 const subscribePlatform = () => () => {};
 const getPlatformIsMac = () => {

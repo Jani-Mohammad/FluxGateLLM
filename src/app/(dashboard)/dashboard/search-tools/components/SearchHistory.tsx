@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Tile } from "@omniroute/ui-kit/tile";
+import { Tile } from "@fluxgatellm/ui-kit/tile";
 
 interface HistoryEntry {
   query: string;

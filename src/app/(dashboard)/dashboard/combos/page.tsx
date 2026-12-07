@@ -1,7 +1,7 @@
 "use client";
 
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";
 
@@ -19,14 +19,14 @@ import {
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { JEV_INSTRUCTIONS_MAX_LENGTH } from "@omniroute/open-sse/services/combo/jevInstructions.ts";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Field } from "@omniroute/ui-kit/field";
-import { Input as KitInput } from "@omniroute/ui-kit/input";
-import { ChoiceCard } from "@omniroute/ui-kit/onboarding-patterns";
-import { RadioGroup } from "@omniroute/ui-kit/radio-group";
-import { Tile } from "@omniroute/ui-kit/tile";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { JEV_INSTRUCTIONS_MAX_LENGTH } from "@fluxgatellm/open-sse/services/combo/jevInstructions.ts";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { Input as KitInput } from "@fluxgatellm/ui-kit/input";
+import { ChoiceCard } from "@fluxgatellm/ui-kit/onboarding-patterns";
+import { RadioGroup } from "@fluxgatellm/ui-kit/radio-group";
+import { Tile } from "@fluxgatellm/ui-kit/tile";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import GlobalModelSearchPanel from "./GlobalModelSearchPanel";
@@ -148,7 +148,7 @@ import {
 } from "@/lib/combos/stepAccountState";
 import { DEAD_COMBO_CONFIG_KEYS } from "@/lib/combos/deadConfigKeys";
 import { modelFamily } from "@/lib/combos/invariants";
-import { resolveProviderAlias } from "@omniroute/open-sse/services/providerAlias.ts";
+import { resolveProviderAlias } from "@fluxgatellm/open-sse/services/providerAlias.ts";
 import { resolveServerErrorMessage } from "@/lib/api/serverErrorMessage";
 import { useTranslations } from "next-intl";
 import { cn } from "@/shared/utils/cn";
@@ -157,7 +157,7 @@ import {
   COMBO_ENDPOINTS,
   COMBO_NON_CHAT_STRATEGIES,
   type ComboEndpoint,
-} from "@omniroute/open-sse/config/comboEndpoints.ts";
+} from "@fluxgatellm/open-sse/config/comboEndpoints.ts";
 import { useConfirmDialog } from "@/shared/hooks/useConfirmDialog";
 
 const ModelSelectModal = dynamic(() => import("@/shared/components/ModelSelectModal"), {

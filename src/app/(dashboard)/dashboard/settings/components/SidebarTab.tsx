@@ -21,9 +21,9 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@omniroute/ui-kit/accordion";
-import { Checkbox } from "@omniroute/ui-kit/checkbox";
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
+} from "@fluxgatellm/ui-kit/accordion";
+import { Checkbox } from "@fluxgatellm/ui-kit/checkbox";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
 import { Badge, Button, Card, Toggle } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { cn } from "@/shared/utils/cn";

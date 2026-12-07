@@ -4,10 +4,10 @@ import { getProviderOutboundGuard } from "@/shared/network/outboundUrlGuardPolic
 import {
   MUSE_CODE_CATALOG_URL,
   MUSE_CODE_MODELS_URL,
-} from "@omniroute/open-sse/config/museCode.ts";
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { mergeMuseCodeModelListings } from "@omniroute/open-sse/services/museCodeModels.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/config/museCode.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { mergeMuseCodeModelListings } from "@fluxgatellm/open-sse/services/museCodeModels.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { toDiscoveryFailure, type DiscoveryFailure } from "@/shared/discovery/degradedCause";
 import { applyConnectionCustomHeaders } from "./discovery/connectionCustomHeaders";
 

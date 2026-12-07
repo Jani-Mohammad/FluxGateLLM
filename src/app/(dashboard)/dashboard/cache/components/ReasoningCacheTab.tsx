@@ -8,8 +8,8 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { Progress } from "@omniroute/ui-kit/progress";
+} from "@fluxgatellm/ui-kit/table";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Card from "@/shared/components/Card";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";

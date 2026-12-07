@@ -1,7 +1,7 @@
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
-import { DEFAULT_SSE_HEARTBEAT_INTERVAL_MS } from "@omniroute/open-sse/utils/sseHeartbeat.ts";
-import { createStreamDeadlineSignal } from "@omniroute/open-sse/utils/streamDeadlineSignal.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
+import { DEFAULT_SSE_HEARTBEAT_INTERVAL_MS } from "@fluxgatellm/open-sse/utils/sseHeartbeat.ts";
+import { createStreamDeadlineSignal } from "@fluxgatellm/open-sse/utils/streamDeadlineSignal.ts";
 import { waitForRequiredApiKeyAuthorization } from "@/shared/utils/requiredApiKeyTransport";
 import * as log from "@/sse/utils/logger";
 import { PLAYGROUND_IMAGE_RESULT_EVENT } from "@/shared/utils/playgroundImageStream";

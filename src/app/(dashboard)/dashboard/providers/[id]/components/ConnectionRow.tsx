@@ -2,7 +2,7 @@
 
 import Icon from "@/shared/components/Icon";
 
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import {
   ChatGptManageUsageButton,
   ChatGptUsageLimitNotice,
@@ -32,7 +32,7 @@ import useEmailPrivacyStore from "@/store/emailPrivacyStore";
 import { isClaudeExtraUsageBlockEnabled } from "@/lib/providers/claudeExtraUsage";
 import { getCodexServiceTierBadge } from "./codexServiceTierBadge";
 import { shouldShowConnectionLastError, formatRelativeAge } from "./connectionRowHelpers";
-import { getGoogleVerificationAction } from "@omniroute/open-sse/services/antigravityVerification.ts";
+import { getGoogleVerificationAction } from "@fluxgatellm/open-sse/services/antigravityVerification.ts";
 import type { ConnectionRowProps } from "./connectionRowTypes";
 import { getStatusPresentation } from "./connectionRowStatus";
 import { getCodexEffectiveServiceTier } from "@/lib/providers/codexFastTier";

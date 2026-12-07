@@ -8,7 +8,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { useTranslations } from "next-intl";
 import React from "react";
 import ReactMarkdown from "react-markdown";

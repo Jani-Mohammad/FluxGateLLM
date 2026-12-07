@@ -18,4 +18,4 @@ export function isInRefreshBackoff(conn: any, nowMs: number): boolean {
 
 // Lives in open-sse so open-sse/services/tokenRefresh.ts can use it without an open-sse -> src
 // import; re-exported here for tokenHealthCheck and existing callers.
-export { preservesRefreshTokenOnUnrecoverable } from "@omniroute/open-sse/services/refreshTokenPreservation.ts";
+export { preservesRefreshTokenOnUnrecoverable } from "@fluxgatellm/open-sse/services/refreshTokenPreservation.ts";

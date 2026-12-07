@@ -1,6 +1,6 @@
 "use client";
 
-import { Badge as KitBadge, type BadgeChartTone } from "@omniroute/ui-kit/badge";
+import { Badge as KitBadge, type BadgeChartTone } from "@fluxgatellm/ui-kit/badge";
 import { cn } from "@/shared/utils/cn";
 import Icon from "./Icon";
 

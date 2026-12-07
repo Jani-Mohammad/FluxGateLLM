@@ -63,8 +63,8 @@ async function workerExternalPackages(): Promise<string[]> {
       if (!imp.external) continue;
       const spec = imp.path;
       if (spec.startsWith(".") || spec.startsWith("/") || isBuiltin(spec)) continue;
-      // Workspace alias (node_modules/@omniroute/* are symlinks into the repo).
-      if (spec.startsWith("@omniroute/")) continue;
+      // Workspace alias (node_modules/@fluxgatellm/* are symlinks into the repo).
+      if (spec.startsWith("@fluxgatellm/")) continue;
       names.add(packageNameOf(spec));
     }
   }

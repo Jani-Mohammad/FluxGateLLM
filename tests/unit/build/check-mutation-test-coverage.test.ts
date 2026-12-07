@@ -37,7 +37,7 @@ test("testImportsModule matches static, dynamic and require imports of the modul
   const frag = "handlers/chatCore/headers";
   // static import-from
   assert.equal(
-    testImportsModule(`import { x } from "@omniroute/open-sse/handlers/chatCore/headers";`, frag),
+    testImportsModule(`import { x } from "@fluxgatellm/open-sse/handlers/chatCore/headers";`, frag),
     true
   );
   // dynamic await import, even split across lines
@@ -56,7 +56,7 @@ test("testImportsModule matches static, dynamic and require imports of the modul
   // unrelated module is not matched
   assert.equal(
     testImportsModule(
-      `import { a } from "@omniroute/open-sse/handlers/chatCore/idempotency";`,
+      `import { a } from "@fluxgatellm/open-sse/handlers/chatCore/idempotency";`,
       frag
     ),
     false
@@ -89,7 +89,7 @@ test("findCoverageDrift flags covering unit tests absent from tap.testFiles", ()
     // covers idempotency, NOT in tap -> drift
     {
       path: "tests/unit/idempo.test.ts",
-      content: `import { x } from "@omniroute/open-sse/handlers/chatCore/idempotency";`,
+      content: `import { x } from "@fluxgatellm/open-sse/handlers/chatCore/idempotency";`,
     },
     // covers nothing mutated -> ignored
     { path: "tests/unit/unrelated.test.ts", content: `import { z } from "@/lib/foo";` },

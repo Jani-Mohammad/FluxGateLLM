@@ -90,10 +90,10 @@ for (const name of [
 }
 
 test("accepts a new test in a workspace package's own tests/ directory", (t) => {
-  // @omniroute/* packages run their own suites from <package>/tests/ (52 files in
+  // @fluxgatellm/* packages run their own suites from <package>/tests/ (52 files in
   // opencode-plugin-v2 alone); a new test there is in the right place.
   const f = fixture(t);
-  f.write("@omniroute/opencode-plugin-v2/tests/catalog-order.test.ts");
+  f.write("@fluxgatellm/opencode-plugin-v2/tests/catalog-order.test.ts");
   f.commit();
   const result = f.run();
   assert.equal(result.status, 0);
@@ -101,8 +101,8 @@ test("accepts a new test in a workspace package's own tests/ directory", (t) => 
 });
 
 for (const name of [
-  "@omniroute/opencode-plugin-v2/src/catalog-order.test.ts",
-  "@omniroute/opencode-plugin-v2/tests-old/catalog-order.test.ts",
+  "@fluxgatellm/opencode-plugin-v2/src/catalog-order.test.ts",
+  "@fluxgatellm/opencode-plugin-v2/tests-old/catalog-order.test.ts",
   "@other/pkg/tests/catalog-order.test.ts",
   "packages/ui-kit/tests/button.test.ts",
 ]) {

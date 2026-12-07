@@ -1,11 +1,11 @@
-import { getCodeBuddyApiKey } from "@omniroute/open-sse/executors/codebuddy/credentials.ts";
-import { probeCodeBuddyApiKey } from "@omniroute/open-sse/services/usage/codebuddyConfig.ts";
-import { getEmbeddingProvider } from "@omniroute/open-sse/config/embeddingRegistry.ts";
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { getCodeBuddyApiKey } from "@fluxgatellm/open-sse/executors/codebuddy/credentials.ts";
+import { probeCodeBuddyApiKey } from "@fluxgatellm/open-sse/services/usage/codebuddyConfig.ts";
+import { getEmbeddingProvider } from "@fluxgatellm/open-sse/config/embeddingRegistry.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import {
   GITLAWB_CHAT_URL,
   GITLAWB_MIMO_PRO_ID,
-} from "@omniroute/open-sse/config/providers/registry/gitlawb/index.ts";
+} from "@fluxgatellm/open-sse/config/providers/registry/gitlawb/index.ts";
 import {
   isClaudeCodeCompatibleProvider,
   isAnthropicCompatibleProvider,
@@ -18,12 +18,12 @@ import {
 } from "@/shared/constants/providers";
 import { MODAL_DEFAULT_VALIDATION_MODEL_ID } from "@/shared/constants/modal";
 import { validateImageProviderApiKey } from "@/lib/providers/imageValidation";
-import { usesCcWireImage } from "@omniroute/open-sse/services/ccWireImageBuiltins.ts";
+import { usesCcWireImage } from "@fluxgatellm/open-sse/services/ccWireImageBuiltins.ts";
 import {
   isAlibabaRegionalProvider,
   resolveAlibabaProviderBaseUrl,
 } from "@/shared/constants/alibabaProviderRegions";
-import { buildProviderHeaders, buildProviderUrl } from "@omniroute/open-sse/services/provider.ts";
+import { buildProviderHeaders, buildProviderUrl } from "@fluxgatellm/open-sse/services/provider.ts";
 
 import {
   OPENAI_LIKE_FORMATS,

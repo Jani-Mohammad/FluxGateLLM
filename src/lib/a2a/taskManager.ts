@@ -15,7 +15,7 @@ import { randomUUID } from "crypto";
 
 import { emit } from "@/lib/events/eventBus";
 import { upsertA2ATask, appendA2ATaskEvent, purgeA2AHistory } from "@/lib/db/a2aTasks";
-import { logger } from "@omniroute/open-sse/utils/logger";
+import { logger } from "@fluxgatellm/open-sse/utils/logger";
 
 const log = logger("A2A_TASKS");
 

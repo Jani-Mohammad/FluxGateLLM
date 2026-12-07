@@ -16,7 +16,7 @@ import { useTranslations } from "next-intl";
 import {
   DataTableColumnsMenu,
   type DataTableColumnsMenuProps,
-} from "@omniroute/ui-kit/data-table-shell";
+} from "@fluxgatellm/ui-kit/data-table-shell";
 
 interface ColumnToggleProps {
   columns?: { key: string; label: string }[];

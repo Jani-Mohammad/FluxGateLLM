@@ -3,7 +3,7 @@ import type { ConnectionMediaKind } from "@/shared/constants/serviceKinds";
 import type {
   ModelAvailabilityConnection,
   ModelAvailabilityObserver,
-} from "@omniroute/open-sse/utils/modelAvailabilityTypes.ts";
+} from "@fluxgatellm/open-sse/utils/modelAvailabilityTypes.ts";
 import type { CredentialLeaseSelectionContext } from "./exclusiveConnectionLeasePolicy";
 import type { ConnectionRestrictionSource } from "./credentialSelectionDiagnostics.ts";
 

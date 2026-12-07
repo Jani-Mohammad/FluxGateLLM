@@ -7,7 +7,7 @@ import Input from "@/shared/components/Input";
 import Select from "@/shared/components/Select";
 import SearchableSelectField from "@/shared/components/SearchableSelectField";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import { copyToClipboard } from "@/shared/utils/clipboard";
 import {
   buildCustomCliEnvScript,

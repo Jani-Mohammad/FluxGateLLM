@@ -1,6 +1,6 @@
 "use client";
 
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import { getBarColor } from "./utils";
 
 interface Props {

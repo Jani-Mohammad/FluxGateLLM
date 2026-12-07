@@ -9,7 +9,7 @@ const read = (p: string) => fs.readFileSync(path.join(ROOT, p), "utf8");
 
 test("packages/ui-kit is a private, UNLICENSED workspace pinned to an upstream commit", () => {
   const pkg = JSON.parse(read("packages/ui-kit/package.json"));
-  assert.equal(pkg.name, "@omniroute/ui-kit");
+  assert.equal(pkg.name, "@fluxgatellm/ui-kit");
   assert.equal(pkg.private, true);
   assert.equal(pkg.license, "UNLICENSED");
   assert.equal(pkg.exports["."], "./src/index.ts");
@@ -62,15 +62,15 @@ test("the snapshot gate script exists and is wired in package.json", () => {
 });
 
 test("next, tsconfig, vitest and eslint know about the vendored package", () => {
-  assert.match(read("next.config.mjs"), /transpilePackages:\s*\[[^\]]*"@omniroute\/ui-kit"/);
+  assert.match(read("next.config.mjs"), /transpilePackages:\s*\[[^\]]*"@fluxgatellm\/ui-kit"/);
   const tsconfig = JSON.parse(read("tsconfig.json"));
-  assert.deepEqual(tsconfig.compilerOptions.paths["@omniroute/ui-kit"], ["./packages/ui-kit/src"]);
-  assert.deepEqual(tsconfig.compilerOptions.paths["@omniroute/ui-kit/*"], [
+  assert.deepEqual(tsconfig.compilerOptions.paths["@fluxgatellm/ui-kit"], ["./packages/ui-kit/src"]);
+  assert.deepEqual(tsconfig.compilerOptions.paths["@fluxgatellm/ui-kit/*"], [
     "./packages/ui-kit/src/*",
   ]);
   assert.match(
     read("vitest.config.ts"),
-    /"@omniroute\/ui-kit":\s*path\.resolve\(__dirname,\s*"\.\/packages\/ui-kit\/src"\)/
+    /"@fluxgatellm\/ui-kit":\s*path\.resolve\(__dirname,\s*"\.\/packages\/ui-kit\/src"\)/
   );
   assert.match(read("eslint.config.mjs"), /"packages\/ui-kit\/\*\*"/);
   assert.match(read(".prettierignore"), /^packages\/ui-kit\/src\/\*\*$/m);

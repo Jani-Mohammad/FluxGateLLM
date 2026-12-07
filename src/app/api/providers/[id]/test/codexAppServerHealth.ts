@@ -25,7 +25,7 @@ export type CodexAppServerHealth = {
 };
 
 type AppServerProbeConfig = Parameters<
-  typeof import("@omniroute/open-sse/executors/codex/appServerAuthProbe.ts").probeCodexAppServerAuth
+  typeof import("@fluxgatellm/open-sse/executors/codex/appServerAuthProbe.ts").probeCodexAppServerAuth
 >[0];
 
 /**
@@ -44,8 +44,8 @@ async function checkAppServerTransportAndAuth(
   try {
     const [{ probeCodexAppServerAuth }, { getCodexAppServerWebsocketTransport }] =
       await Promise.all([
-        import("@omniroute/open-sse/executors/codex/appServerAuthProbe.ts"),
-        import("@omniroute/open-sse/executors/codex.ts"),
+        import("@fluxgatellm/open-sse/executors/codex/appServerAuthProbe.ts"),
+        import("@fluxgatellm/open-sse/executors/codex.ts"),
       ]);
     const websocketTransport = getCodexAppServerWebsocketTransport();
     if (websocketTransport === null) {
@@ -117,7 +117,7 @@ export async function testCodexAppServerConnection(
   // Dynamic import (not a static top-level import) so this executor-config module
   // stays behind the open-sse boundary the no-restricted-imports lint rule enforces.
   const { resolveAppServerConfig } =
-    await import("@omniroute/open-sse/executors/codex/appServerConfig.ts");
+    await import("@fluxgatellm/open-sse/executors/codex/appServerConfig.ts");
   const config = resolveAppServerConfig(psd);
   if (!config) {
     // Also reached when the credential/URL binding refused (env token + remote

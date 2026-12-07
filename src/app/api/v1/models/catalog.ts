@@ -13,40 +13,40 @@ import {
   shouldSuppressStaticModelForExclusiveListing,
 } from "./catalogSyncedCoverage";
 import { buildSyncedCapabilities, mergeSyncedCapabilities } from "./syncedCapabilities";
-import { getAllEmbeddingModels } from "@omniroute/open-sse/config/embeddingRegistry";
+import { getAllEmbeddingModels } from "@fluxgatellm/open-sse/config/embeddingRegistry";
 import {
   getAllImageModels,
   isRegisteredImageModel,
   parseImageModel,
-} from "@omniroute/open-sse/config/imageRegistry";
-import { aiHordeImageCatalog } from "@omniroute/open-sse/services/aihordeImageCatalog";
-import { getAllRerankModels } from "@omniroute/open-sse/config/rerankRegistry";
+} from "@fluxgatellm/open-sse/config/imageRegistry";
+import { aiHordeImageCatalog } from "@fluxgatellm/open-sse/services/aihordeImageCatalog";
+import { getAllRerankModels } from "@fluxgatellm/open-sse/config/rerankRegistry";
 import {
   getAllAudioModels,
   getSpeechProviderForConnection,
-} from "@omniroute/open-sse/config/audioRegistry";
-import { isCustomSpeechModel, SPEECH_ENDPOINT } from "@omniroute/open-sse/config/customSpeechModel";
-import { getAllModerationModels } from "@omniroute/open-sse/config/moderationRegistry";
-import { getAllVideoModels } from "@omniroute/open-sse/config/videoRegistry";
-import { getAllMusicModels } from "@omniroute/open-sse/config/musicRegistry";
+} from "@fluxgatellm/open-sse/config/audioRegistry";
+import { isCustomSpeechModel, SPEECH_ENDPOINT } from "@fluxgatellm/open-sse/config/customSpeechModel";
+import { getAllModerationModels } from "@fluxgatellm/open-sse/config/moderationRegistry";
+import { getAllVideoModels } from "@fluxgatellm/open-sse/config/videoRegistry";
+import { getAllMusicModels } from "@fluxgatellm/open-sse/config/musicRegistry";
 import {
   SUBQ_SYSTEMONE_MODEL,
   SUBQ_SYSTEMONE_PROVIDER_ID,
-} from "@omniroute/open-sse/config/providers/registry/subq/index.ts";
+} from "@fluxgatellm/open-sse/config/providers/registry/subq/index.ts";
 import {
   getRegistryModelThinkingEfforts,
   getRegistryThinkingEfforts,
   providerUsesAuthoritativeLiveCatalog,
   REGISTRY,
-} from "@omniroute/open-sse/config/providerRegistry";
-import { CODEX_NATIVE_UNPREFIXED_MODELS } from "@omniroute/open-sse/services/model";
-import { isModelSelectable } from "@omniroute/open-sse/services/modelLifecycle";
-import { resolveNestedComboTargets } from "@omniroute/open-sse/services/combo";
-import { expandProviderWildcardsInCollection } from "@omniroute/open-sse/services/combo/providerWildcard";
+} from "@fluxgatellm/open-sse/config/providerRegistry";
+import { CODEX_NATIVE_UNPREFIXED_MODELS } from "@fluxgatellm/open-sse/services/model";
+import { isModelSelectable } from "@fluxgatellm/open-sse/services/modelLifecycle";
+import { resolveNestedComboTargets } from "@fluxgatellm/open-sse/services/combo";
+import { expandProviderWildcardsInCollection } from "@fluxgatellm/open-sse/services/combo/providerWildcard";
 import {
   prepareBuiltinAutoComboInputs,
   isPaidTierAutoId,
-} from "@omniroute/open-sse/services/autoCombo/builtinCatalog";
+} from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog";
 import { getAdvertisedAutoIds, materializeAdvertisedAutoCombo } from "./autoCatalogIds";
 import {
   getSyncedAvailableModelsByConnection,
@@ -74,7 +74,7 @@ import { ensureCursorAutoCatalogEntry } from "@/lib/providerModels/cursorAutoCat
 import { mergeCustomModelMetadata } from "@/lib/providers/modelMetadataPrecedence";
 import { getOpenRouterCatalog } from "@/lib/catalog/openrouterCatalog";
 import { hasEligibleConnectionForModel } from "@/domain/connectionModelRules";
-import { canUseQoderImageCredentials } from "@omniroute/open-sse/services/qoderCapabilities.ts";
+import { canUseQoderImageCredentials } from "@fluxgatellm/open-sse/services/qoderCapabilities.ts";
 import {
   INTERNAL_PROXY_ERROR,
   getCanonicalModelMetadata,
@@ -122,7 +122,7 @@ import {
   getSourcedTokenLimit,
   getTokenLimit,
   hasContextLengthEnvOverride,
-} from "@omniroute/open-sse/services/contextManager";
+} from "@fluxgatellm/open-sse/services/contextManager";
 import type { ComboModelStep } from "@/lib/combos/steps";
 import {
   type CustomModelEntry,
@@ -179,7 +179,7 @@ import { decideHidePaid } from "./catalogPaidFilter";
 import { isModelExposureAllowed } from "@/shared/utils/modelExposureList";
 import { collapseProviderPrefix, resolveProviderNodePrefix } from "@/shared/utils/modelIdPrefix";
 import { isCodexDiscoveryModelExcluded } from "@/shared/services/codexDiscoveryPolicy";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 
 // Public API of this module is preserved after the catalog helper extraction:
 // `isVisionModelId` (vision-detection-consistency.test.ts) and

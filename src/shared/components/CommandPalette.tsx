@@ -11,9 +11,9 @@ import {
   CommandInput,
   CommandItem,
   CommandList,
-} from "@omniroute/ui-kit/command";
-import { Dialog, DialogContent, DialogTitle } from "@omniroute/ui-kit/dialog";
-import { Kbd, KbdGroup } from "@omniroute/ui-kit/kbd";
+} from "@fluxgatellm/ui-kit/command";
+import { Dialog, DialogContent, DialogTitle } from "@fluxgatellm/ui-kit/dialog";
+import { Kbd, KbdGroup } from "@fluxgatellm/ui-kit/kbd";
 import {
   SIDEBAR_SECTIONS,
   HIDDEN_SIDEBAR_ITEMS_SETTING_KEY,

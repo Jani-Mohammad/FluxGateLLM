@@ -22,7 +22,7 @@ import {
   resolveMitmSudoPassword,
 } from "@/mitm/sudoGate";
 import path from "path";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { createErrorResponse } from "@/lib/api/errorResponse";
 import { pickApiKeyForInternalUse } from "@/lib/db/apiKeys";
 

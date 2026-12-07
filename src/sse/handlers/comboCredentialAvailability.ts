@@ -1,4 +1,4 @@
-import type { ModelAvailabilityResult } from "@omniroute/open-sse/services/combo/types.ts";
+import type { ModelAvailabilityResult } from "@fluxgatellm/open-sse/services/combo/types.ts";
 
 /** Preserve an account timer without leaking credentials or weakening caller policy. */
 export function getComboCredentialAvailability(

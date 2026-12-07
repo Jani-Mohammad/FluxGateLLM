@@ -2,7 +2,7 @@
 
 import Icon from "@/shared/components/Icon";
 import Notice from "@/shared/components/Notice";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import { Spinner } from "@/shared/components/Loading";
 
 // src/app/(dashboard)/dashboard/playground/components/tabs/ApiTab.tsx

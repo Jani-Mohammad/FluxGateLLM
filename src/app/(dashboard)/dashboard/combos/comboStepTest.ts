@@ -1,4 +1,4 @@
-import { resolveProviderAlias } from "@omniroute/open-sse/services/providerAlias.ts";
+import { resolveProviderAlias } from "@fluxgatellm/open-sse/services/providerAlias.ts";
 import { parseQualifiedModel } from "@/lib/combos/builderDraft";
 import { extractErrorText } from "../models/catalogTestResponses";
 

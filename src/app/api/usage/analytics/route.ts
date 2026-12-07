@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import { getRangeStartIso } from "@/lib/usage/analyticsDateRange";
 import {
   dateKeyInTimeZone,
@@ -187,7 +187,7 @@ async function computeAnalyticsResponse(
     }
     const { computeCostFromPricing, getCodexFastCostMultiplier, normalizeModelName } =
       await import("@/lib/usage/costCalculator");
-    const { PROVIDER_ID_TO_ALIAS } = await import("@omniroute/open-sse/config/providerModels");
+    const { PROVIDER_ID_TO_ALIAS } = await import("@fluxgatellm/open-sse/config/providerModels");
     const pricingContext: PricingResolutionContext = {
       cache: new Map(),
       reverseAlias: { ...PROVIDER_ID_TO_ALIAS },

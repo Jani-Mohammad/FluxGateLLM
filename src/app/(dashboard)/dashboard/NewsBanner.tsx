@@ -12,8 +12,8 @@ import {
   serializeDismissedNewsIds,
 } from "@/shared/utils/releaseNotes";
 import { useNewsFeed } from "@/shared/hooks/useNewsFeed";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";
 import NewsSeverityBadge from "./NewsSeverityBadge";

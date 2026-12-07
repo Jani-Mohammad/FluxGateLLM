@@ -1,7 +1,7 @@
 import {
   CODEX_SPARK_QUOTA_SESSION,
   CODEX_SPARK_QUOTA_WEEKLY,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 import type { ProviderLimitsCacheEntry } from "@/lib/db/providerLimits";
 
 type JsonRecord = Record<string, unknown>;

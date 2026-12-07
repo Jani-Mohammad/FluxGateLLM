@@ -22,12 +22,12 @@ import {
   parseGlmResetCards,
   redeemGlmResetCard,
   type GlmResetCard,
-} from "@omniroute/open-sse/services/usage/glmResetCards.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/services/usage/glmResetCards.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   runWithDirectFetchContext,
   runWithProxyContext,
-} from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 
 type JsonRecord = Record<string, unknown>;
 

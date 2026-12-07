@@ -8,13 +8,13 @@
  * chat.ts re-exports both, so the public surface and tests/unit/chat-build-client-raw-request
  * are unchanged.
  */
-import { mergeAbortSignals } from "@omniroute/open-sse/executors/base.ts";
-import { cloneBoundedForLog } from "@omniroute/open-sse/utils/requestLogger.ts";
+import { mergeAbortSignals } from "@fluxgatellm/open-sse/executors/base.ts";
+import { cloneBoundedForLog } from "@fluxgatellm/open-sse/utils/requestLogger.ts";
 import {
   INTERNAL_TEST_HEADER,
   SELF_HOP_HEADER,
   trustedInternalTestMark,
-} from "@omniroute/open-sse/utils/selfHop.ts";
+} from "@fluxgatellm/open-sse/utils/selfHop.ts";
 
 export function buildClientRawRequest(
   request: Request,

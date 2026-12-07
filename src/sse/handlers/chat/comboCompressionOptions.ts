@@ -1,5 +1,5 @@
-import { resolveCompressionSettings } from "@omniroute/open-sse/handlers/chatCore/compressionSettings.ts";
-import type { CompressionExclusions } from "@omniroute/open-sse/services/compression/exclusions.ts";
+import { resolveCompressionSettings } from "@fluxgatellm/open-sse/handlers/chatCore/compressionSettings.ts";
+import type { CompressionExclusions } from "@fluxgatellm/open-sse/services/compression/exclusions.ts";
 
 type CompressionKeyInfo = {
   compressionEnabled?: boolean;

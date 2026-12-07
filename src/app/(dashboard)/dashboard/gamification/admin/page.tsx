@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
-import { PageHeader, SectionHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader, SectionHeader } from "@fluxgatellm/ui-kit/page-header";
 import {
   Table,
   TableBody,
@@ -10,7 +10,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { Card } from "@/shared/components";
 import Badge from "@/shared/components/Badge";
 

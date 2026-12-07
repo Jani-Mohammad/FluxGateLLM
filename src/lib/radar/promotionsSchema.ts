@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { FreeGate } from "@omniroute/open-sse/config/freeModelCatalog";
+import type { FreeGate } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 
 export const FREE_GATE_VALUES = [
   "card",

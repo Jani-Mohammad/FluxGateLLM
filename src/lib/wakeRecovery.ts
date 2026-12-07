@@ -1,4 +1,4 @@
-import { clearDispatcherCache } from "@omniroute/open-sse/utils/proxyDispatcherCache.ts";
+import { clearDispatcherCache } from "@fluxgatellm/open-sse/utils/proxyDispatcherCache.ts";
 
 /**
  * Host wake recovery (opt-in, OMNIROUTE_WAKE_RECOVERY=1).

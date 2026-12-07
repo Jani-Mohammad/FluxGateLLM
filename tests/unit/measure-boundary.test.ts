@@ -69,34 +69,34 @@ const FIXTURE: Record<string, string> = {
   "open-sse/services/__tests__/x.ts": 'import { a } from "@/lib/memory/store";\n',
   // --- src (app) ---
   "src/lib/memory/store.ts": [
-    'import { log } from "@omniroute/open-sse/utils/logger";',
-    'import { err } from "@omniroute/open-sse/utils/error.ts";',
-    '// import { nope } from "@omniroute/open-sse/utils/commented";',
-    "/* require('@omniroute/open-sse/utils/blockcomment') */",
+    'import { log } from "@fluxgatellm/open-sse/utils/logger";',
+    'import { err } from "@fluxgatellm/open-sse/utils/error.ts";',
+    '// import { nope } from "@fluxgatellm/open-sse/utils/commented";',
+    "/* require('@fluxgatellm/open-sse/utils/blockcomment') */",
     "export const store = log;",
   ].join("\n"),
   "src/lib/memory/index.ts": 'export * from "./store";\n',
   "src/lib/skills/types.ts": "export type Skill = { id: string };\n",
   "src/lib/skills/registry.ts":
-    'const { log } = require("@omniroute/open-sse/utils/logger");\nexport const r = log;\n',
+    'const { log } = require("@fluxgatellm/open-sse/utils/logger");\nexport const r = log;\n',
   // a file directly under src/lib counts as its own subsystem
-  "src/lib/localDb.ts": 'import x from "@omniroute/open-sse";\nexport default x;\n',
+  "src/lib/localDb.ts": 'import x from "@fluxgatellm/open-sse";\nexport default x;\n',
   "src/lib/db/core.ts": "export const db = 1;\n",
   // API route: relative import into open-sse + duplicate import of the same module (deduped)
   "src/app/api/v1/chat/route.ts": [
     'import { log } from "../../../../../open-sse/utils/logger";',
-    'import { log as again } from "@omniroute/open-sse/utils/logger";',
+    'import { log as again } from "@fluxgatellm/open-sse/utils/logger";',
     "export const GET = () => (log ?? again);",
   ].join("\n"),
-  "src/app/api/memory/route.tsx": 'import { log } from "@omniroute/open-sse/utils/logger";\n',
+  "src/app/api/memory/route.tsx": 'import { log } from "@fluxgatellm/open-sse/utils/logger";\n',
   // tests under src/ are excluded
-  "src/lib/memory/store.test.ts": 'import { log } from "@omniroute/open-sse/utils/logger";\n',
-  "src/lib/skills/__tests__/a.test.ts": 'import { log } from "@omniroute/open-sse/utils/logger";\n',
+  "src/lib/memory/store.test.ts": 'import { log } from "@fluxgatellm/open-sse/utils/logger";\n',
+  "src/lib/skills/__tests__/a.test.ts": 'import { log } from "@fluxgatellm/open-sse/utils/logger";\n',
   // excluded directories
-  "src/node_modules/pkg/index.ts": 'import { log } from "@omniroute/open-sse/utils/logger";\n',
-  "src/.next/server/a.ts": 'import { log } from "@omniroute/open-sse/utils/logger";\n',
+  "src/node_modules/pkg/index.ts": 'import { log } from "@fluxgatellm/open-sse/utils/logger";\n',
+  "src/.next/server/a.ts": 'import { log } from "@fluxgatellm/open-sse/utils/logger";\n',
   // top-level tests/ is never scanned
-  "tests/unit/foo.test.ts": 'import { log } from "@omniroute/open-sse/utils/logger";\n',
+  "tests/unit/foo.test.ts": 'import { log } from "@fluxgatellm/open-sse/utils/logger";\n',
 };
 
 function withFixture(fn: (root: string) => void) {

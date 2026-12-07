@@ -26,11 +26,11 @@
  * `createBuiltinAutoCombo` called without a `prepared` override) is
  * unchanged and keeps excluding these candidates before dispatch.
  */
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getCircuitBreaker } from "@/shared/utils/circuitBreaker";
-import { isModelLocked } from "@omniroute/open-sse/services/accountFallback.ts";
-import { parseModel } from "@omniroute/open-sse/services/model.ts";
-import type { StrictZeroCostExclusionReason } from "@omniroute/open-sse/services/autoCombo/strictZeroCostFilter.ts";
+import { isModelLocked } from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { parseModel } from "@fluxgatellm/open-sse/services/model.ts";
+import type { StrictZeroCostExclusionReason } from "@fluxgatellm/open-sse/services/autoCombo/strictZeroCostFilter.ts";
 import { getRawProviderConnections } from "@/lib/db/providers";
 import { getExcludedConnectionIds } from "@/lib/db/autoCandidateOverrides";
 
@@ -191,9 +191,9 @@ export async function getAutoComboCandidates(
   // `prepareVirtualAutoComboInputs()`/`createVirtualAutoCombo()` with the
   // default (filtered) behavior.
   const { prepareVirtualAutoComboInputs } =
-    await import("@omniroute/open-sse/services/autoCombo/virtualFactory.ts");
+    await import("@fluxgatellm/open-sse/services/autoCombo/virtualFactory.ts");
   const { projectVirtualAutoCandidatesFromPrepared } =
-    await import("@omniroute/open-sse/services/autoCombo/candidateProjection.ts");
+    await import("@fluxgatellm/open-sse/services/autoCombo/candidateProjection.ts");
   const prepared = await prepareVirtualAutoComboInputs({}, true);
 
   let models;
@@ -201,7 +201,7 @@ export async function getAutoComboCandidates(
     models = await projectVirtualAutoCandidatesFromPrepared(prepared, undefined);
   } else {
     const { projectBuiltinAutoCandidates } =
-      await import("@omniroute/open-sse/services/autoCombo/builtinCatalog.ts");
+      await import("@fluxgatellm/open-sse/services/autoCombo/builtinCatalog.ts");
     models = await projectBuiltinAutoCandidates(modelStr, channel, prepared);
   }
 

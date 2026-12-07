@@ -9,8 +9,8 @@ import {
 import { parseCodexSessionJson } from "@/lib/oauth/utils/codexSessionImport";
 import { createProviderConnection } from "@/models";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { isCodexPersonalAccessToken } from "@omniroute/open-sse/services/codexAccountHeaders.ts";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { isCodexPersonalAccessToken } from "@fluxgatellm/open-sse/services/codexAccountHeaders.ts";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 /**
  * POST /api/oauth/codex/import-token

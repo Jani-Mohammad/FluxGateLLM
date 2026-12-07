@@ -10,13 +10,13 @@
  *
  * Extracted so the frozen chat.ts / chatHelpers.ts do not grow (file-size gate).
  */
-import { inheritEmptyTurnPolicy } from "@omniroute/open-sse/utils/emptyTurnPolicy.ts";
+import { inheritEmptyTurnPolicy } from "@fluxgatellm/open-sse/utils/emptyTurnPolicy.ts";
 import {
   inheritNoReplayResponse,
   isNoReplayResponse,
   markNoReplayResponse,
-} from "@omniroute/open-sse/utils/noReplayResponse.ts";
-import { isCustomJsonProviderData } from "@omniroute/open-sse/utils/customJson.ts";
+} from "@fluxgatellm/open-sse/utils/noReplayResponse.ts";
+import { isCustomJsonProviderData } from "@fluxgatellm/open-sse/utils/customJson.ts";
 import { inheritProviderProbeResponse } from "@/shared/utils/providerProbeResult";
 
 export { inheritProviderProbeResponse, isNoReplayResponse };

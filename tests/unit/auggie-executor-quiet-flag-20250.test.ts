@@ -11,7 +11,7 @@ import os from "node:os";
 import path from "node:path";
 import { writeNodeCliFixture } from "../helpers/nodeCliFixture.ts";
 
-const { AuggieExecutor, buildAuggieArgs } = await import("@omniroute/open-sse/executors/auggie");
+const { AuggieExecutor, buildAuggieArgs } = await import("@fluxgatellm/open-sse/executors/auggie");
 
 const TMP_DIR = fs.mkdtempSync(path.join(os.tmpdir(), "omniroute-auggie-quiet-20250-"));
 

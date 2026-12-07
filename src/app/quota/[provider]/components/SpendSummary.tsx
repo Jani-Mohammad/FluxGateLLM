@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { Stat, StatRow } from "@omniroute/ui-kit/stat";
+import { Stat, StatRow } from "@fluxgatellm/ui-kit/stat";
 
 import type { SelfUsageResponse } from "@/shared/schemas/selfUsage";
 

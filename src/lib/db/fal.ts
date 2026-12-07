@@ -1,7 +1,7 @@
 import { createHash, randomUUID } from "node:crypto";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { getDbInstance } from "./core";
-import type { FalDefinition, FalRecord } from "@omniroute/open-sse/handlers/fal/schema";
+import type { FalDefinition, FalRecord } from "@fluxgatellm/open-sse/handlers/fal/schema";
 
 export type FalJob = {
   id: string;

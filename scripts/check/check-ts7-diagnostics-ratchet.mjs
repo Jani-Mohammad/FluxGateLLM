@@ -158,11 +158,11 @@ function linkDependencies(baseRoot) {
 
   fs.mkdirSync(target);
   for (const entry of fs.readdirSync(source)) {
-    if (entry === "@omniroute") continue;
+    if (entry === "@fluxgatellm") continue;
     fs.symlinkSync(path.join(source, entry), path.join(target, entry), "junction");
   }
 
-  const scope = path.join(target, "@omniroute");
+  const scope = path.join(target, "@fluxgatellm");
   fs.mkdirSync(scope);
   fs.symlinkSync(path.join(baseRoot, "open-sse"), path.join(scope, "open-sse"), "junction");
   fs.symlinkSync(

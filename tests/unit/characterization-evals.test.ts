@@ -1,5 +1,5 @@
 /**
- * Characterization — src/lib/evals (rail 3.8.55, pre-v4 extraction to @omniroute/mod-*).
+ * Characterization — src/lib/evals (rail 3.8.55, pre-v4 extraction to @fluxgatellm/mod-*).
  *
  * Pins the PUBLIC surface and observable behaviour of the eval framework as it is today so
  * the v4 extraction can be proven byte-for-byte. Quirks are pinned, not fixed — their test

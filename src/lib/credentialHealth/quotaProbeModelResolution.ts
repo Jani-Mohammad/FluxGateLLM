@@ -20,13 +20,13 @@
  * that family the caller must skip the probe: a guess would only burn a request
  * against a model the account may not have.
  */
-import { getAntigravityQuotaFamily } from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
+import { getAntigravityQuotaFamily } from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
 import {
   CODEX_SPARK_MODEL_ID,
   getCodexModelScope,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
-import { getProviderModels } from "@omniroute/open-sse/config/providerModels.ts";
-import { isImageOnlyModel } from "@omniroute/open-sse/config/imageRegistry";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
+import { getProviderModels } from "@fluxgatellm/open-sse/config/providerModels.ts";
+import { isImageOnlyModel } from "@fluxgatellm/open-sse/config/imageRegistry";
 import { resolveProviderId } from "@/shared/constants/providers";
 
 /** Bucket names that are not callable models, plus the family they stand for. */

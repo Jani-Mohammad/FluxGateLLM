@@ -107,7 +107,7 @@ test("kit tables scroll vertically through maxHeight, with a named scroll region
 test("the guard detects class caps, capped wrappers and unnamed capped tables", () => {
   const tmp = fs.mkdtempSync(path.join(ROOT, "tests/unit/.tmp-table-max-height-"));
   try {
-    const imp = `import { Table } from "@omniroute/ui-kit/table";\n`;
+    const imp = `import { Table } from "@fluxgatellm/ui-kit/table";\n`;
     const bad = path.join(tmp, "Bad.tsx");
     fs.writeFileSync(
       bad,

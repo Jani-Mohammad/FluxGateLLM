@@ -2,7 +2,7 @@
 
 import type { CompressionRunModel, CompressionEngineStep } from "./compressionFlowModel";
 import { useTranslations } from "next-intl";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Badge from "@/shared/components/Badge";
 
 // ── Helpers ───────────────────────────────────────────────────────────────

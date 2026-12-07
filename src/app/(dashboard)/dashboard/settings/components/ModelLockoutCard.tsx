@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
-import { ScopeChip } from "@omniroute/ui-kit/scope-chip";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { ScopeChip } from "@fluxgatellm/ui-kit/scope-chip";
 import { Button, Card, Input, NumberInput, Toggle, whenNumber } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";

@@ -4,7 +4,7 @@ import {
   resolveCloudflareAccountBase,
   type CloudflareCredentials,
   type CloudflareProviderSpecificData,
-} from "@omniroute/open-sse/executors/cloudflare-ai.ts";
+} from "@fluxgatellm/open-sse/executors/cloudflare-ai.ts";
 import { toValidationErrorResult, validationRead } from "./transport";
 
 // Cloudflare error codes for invalid request headers, invalid tokens and authentication failure.

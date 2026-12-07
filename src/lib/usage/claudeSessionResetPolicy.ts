@@ -16,15 +16,15 @@
  * not-before memos answer it without a second claim.
  */
 
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   CLAUDE_LIMIT_RESET_RECENT_WINDOW_MS,
   setClaudeLimitResetPolicy,
   type ClaudeLimitResetPolicy,
   type ClaudeLimitResetPolicyInput,
   type ClaudeLimitResetPolicyVerdict,
-} from "@omniroute/open-sse/services/claudeLimitReset.ts";
+} from "@fluxgatellm/open-sse/services/claudeLimitReset.ts";
 import { getQuotaWindowStatus } from "@/domain/quotaCache";
 import { getProviderConnections } from "@/lib/db/providers";
 import { getCachedSettings } from "@/lib/db/readCache";

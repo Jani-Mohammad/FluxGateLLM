@@ -1,4 +1,4 @@
-import { isComboPerModelTimeoutAbort } from "@omniroute/open-sse/services/combo/comboAbortReasons.ts";
+import { isComboPerModelTimeoutAbort } from "@fluxgatellm/open-sse/services/combo/comboAbortReasons.ts";
 
 /**
  * Accounts a combo per-target timeout (open-sse/services/combo/targetTimeoutRunner.ts)

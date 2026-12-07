@@ -1,6 +1,6 @@
 "use client";
 
-import { NumberTicker } from "@omniroute/ui-kit/number-ticker";
+import { NumberTicker } from "@fluxgatellm/ui-kit/number-ticker";
 
 const defaultFormat = (n: number) => new Intl.NumberFormat().format(n);
 

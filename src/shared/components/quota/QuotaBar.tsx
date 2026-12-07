@@ -1,8 +1,8 @@
 "use client";
 
 import type React from "react";
-import { Progress } from "@omniroute/ui-kit/progress";
-import type { ProgressTone } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
+import type { ProgressTone } from "@fluxgatellm/ui-kit/progress";
 
 export interface QuotaBarProps {
   /** Visible label and accessible name of the bar. */

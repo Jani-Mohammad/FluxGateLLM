@@ -2,9 +2,9 @@
 
 import { useCallback, useEffect, useId, useState } from "react";
 import { useTranslations } from "next-intl";
-import { CheckboxGroup } from "@omniroute/ui-kit/checkbox";
-import { Field } from "@omniroute/ui-kit/field";
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
+import { CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
 import {
   Badge,
   Button,
@@ -20,7 +20,7 @@ import { isNeedsCoreNode } from "@/lib/proxySubscription/needsCore";
 import { parseLocalCoreEndpoints } from "@/lib/proxySubscription/coreEndpoint";
 import { parseSelectorTag } from "@/lib/proxySubscription/selectorEndpoint";
 import type { SelectorEarlyReasonCounts } from "@/lib/proxySubscription/selectorEarlyReasons";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import Notice from "@/shared/components/Notice";
 
 interface SelectorLastSwitchEntry {

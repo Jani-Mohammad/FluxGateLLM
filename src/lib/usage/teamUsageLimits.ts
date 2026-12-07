@@ -17,7 +17,7 @@ import {
   getUnpricedUsageBudgetPolicy,
   type UnpricedUsageBudgetPolicy,
 } from "@/shared/utils/featureFlags";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { isAnthropicMessagesRequest } from "@/shared/utils/anthropicErrorEnvelope";
 
 export interface TeamUsageLimitStatus extends TeamCostTotals {

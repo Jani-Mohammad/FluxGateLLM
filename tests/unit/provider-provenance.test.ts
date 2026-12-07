@@ -5,8 +5,8 @@ import test from "node:test";
 import {
   FREE_MODEL_BUDGETS,
   grantsFreeAccess,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 
 import {
   assertProviderFactCoverage,

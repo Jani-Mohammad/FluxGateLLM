@@ -1,10 +1,10 @@
 import { finalizeReadableStream } from "@/app/api/v1/relay/chat/completions/streamFinalizer";
-import { getProviderPluginManifestHeader } from "@omniroute/open-sse/config/providerPluginManifestUrl.ts";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { getProviderPluginManifestHeader } from "@fluxgatellm/open-sse/config/providerPluginManifestUrl.ts";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   stripSensitiveResponseHeaders,
   stripStaleEncodingHeaders,
-} from "@omniroute/open-sse/utils/upstreamResponseHeaders.ts";
+} from "@fluxgatellm/open-sse/utils/upstreamResponseHeaders.ts";
 import type { BifrostRoutingConfig } from "./bifrostRouting";
 
 export interface BifrostDispatchOptions {

@@ -1,10 +1,10 @@
-import { canonicalFalEndpoint } from "@omniroute/open-sse/config/falEndpoint";
-import { FalError } from "@omniroute/open-sse/handlers/fal/client";
+import { canonicalFalEndpoint } from "@fluxgatellm/open-sse/config/falEndpoint";
+import { FalError } from "@fluxgatellm/open-sse/handlers/fal/client";
 import {
   compileFalInput,
   falCapabilities,
   falRecord,
-} from "@omniroute/open-sse/handlers/fal/schema";
+} from "@fluxgatellm/open-sse/handlers/fal/schema";
 import { falContext, resolveFalDefinition, recoverFalReceipt } from "@/lib/fal/runtime";
 import { falErrorResponse, falNativeDisabled, falOptions, readFalRun } from "@/lib/fal/http";
 import { dispatchFalJob } from "@/lib/fal/dispatch";

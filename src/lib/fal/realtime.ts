@@ -1,6 +1,6 @@
-import type { FalRealtimeConnection } from "@omniroute/open-sse/handlers/fal/realtime";
-import type { FalRecord } from "@omniroute/open-sse/handlers/fal/schema";
-import { FalError } from "@omniroute/open-sse/handlers/fal/client";
+import type { FalRealtimeConnection } from "@fluxgatellm/open-sse/handlers/fal/realtime";
+import type { FalRecord } from "@fluxgatellm/open-sse/handlers/fal/schema";
+import { FalError } from "@fluxgatellm/open-sse/handlers/fal/client";
 import { randomUUID } from "node:crypto";
 
 // WebSockets are process-local. Expired/restarted sessions are never silently reconnected.

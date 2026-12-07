@@ -19,17 +19,17 @@
  * no real timers, no real DB, no real network.
  */
 
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import type { BaseExecutor, ExecuteInput } from "@omniroute/open-sse/executors/base";
-import type { AntigravityExecuteInput } from "@omniroute/open-sse/executors/antigravity.ts";
-import { splitCodexReasoningSuffix } from "@omniroute/open-sse/executors/codex/reasoningSuffix.ts";
-import { isDiscoverableAntigravityModelId } from "@omniroute/open-sse/config/antigravityModelAliases.ts";
-import { getAntigravityQuotaFamily } from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
-import { isModelSelectable } from "@omniroute/open-sse/services/modelLifecycle.ts";
-import { getCodexUsage } from "@omniroute/open-sse/services/usage/codex.ts";
-import { throttleQuotaFetch } from "@omniroute/open-sse/services/quotaFetchThrottle.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import type { BaseExecutor, ExecuteInput } from "@fluxgatellm/open-sse/executors/base";
+import type { AntigravityExecuteInput } from "@fluxgatellm/open-sse/executors/antigravity.ts";
+import { splitCodexReasoningSuffix } from "@fluxgatellm/open-sse/executors/codex/reasoningSuffix.ts";
+import { isDiscoverableAntigravityModelId } from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
+import { getAntigravityQuotaFamily } from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
+import { isModelSelectable } from "@fluxgatellm/open-sse/services/modelLifecycle.ts";
+import { getCodexUsage } from "@fluxgatellm/open-sse/services/usage/codex.ts";
+import { throttleQuotaFetch } from "@fluxgatellm/open-sse/services/quotaFetchThrottle.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import { getSettings, resolveProxyForConnection } from "@/lib/db/settings";
 import { getProviderConnections, updateProviderConnection } from "@/lib/db/providers";
 import { isConnectionUnavailableToAuxiliaryActivity } from "@/lib/exclusiveLeaseIsolation";
@@ -125,11 +125,11 @@ const executorPromises: Partial<Record<QuotaAutoPingProvider, Promise<BaseExecut
 
 const loadExecutor = {
   codex: () =>
-    import("@omniroute/open-sse/executors/codex.ts").then(
+    import("@fluxgatellm/open-sse/executors/codex.ts").then(
       ({ CodexExecutor }) => new CodexExecutor()
     ),
   antigravity: () =>
-    import("@omniroute/open-sse/executors/antigravity.ts").then(
+    import("@fluxgatellm/open-sse/executors/antigravity.ts").then(
       ({ AntigravityExecutor }) => new AntigravityExecutor()
     ),
 };
@@ -164,7 +164,7 @@ export async function resolveQuotaAutoPingModel(
 ): Promise<string | null> {
   // Lazy for the same reason loadQuotaAutoPingExecutor is: this module sits on the
   // instrumentation boot path and the model registry is a large import graph (#12074).
-  const { getProviderModels } = await import("@omniroute/open-sse/config/providerModels.ts");
+  const { getProviderModels } = await import("@fluxgatellm/open-sse/config/providerModels.ts");
   const models = getProviderModels(provider);
   if (provider === "antigravity") {
     return models.some((model) => model.id === ANTIGRAVITY_AUTO_PING_MODEL) &&
@@ -192,7 +192,7 @@ export function createDefaultQuotaAutoPingDeps(): QuotaAutoPingDeps {
     getCodexUsage,
     getAntigravityUsage: async (connection) => {
       const { getAntigravityUsage } =
-        await import("@omniroute/open-sse/services/usage/antigravity.ts");
+        await import("@fluxgatellm/open-sse/services/usage/antigravity.ts");
       return getAntigravityUsage(
         "antigravity",
         connection.accessToken,

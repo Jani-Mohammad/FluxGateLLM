@@ -12,12 +12,12 @@ import { NextRequest, NextResponse } from "next/server";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { intelligenceOverrideRequestSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   setUserFitnessOverrideEntry,
   deleteUserFitnessOverrideEntry,
 } from "@/lib/db/modelIntelligence";
-import { invalidateFitnessCache } from "@omniroute/open-sse/services/autoCombo/taskFitness";
+import { invalidateFitnessCache } from "@fluxgatellm/open-sse/services/autoCombo/taskFitness";
 
 function normalizeModel(model: string): string {
   return model.trim().toLowerCase();

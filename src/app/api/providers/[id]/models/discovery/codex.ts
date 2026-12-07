@@ -4,8 +4,8 @@ import {
   getCodexDefaultHeaders,
   refreshCodexClientVersion,
   type CodexClientVersionFetch,
-} from "@omniroute/open-sse/config/codexClient.ts";
-import { applyCodexAccountHeaders } from "@omniroute/open-sse/services/codexAccountHeaders.ts";
+} from "@fluxgatellm/open-sse/config/codexClient.ts";
+import { applyCodexAccountHeaders } from "@fluxgatellm/open-sse/services/codexAccountHeaders.ts";
 import { readCodexReasoningMetadata } from "@/shared/reasoning/codexEfforts";
 import type { DiscoveryFailure } from "@/shared/discovery/degradedCause";
 import {

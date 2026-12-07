@@ -1,5 +1,5 @@
 /**
- * Characterization — src/lib/gamification (rail 3.8.55, pre-v4 extraction to @omniroute/mod-*).
+ * Characterization — src/lib/gamification (rail 3.8.55, pre-v4 extraction to @fluxgatellm/mod-*).
  *
  * Pins the PUBLIC surface and the observable behaviour (XP curve, levels/tiers, the award
  * pipeline's points + badges for a fixed fixture, streaks, anti-cheat, sharing, invites,

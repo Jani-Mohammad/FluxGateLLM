@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useMemo, useState, type ReactNode } from "react";
-import { useSharedHoverCard, type SharedHoverCardState } from "@omniroute/ui-kit/hover-card";
+import { useSharedHoverCard, type SharedHoverCardState } from "@fluxgatellm/ui-kit/hover-card";
 import { useNow } from "next-intl";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";

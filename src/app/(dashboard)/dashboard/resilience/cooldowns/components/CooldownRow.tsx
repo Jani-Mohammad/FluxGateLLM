@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { TableCell, TableRow } from "@omniroute/ui-kit/table";
+import { TableCell, TableRow } from "@fluxgatellm/ui-kit/table";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Checkbox from "@/shared/components/Checkbox";

@@ -4,13 +4,13 @@
 
 import { getDbInstance } from "./core";
 import { backupDbFile, backupDbFileAwaited } from "./backup";
-import { PROVIDER_ID_TO_ALIAS } from "@omniroute/open-sse/config/providerModels.ts";
+import { PROVIDER_ID_TO_ALIAS } from "@fluxgatellm/open-sse/config/providerModels.ts";
 import {
   getProxyRefusalSeq,
   hasProxyRefusals,
   proxyEgressKey,
   proxySetAsideSeq,
-} from "@omniroute/open-sse/utils/proxyRefusalMemory.ts";
+} from "@fluxgatellm/open-sse/utils/proxyRefusalMemory.ts";
 import { isProxySkipRecentlyFailedEnabled } from "@/shared/utils/featureFlags";
 import { invalidateDbCache } from "./readCache";
 import { encrypt, decrypt } from "./encryption";
@@ -20,7 +20,7 @@ import {
   resolveProxyForScopeFromRegistry,
 } from "./proxies";
 import { syncRotatingEgressExemptions } from "./proxies/rotatingEgress";
-import { isEgressBucketedLockScope } from "@omniroute/open-sse/config/providerErrorRules.ts";
+import { isEgressBucketedLockScope } from "@fluxgatellm/open-sse/config/providerErrorRules.ts";
 import { getComboModelProvider as getComboEntryProvider } from "@/lib/combos/steps";
 import {
   normalizeRequestBodyLimitMb,
@@ -985,7 +985,7 @@ export async function resolveProxyForConnection(
 
   // Step 11: Auto-selection fallback (only when global proxy is enabled)
   try {
-    const { selectWorkingProxyFallback } = await import("@omniroute/open-sse/utils/proxyFallback");
+    const { selectWorkingProxyFallback } = await import("@fluxgatellm/open-sse/utils/proxyFallback");
     const fallback = await selectWorkingProxyFallback(connectionId);
     if (fallback) {
       // Auto-selected proxies are probed via a URL roundtrip that drops any

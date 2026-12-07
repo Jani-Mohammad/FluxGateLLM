@@ -1,6 +1,6 @@
 /** Retained application-console history, newest page first, returned in display order. */
 import { NextResponse, type NextRequest } from "next/server";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import {
   ConsoleLogHistoryError,

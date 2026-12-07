@@ -29,8 +29,8 @@ import {
   SidebarSeparator,
   SidebarTrigger,
   useSidebar,
-} from "@omniroute/ui-kit/sidebar";
-import { Disclosure, DisclosureContent, DisclosureTrigger } from "@omniroute/ui-kit/disclosure";
+} from "@fluxgatellm/ui-kit/sidebar";
+import { Disclosure, DisclosureContent, DisclosureTrigger } from "@fluxgatellm/ui-kit/disclosure";
 import OmniRouteLogo, { OmniRouteLockup } from "./OmniRouteLogo";
 import Icon from "./Icon";
 import Button from "./Button";

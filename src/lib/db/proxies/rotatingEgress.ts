@@ -7,7 +7,7 @@ import {
   getQuotaExemptStamp,
   proxyEgressKey,
   replaceQuotaExemptKeys,
-} from "@omniroute/open-sse/utils/proxyRefusalMemory.ts";
+} from "@fluxgatellm/open-sse/utils/proxyRefusalMemory.ts";
 import { getProxyRegistryGeneration } from "./registryGeneration";
 
 /**

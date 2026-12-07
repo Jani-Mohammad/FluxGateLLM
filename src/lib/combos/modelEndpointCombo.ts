@@ -1,16 +1,16 @@
-import { handleComboChat } from "@omniroute/open-sse/services/combo.ts";
-import type { ComboLike, ResolvedComboTarget } from "@omniroute/open-sse/services/combo/types.ts";
+import { handleComboChat } from "@fluxgatellm/open-sse/services/combo.ts";
+import type { ComboLike, ResolvedComboTarget } from "@fluxgatellm/open-sse/services/combo/types.ts";
 import {
   narrowMediaConnectionScope,
   pinnedConnectionIds,
-} from "@omniroute/open-sse/services/mediaComboFallback.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/services/mediaComboFallback.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getComboByName, getCombos } from "@/lib/db/combos";
 import { getSettings } from "@/lib/db/settings";
 import { createComboTargetKeyGate } from "@/sse/services/keyConnectionScope";
 import * as log from "@/sse/utils/logger";
 import type { ApiKeyPolicyResult } from "@/shared/utils/apiKeyPolicy";
-import type { ComboEndpoint } from "@omniroute/open-sse/config/comboEndpoints.ts";
+import type { ComboEndpoint } from "@fluxgatellm/open-sse/config/comboEndpoints.ts";
 
 interface ModelEndpointComboOptions {
   name: string;

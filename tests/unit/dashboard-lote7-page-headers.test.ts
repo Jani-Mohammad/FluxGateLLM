@@ -28,7 +28,7 @@ const PAGES: Array<[string, string, string]> = [
 test("the six lote-7 pages render a kit PageHeader with their sidebar title", () => {
   for (const [file, title, subtitle] of PAGES) {
     const src = fs.readFileSync(path.join(ROOT, file), "utf8");
-    assert.match(src, /from "@omniroute\/ui-kit\/page-header"/, `${file}: PageHeader import`);
+    assert.match(src, /from "@fluxgatellm\/ui-kit\/page-header"/, `${file}: PageHeader import`);
     assert.match(
       src,
       new RegExp(

@@ -4,8 +4,8 @@
  * cursor-agent often return wire id `default` only.
  */
 
-import { GROK_47_EFFORTS } from "@omniroute/open-sse/config/providers/registry/cursor/grok47.ts";
-import { isCursorGrok47MaxEffortDropped } from "@omniroute/open-sse/utils/cursorAgentProtobuf/grok47MaxEffort.ts";
+import { GROK_47_EFFORTS } from "@fluxgatellm/open-sse/config/providers/registry/cursor/grok47.ts";
+import { isCursorGrok47MaxEffortDropped } from "@fluxgatellm/open-sse/utils/cursorAgentProtobuf/grok47MaxEffort.ts";
 
 export type CursorAutoCatalogEntry = {
   id: string;

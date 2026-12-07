@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import { Button, Card, Input, Modal } from "@/shared/components";
 import { FileTrigger } from "@/shared/components/FileInput";
 import Icon from "@/shared/components/Icon";

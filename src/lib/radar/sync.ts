@@ -10,7 +10,7 @@
  * Deps are injectable for testing.
  */
 
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";
 

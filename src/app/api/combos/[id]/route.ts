@@ -8,9 +8,9 @@ import { validateCompositeTiersConfig } from "@/lib/combos/compositeTiers";
 import { isReservedComboName } from "@/lib/combos/autoNames";
 import { normalizeComboModels } from "@/lib/combos/steps";
 import { buildComboConnectionLabels } from "@/lib/combos/controlCenterAccountLabels";
-import { validateComboDAG, clampComboDepth } from "@omniroute/open-sse/services/combo.ts";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import { resolveCanonicalProviderModel } from "@omniroute/open-sse/services/model.ts";
+import { validateComboDAG, clampComboDepth } from "@fluxgatellm/open-sse/services/combo.ts";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import { resolveCanonicalProviderModel } from "@fluxgatellm/open-sse/services/model.ts";
 import { updateComboSchema } from "@/shared/validation/schemas";
 import {
   RESERVED_COMBO_NAME_MESSAGE,

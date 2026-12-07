@@ -1,4 +1,4 @@
-import type { OpencodeServerStatus } from "@omniroute/open-sse/services/opencodeServerLauncher.ts";
+import type { OpencodeServerStatus } from "@fluxgatellm/open-sse/services/opencodeServerLauncher.ts";
 
 /**
  * Projects the launcher status onto the shape the shared services UI

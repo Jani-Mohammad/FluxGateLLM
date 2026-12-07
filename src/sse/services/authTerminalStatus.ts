@@ -1,7 +1,7 @@
-export { isPassiveCodex } from "@omniroute/open-sse/services/tokenRefresh/passiveCodex.ts";
-import { PROVIDER_ERROR_TYPES } from "@omniroute/open-sse/services/errorClassifier.ts";
-import { isCreditsExhaustedForStatus } from "@omniroute/open-sse/services/accountFallback/creditsExhaustedForStatus.ts";
-import { takeMistralAmbiguous401SoftStrike } from "@omniroute/open-sse/services/accountFallback/mistralAmbiguousAuth.ts";
+export { isPassiveCodex } from "@fluxgatellm/open-sse/services/tokenRefresh/passiveCodex.ts";
+import { PROVIDER_ERROR_TYPES } from "@fluxgatellm/open-sse/services/errorClassifier.ts";
+import { isCreditsExhaustedForStatus } from "@fluxgatellm/open-sse/services/accountFallback/creditsExhaustedForStatus.ts";
+import { takeMistralAmbiguous401SoftStrike } from "@fluxgatellm/open-sse/services/accountFallback/mistralAmbiguousAuth.ts";
 import { resolveProviderId, WEB_COOKIE_PROVIDERS } from "@/shared/constants/providers";
 
 // #8200: cookie-auth providers (perplexity-web, grok-web, ...) use a rotating browser

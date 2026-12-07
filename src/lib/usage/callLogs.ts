@@ -1,4 +1,4 @@
-import { validateBuyerCostMicro } from "@omniroute/open-sse/utils/buyerCostMicro.ts";
+import { validateBuyerCostMicro } from "@fluxgatellm/open-sse/utils/buyerCostMicro.ts";
 import * as usageEvidence from "./storedUsageEvidence";
 import {
   parseUpstreamHttp,
@@ -12,8 +12,8 @@ import {
  * filesystem artifacts and are loaded only for explicit detail/export flows.
  */
 
-import type { RequestPipelinePayloads } from "@omniroute/open-sse/utils/requestLogger.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+import type { RequestPipelinePayloads } from "@fluxgatellm/open-sse/utils/requestLogger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 import { getDbInstance } from "../db/core";
 import {
   buildCallLogFilterSql,
@@ -25,7 +25,7 @@ import { getPricingForModel } from "../db/settings/pricing";
 import {
   readCacheWriteUsage,
   storedCacheWriteUsage,
-} from "@omniroute/open-sse/utils/cacheWriteUsage.ts";
+} from "@fluxgatellm/open-sse/utils/cacheWriteUsage.ts";
 import { estimateApiEquivalentCacheWrite } from "./cacheWriteEstimate";
 import { failPendingCallLogDetail, publishPendingCallLogDetail } from "../db/callLogDetails";
 import { applyNodePrefix, resolveProviderDisplay } from "./callLogDisplay";

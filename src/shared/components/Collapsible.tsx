@@ -6,7 +6,7 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@omniroute/ui-kit/accordion";
+} from "@fluxgatellm/ui-kit/accordion";
 import { cn } from "@/shared/utils/cn";
 import Icon from "./Icon";
 

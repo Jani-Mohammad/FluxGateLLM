@@ -14,7 +14,7 @@ import { hasSelfAccountQuotaScope, hasSelfUsageScope } from "@/shared/constants/
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { updateApiKeySelfServiceSchema } from "@/shared/validation/schemas";
 import * as log from "@/sse/utils/logger";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 
 type RouteContext = { params: Promise<{ id: string }> };
 

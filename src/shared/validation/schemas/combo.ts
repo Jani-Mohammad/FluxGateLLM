@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { comboTargetScheduleSchema } from "@omniroute/open-sse/services/combo/targetSchedule";
+import { comboTargetScheduleSchema } from "@fluxgatellm/open-sse/services/combo/targetSchedule";
 import { isReservedComboName } from "@/shared/constants/autoComboNames";
 import {
   ACCOUNT_FALLBACK_STRATEGY_VALUES,
@@ -18,10 +18,10 @@ import { MAX_TIMER_TIMEOUT_MS } from "@/shared/utils/runtimeTimeouts";
 import {
   COMBO_ENDPOINTS,
   COMBO_NON_CHAT_STRATEGIES,
-} from "@omniroute/open-sse/config/comboEndpoints.ts";
-import { OPENAI_SERVICE_TIER_VALUES } from "@omniroute/open-sse/config/serviceTier.ts";
-import { jevInstructionsSchema } from "@omniroute/open-sse/services/combo/jevInstructions.ts";
-import { decisionRoutingConfigSchema } from "@omniroute/open-sse/services/decision/schema.ts";
+} from "@fluxgatellm/open-sse/config/comboEndpoints.ts";
+import { OPENAI_SERVICE_TIER_VALUES } from "@fluxgatellm/open-sse/config/serviceTier.ts";
+import { jevInstructionsSchema } from "@fluxgatellm/open-sse/services/combo/jevInstructions.ts";
+import { decisionRoutingConfigSchema } from "@fluxgatellm/open-sse/services/decision/schema.ts";
 
 // ──── Combo Schemas ────
 

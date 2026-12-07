@@ -8,7 +8,7 @@
 import {
   comboTargetScheduleSchema,
   type ComboTargetSchedule,
-} from "@omniroute/open-sse/services/combo/targetSchedule";
+} from "@fluxgatellm/open-sse/services/combo/targetSchedule";
 
 type JsonRecord = Record<string, unknown>;
 

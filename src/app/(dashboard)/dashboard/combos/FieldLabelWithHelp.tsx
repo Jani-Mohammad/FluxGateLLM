@@ -1,6 +1,6 @@
 "use client";
 
-import { Label } from "@omniroute/ui-kit/label";
+import { Label } from "@fluxgatellm/ui-kit/label";
 import InfoTooltip from "@/shared/components/InfoTooltip";
 
 type FieldLabelWithHelpProps = {

@@ -8,13 +8,13 @@ import { backupDbFileAwaited } from "@/lib/db/backup";
 import { getSettings, updateSettings } from "@/lib/db/settings";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
 import { ensureSemanticCacheDbBridge } from "@/lib/cache/semanticCacheDbBridge";
-import { resetSemanticCacheManager } from "@omniroute/open-sse/services/cache/semanticCacheManager";
+import { resetSemanticCacheManager } from "@fluxgatellm/open-sse/services/cache/semanticCacheManager";
 import { getEmbeddingOptions } from "./embeddingOptions";
 import { z } from "zod";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { redactCacheSecrets, CacheCredentialEndpointError } from "@/lib/db/cacheSecrets";
-import { validateEmbeddingEndpoint } from "@omniroute/open-sse/services/cache/embeddingEndpoint";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { validateEmbeddingEndpoint } from "@fluxgatellm/open-sse/services/cache/embeddingEndpoint";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 ensureSemanticCacheDbBridge();
 

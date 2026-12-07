@@ -1,7 +1,7 @@
 // npm publishing goes through Trusted Publishing (OIDC) only. The long-lived NPM_TOKEN expired
 // in silence (npm caps write tokens at 90 days) and the v3.8.54 plugin publishes failed with
 // E404 because the plugin jobs still sent it; the Trusted Publisher for both plugins was set up
-// on 2026-11-18 and @omniroute/opencode-plugin@0.2.2 / -v2@0.1.1 shipped through OIDC. The
+// on 2026-11-18 and @fluxgatellm/opencode-plugin@0.2.2 / -v2@0.1.1 shipped through OIDC. The
 // only step left on a token is the DIRECT emergency fallback of `stage-npm`, which exists for
 // the case where Trusted Publishing itself is broken and needs a freshly minted token.
 import assert from "node:assert/strict";
@@ -40,7 +40,7 @@ for (const jobName of [
   test(`${jobName} publishes through OIDC: id-token write, no auth token on the publish step`, () => {
     const job = workflow.jobs[jobName];
     assert.equal(job.permissions["id-token"], "write");
-    const publish = job.steps.find((s) => /^Publish @omniroute\//.test(s.name || ""));
+    const publish = job.steps.find((s) => /^Publish @fluxgatellm\//.test(s.name || ""));
     assert.ok(publish, `${jobName} has a publish step`);
     assert.equal(publish.env?.NODE_AUTH_TOKEN, undefined);
     assert.match(publish.run, /npm publish --provenance --access public/);

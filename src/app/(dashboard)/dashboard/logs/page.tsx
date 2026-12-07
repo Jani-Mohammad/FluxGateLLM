@@ -4,7 +4,7 @@ import { useState, useRef, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import { ConfirmModal, RequestLoggerV2 } from "@/shared/components";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -12,8 +12,8 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@omniroute/ui-kit/dropdown-menu";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+} from "@fluxgatellm/ui-kit/dropdown-menu";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";
 import {

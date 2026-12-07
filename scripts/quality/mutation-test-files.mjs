@@ -10,7 +10,7 @@
 // RULE: a unit test (tests/unit/**, `*.test.ts`, outside tests/unit/build/) is a
 // covering test of a mutated module when it imports that module — static
 // `from "…"`, dynamic `import("…")` or `require("…")` — by any path ending in the
-// module's 3-segment suffix (relative or `@omniroute/open-sse/…` alias alike).
+// module's 3-segment suffix (relative or `@fluxgatellm/open-sse/…` alias alike).
 
 import fs from "node:fs";
 import path from "node:path";

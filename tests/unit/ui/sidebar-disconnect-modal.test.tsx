@@ -22,7 +22,7 @@ vi.mock("next-intl", () => ({
 vi.mock("next/navigation", () => ({ usePathname: () => "/dashboard/combos" }));
 
 async function loadSidebar() {
-  const { SidebarProvider, Sidebar: KitSidebar } = await import("@omniroute/ui-kit/sidebar");
+  const { SidebarProvider, Sidebar: KitSidebar } = await import("@fluxgatellm/ui-kit/sidebar");
   const { default: Sidebar } = await import("@/shared/components/Sidebar");
   return function Harness() {
     return (

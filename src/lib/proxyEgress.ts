@@ -21,8 +21,8 @@ import { request as undiciRequest } from "undici";
 import {
   createProxyDispatcher,
   proxyConfigToUrl,
-} from "@omniroute/open-sse/utils/proxyDispatcher.ts";
-import { rotationGroupFor } from "@omniroute/open-sse/services/refreshSerializer.ts";
+} from "@fluxgatellm/open-sse/utils/proxyDispatcher.ts";
+import { rotationGroupFor } from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
 import {
   probeEchoTargets,
   probeEchoTargetsInParallel,

@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { importKeySchema, type ImportKeyInput } from "@/shared/validation/schemas/keyImport";
 import { ALL_COMBOS_ACCESS_RULE } from "@/shared/constants/comboAccess";
 import { normalizeSelfServiceScopesForCreate } from "@/shared/constants/selfServiceScopes";

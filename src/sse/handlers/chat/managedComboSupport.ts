@@ -1,6 +1,6 @@
-import { resolveComboTargets } from "@omniroute/open-sse/services/combo.ts";
-import type { ComboLike } from "@omniroute/open-sse/services/combo/types.ts";
-import { resolveComboConfig } from "@omniroute/open-sse/services/comboConfig.ts";
+import { resolveComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
+import type { ComboLike } from "@fluxgatellm/open-sse/services/combo/types.ts";
+import { resolveComboConfig } from "@fluxgatellm/open-sse/services/comboConfig.ts";
 
 /** Whether a combo (or any nested combo-ref) uses a route managed leases cannot honour. */
 export function isManagedComboUnsupported(

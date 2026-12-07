@@ -1,8 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { SharedHoverCard, type SharedHoverCardState } from "@omniroute/ui-kit/hover-card";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { SharedHoverCard, type SharedHoverCardState } from "@fluxgatellm/ui-kit/hover-card";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import type { HealthAccount } from "./healthOverview";
 import {
   displayAccount,

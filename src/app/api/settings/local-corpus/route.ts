@@ -13,7 +13,7 @@ import {
 } from "@/lib/localCorpus/configured";
 import { requireOperatorCredential } from "@/lib/api/operatorCredential";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 const localCorpusSchema = z
   .object({

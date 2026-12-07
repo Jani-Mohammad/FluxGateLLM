@@ -7,7 +7,7 @@
  */
 
 import { CORS_HEADERS, handleCorsOptions } from "@/shared/utils/cors";
-import { stripSensitiveResponseHeaders } from "@omniroute/open-sse/utils/upstreamResponseHeaders";
+import { stripSensitiveResponseHeaders } from "@fluxgatellm/open-sse/utils/upstreamResponseHeaders";
 import { handleChat } from "@/sse/handlers/chat";
 import { wouldRefuseAgent } from "@/lib/guardrails/agentGuard/enforcement";
 import * as log from "@/sse/utils/logger";
@@ -18,7 +18,7 @@ import {
   buildErrorBody,
   parseUpstreamError,
   sanitizeErrorMessage,
-} from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/utils/error";
 import {
   checkIpRateLimit,
   extractToken,
@@ -34,10 +34,10 @@ import {
   shouldTryBifrostForRequest,
   type BifrostRoutingConfig,
 } from "./routingBackend";
-import { getProviderPluginManifestEntryForModel } from "@omniroute/open-sse/config/providerPluginManifestRegistry.ts";
-import { getProviderPluginManifestHeader } from "@omniroute/open-sse/config/providerPluginManifestUrl.ts";
+import { getProviderPluginManifestEntryForModel } from "@fluxgatellm/open-sse/config/providerPluginManifestRegistry.ts";
+import { getProviderPluginManifestHeader } from "@fluxgatellm/open-sse/config/providerPluginManifestUrl.ts";
 import { finalizeReadableStream } from "./streamFinalizer";
-import { stripStaleEncodingHeaders } from "@omniroute/open-sse/utils/upstreamResponseHeaders.ts";
+import { stripStaleEncodingHeaders } from "@fluxgatellm/open-sse/utils/upstreamResponseHeaders.ts";
 import {
   clearBifrostFailure,
   getActiveBifrostCooldown,

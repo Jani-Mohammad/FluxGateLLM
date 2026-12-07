@@ -1,14 +1,14 @@
-import { errorResponse, unavailableResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { errorResponse, unavailableResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,
   extractApiKey,
   isValidApiKey,
 } from "@/sse/services/auth";
-import { handleEmbedding } from "@omniroute/open-sse/handlers/embeddings.ts";
-import { getEmbeddingProvider } from "@omniroute/open-sse/config/embeddingRegistry.ts";
+import { handleEmbedding } from "@fluxgatellm/open-sse/handlers/embeddings.ts";
+import { getEmbeddingProvider } from "@fluxgatellm/open-sse/config/embeddingRegistry.ts";
 import { ensureCopilotEmbeddingToken } from "@/lib/embeddings/copilotToken";
 import * as log from "@/sse/utils/logger";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";

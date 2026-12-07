@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { getChatGptHostId } from "@/lib/db/chatgpt";
 import { isEncryptionEnabled } from "@/lib/db/encryption";
@@ -22,8 +22,8 @@ import {
   cancelChatGptAttempt,
 } from "@/lib/oauth/chatgptAttempts";
 import { discoverChatGptModels } from "@/lib/providerModels/chatgptDiscovery";
-import { CHATGPT_ISSUER, hasChatGptPlanScope } from "@omniroute/open-sse/config/chatgpt";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+import { CHATGPT_ISSUER, hasChatGptPlanScope } from "@fluxgatellm/open-sse/config/chatgpt";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 import { DASHBOARD_SESSION_COOKIE } from "@/shared/utils/dashboardSessionToken";
 import { parseChatGptManualCallback } from "@/shared/utils/chatgptCallback";
 

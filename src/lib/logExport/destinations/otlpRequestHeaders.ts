@@ -3,7 +3,7 @@ import {
   containsSensitiveErrorCredential,
   redactSensitiveErrorText,
   sanitizeErrorMessage,
-} from "@omniroute/open-sse/utils/errorSanitization.ts";
+} from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 
 // '*' is reserved for a single terminal prefix wildcard, never an unrestricted selector.
 const HEADER_NAME = /^[!#$%&'+.^_`|~0-9a-z-]+$/i;

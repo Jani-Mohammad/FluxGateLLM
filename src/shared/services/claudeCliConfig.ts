@@ -1,4 +1,4 @@
-import { modelSupportsContext1mBeta } from "@omniroute/open-sse/config/context1m";
+import { modelSupportsContext1mBeta } from "@fluxgatellm/open-sse/config/context1m";
 import { parseQuotaModelName } from "@/lib/quota/quotaModelNaming";
 
 export function normalizeClaudeBaseUrl(value: string): string {

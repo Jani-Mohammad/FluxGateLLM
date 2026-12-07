@@ -45,7 +45,7 @@ const TREE: Record<string, string> = {
     'import { db } from "../../src/lib/db/core";\nexport const y = db;\n',
   "open-sse/utils/logger.ts": "export const log = () => {};\n",
   "src/lib/memory/store.ts":
-    'import { log } from "@omniroute/open-sse/utils/logger";\nexport const store = log;\n',
+    'import { log } from "@fluxgatellm/open-sse/utils/logger";\nexport const store = log;\n',
   "src/lib/db/core.ts": "export const db = 1;\n",
 };
 const MEASURED = 2;

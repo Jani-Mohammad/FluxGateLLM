@@ -2,8 +2,8 @@
 
 import { Handle, Position, type NodeProps } from "@xyflow/react";
 import { useTranslations } from "next-intl";
-import { FlowNode, type FlowNodeStatus } from "@omniroute/ui-kit/flow-node";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { FlowNode, type FlowNodeStatus } from "@fluxgatellm/ui-kit/flow-node";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Badge from "@/shared/components/Badge";
 import { StatusDot } from "@/shared/components/flow/StatusDot";
 import { categoricalSlotFor } from "@/shared/utils/categoricalPalette";

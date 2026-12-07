@@ -1,5 +1,5 @@
 import type { z } from "zod";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { CORS_HEADERS } from "@/shared/utils/cors";
 import { proxyElevenLabsRequest } from "./elevenLabsProxy";
 

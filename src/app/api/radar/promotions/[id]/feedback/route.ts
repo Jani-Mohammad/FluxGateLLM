@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import { getRadarSettings } from "@/lib/db/radar";
 import { sendPromotionFeedback } from "@/lib/radar/promotionsFeedback";
 import {

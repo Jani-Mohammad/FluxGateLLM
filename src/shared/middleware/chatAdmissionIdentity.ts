@@ -1,5 +1,5 @@
 import { createHmac, randomBytes } from "crypto";
-import { isOwnListenerSelfHop, SELF_HOP_HEADER } from "@omniroute/open-sse/utils/selfHop.ts";
+import { isOwnListenerSelfHop, SELF_HOP_HEADER } from "@fluxgatellm/open-sse/utils/selfHop.ts";
 import { getProcessStore, sharedSymbol } from "@/shared/utils/processSingleton";
 
 const FINGERPRINT_KEY = "omniroute-admission-fingerprint-v1";

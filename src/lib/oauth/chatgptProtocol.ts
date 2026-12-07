@@ -6,8 +6,8 @@ import {
   CHATGPT_RESOURCE,
   CHATGPT_SCOPES,
   CHATGPT_TOKEN_URL,
-} from "@omniroute/open-sse/config/chatgpt";
-import { resolvePublicCred } from "@omniroute/open-sse/utils/publicCreds";
+} from "@fluxgatellm/open-sse/config/chatgpt";
+import { resolvePublicCred } from "@fluxgatellm/open-sse/utils/publicCreds";
 import { generateCodeChallenge } from "./utils/pkce";
 
 export const chatGptTokensSchema = z.object({

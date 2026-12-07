@@ -4,8 +4,8 @@ import {
   SLOW_PATH_DEADLINE_MS,
   withEarlyStreamKeepalive,
   type EarlyStreamKeepaliveOptions,
-} from "@omniroute/open-sse/utils/earlyStreamKeepalive";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/utils/earlyStreamKeepalive";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 
 import { getProcessStore } from "./processSingleton";
 import {

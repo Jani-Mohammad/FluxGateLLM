@@ -2,9 +2,9 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
-import { Field } from "@omniroute/ui-kit/field";
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
 import {
   Button,
   Card,
@@ -29,7 +29,7 @@ import { compareTr } from "@/shared/utils/turkishText";
 import AntigravityCreditsCard from "./AntigravityCreditsCard";
 import { HERMES } from "./systemTransformsHermesDefaults";
 import IconChip from "@/shared/components/IconChip";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 
 // Provider keys (mirror of open-sse/services/systemTransforms.ts).
 const PROVIDER_CLAUDE = "claude";

@@ -6,8 +6,8 @@
 
 import Card from "@/shared/components/Card";
 import { useState, useEffect, useCallback, useRef } from "react";
-import { Input as KitInput } from "@omniroute/ui-kit/input";
-import { Popover, PopoverContent, PopoverTrigger } from "@omniroute/ui-kit/popover";
+import { Input as KitInput } from "@fluxgatellm/ui-kit/input";
+import { Popover, PopoverContent, PopoverTrigger } from "@fluxgatellm/ui-kit/popover";
 import { Button, Input, Select, Toggle } from "@/shared/components";
 import { MODEL_COMPAT_PROTOCOL_KEYS } from "@/shared/constants/modelCompat";
 import {

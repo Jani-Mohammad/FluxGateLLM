@@ -4,7 +4,7 @@ import {
   defaultOmniRouteEnrichmentFetcher,
   lookupEnrichment,
   buildCanonicalToAliasMap,
-} from "../../@omniroute/opencode-plugin-v2/src/shared/enrich.ts";
+} from "../../@fluxgatellm/opencode-plugin-v2/src/shared/enrich.ts";
 
 test("canonical catalog preserves distinct upstream model IDs sharing its alias", async () => {
   const orig = globalThis.fetch;

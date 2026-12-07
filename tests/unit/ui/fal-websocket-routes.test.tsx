@@ -10,7 +10,7 @@ const peer = vi.hoisted(() => ({
   close: vi.fn(),
   controllers: [] as ReadableStreamDefaultController<Uint8Array>[],
 }));
-vi.mock("@omniroute/open-sse/handlers/fal/httpWebsocket", () => ({
+vi.mock("@fluxgatellm/open-sse/handlers/fal/httpWebsocket", () => ({
   connectFalHttpWebsocket: vi.fn(async (args: { onClose: (uncertain: boolean) => void }) => ({
     output: new ReadableStream<Uint8Array>({
       start(c) {
@@ -25,7 +25,7 @@ vi.mock("@omniroute/open-sse/handlers/fal/httpWebsocket", () => ({
     },
   })),
 }));
-vi.mock("@omniroute/open-sse/handlers/fal/realtime", async (original) => ({
+vi.mock("@fluxgatellm/open-sse/handlers/fal/realtime", async (original) => ({
   ...(await original<object>()),
   connectFalRealtime: vi.fn(async (args: { onClose: () => void }) => ({
     output: new ReadableStream<Uint8Array>({

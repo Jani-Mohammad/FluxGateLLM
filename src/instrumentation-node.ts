@@ -123,7 +123,7 @@ export function shouldStartE2EBatchProcessor(env: NodeJS.ProcessEnv = process.en
 }
 
 async function startBatchProcessor(): Promise<void> {
-  const { initBatchProcessor } = await import("@omniroute/open-sse/services/batchProcessor");
+  const { initBatchProcessor } = await import("@fluxgatellm/open-sse/services/batchProcessor");
   initBatchProcessor();
   console.log("[STARTUP] Batch processor started");
 }
@@ -304,7 +304,7 @@ export async function registerQuotaFetchers(): Promise<void> {
   // registerQuotaFetcher while webpack is still binding that async export and
   // throws "(0 , e.Zd) is not a function", caching an empty HTTP 500 on chat.
   const { registerQuotaTrackersBatch } =
-    await import("@omniroute/open-sse/services/quotaTrackersBatch.ts");
+    await import("@fluxgatellm/open-sse/services/quotaTrackersBatch.ts");
   registerQuotaTrackersBatch();
 
   const [
@@ -319,16 +319,16 @@ export async function registerQuotaFetchers(): Promise<void> {
     { registerGrokWebQuotaFetcher },
     { registerGenericQuotaFetchers },
   ] = await Promise.all([
-    import("@omniroute/open-sse/services/codexQuotaFetcher"),
-    import("@omniroute/open-sse/services/bailianQuotaFetcher"),
-    import("@omniroute/open-sse/services/qwenTokenPlanQuotaFetcher"),
-    import("@omniroute/open-sse/services/crofUsageFetcher"),
-    import("@omniroute/open-sse/services/deepseekQuotaFetcher"),
-    import("@omniroute/open-sse/services/moonshotQuotaFetcher"),
-    import("@omniroute/open-sse/services/openrouterQuotaFetcher"),
-    import("@omniroute/open-sse/services/opencodeQuotaFetcher"),
-    import("@omniroute/open-sse/services/grokQuotaFetcher"),
-    import("@omniroute/open-sse/services/genericQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/codexQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/bailianQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/qwenTokenPlanQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/crofUsageFetcher"),
+    import("@fluxgatellm/open-sse/services/deepseekQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/moonshotQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/openrouterQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/opencodeQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/grokQuotaFetcher"),
+    import("@fluxgatellm/open-sse/services/genericQuotaFetcher"),
   ]);
 
   registerCodexQuotaFetcher();
@@ -584,7 +584,7 @@ export async function registerNodejs(): Promise<void> {
   // in the boot graph (requestDedup never imports healthzLag — 0d proof).
   try {
     const { startEventLoopStallRecorder } = await import("@/lib/healthzLag");
-    const { getInflightCount } = await import("@omniroute/open-sse/services/requestDedup.ts");
+    const { getInflightCount } = await import("@fluxgatellm/open-sse/services/requestDedup.ts");
     startEventLoopStallRecorder({ sampler: () => getInflightCount() });
   } catch (err: unknown) {
     const msg = err instanceof Error ? err.message : String(err);
@@ -600,7 +600,7 @@ export async function registerNodejs(): Promise<void> {
   (await import("@/lib/startup/nonLoopbackApiKeyGuard")).warnIfInferenceServerExposed();
 
   // Initialize proxy fetch patch FIRST (before any HTTP requests)
-  await import("@omniroute/open-sse/utils/proxyFetch.ts");
+  await import("@fluxgatellm/open-sse/utils/proxyFetch.ts");
   console.log("[STARTUP] Global fetch proxy patch initialized");
 
   void import("@/lib/observability/usageMetrics")
@@ -808,7 +808,7 @@ export async function registerNodejs(): Promise<void> {
     // Restore Global System Prompt into in-memory config (#2468/#2470)
     if (settings.systemPrompt) {
       const { setSystemPromptConfig } =
-        await import("@omniroute/open-sse/services/systemPrompt.ts");
+        await import("@fluxgatellm/open-sse/services/systemPrompt.ts");
       setSystemPromptConfig(settings.systemPrompt);
       console.log("[STARTUP] Global System Prompt restored from settings");
     }
@@ -819,7 +819,7 @@ export async function registerNodejs(): Promise<void> {
     // the passthrough default on every restart. Previously this was only wired into
     // the unused `server-init.ts`, so it never ran in production.
     const { hydrateThinkingBudgetConfig } =
-      await import("@omniroute/open-sse/services/thinkingBudget.ts");
+      await import("@fluxgatellm/open-sse/services/thinkingBudget.ts");
     if (hydrateThinkingBudgetConfig(settings)) {
       console.log("[STARTUP] Thinking-Budget config restored from settings");
     }
@@ -832,7 +832,7 @@ export async function registerNodejs(): Promise<void> {
     // and for the same #5312 RC-A reason: an in-memory map with no boot read reverts to
     // "no override" on every restart).
     const { hydrateCliVersionOverrides } =
-      await import("@omniroute/open-sse/config/cliVersions.ts");
+      await import("@fluxgatellm/open-sse/config/cliVersions.ts");
     if (hydrateCliVersionOverrides(settings)) {
       console.log("[STARTUP] CLI client-version overrides restored from settings");
     }
@@ -843,7 +843,7 @@ export async function registerNodejs(): Promise<void> {
     // reverts to disabled + the default model map on every restart. Same shape as the
     // Thinking-Budget restore above; must live here, not in the unused server-init.ts.
     const { hydrateTaskRoutingConfig } =
-      await import("@omniroute/open-sse/services/taskAwareRouter.ts");
+      await import("@fluxgatellm/open-sse/services/taskAwareRouter.ts");
     if (hydrateTaskRoutingConfig(settings)) {
       console.log("[STARTUP] Task-Aware Routing config restored from settings");
     }
@@ -959,7 +959,7 @@ export async function registerNodejs(): Promise<void> {
 
     // All services are independent — run in parallel for faster cold start.
     await Promise.allSettled([
-      import("@omniroute/open-sse/services/autoRefreshDaemon")
+      import("@fluxgatellm/open-sse/services/autoRefreshDaemon")
         .then((m) => m.autoRefreshDaemon.start())
         .catch((err: unknown) => {
           const msg = err instanceof Error ? err.message : String(err);

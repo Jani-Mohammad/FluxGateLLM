@@ -33,34 +33,34 @@ import { hasObservedClaudeQuotaResetAfter } from "@/lib/db/quotaResetEvents";
 import {
   clearModelLock,
   getAllModelLockouts,
-} from "@omniroute/open-sse/services/accountFallback.ts";
-import { RateLimitReason } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { RateLimitReason } from "@fluxgatellm/open-sse/config/constants.ts";
 import {
   claudeQuotaMatchesModel,
   isClaudeQuotaMetadata,
   isExplicitClaudeQuota429Text,
-} from "@omniroute/open-sse/services/usage/claudeQuota.ts";
+} from "@fluxgatellm/open-sse/services/usage/claudeQuota.ts";
 import { getMachineId } from "@/shared/utils/machine";
 import { supportsProviderQuota } from "@/shared/utils/providerQuotaVisibility";
 import { mergeProviderLimitsCacheEntry, toProviderLimitsCacheEntry } from "./providerLimitsCache";
-import { getCredentialRefreshExecutor } from "@omniroute/open-sse/executors/credential.ts";
-import { getUsageForProvider } from "@omniroute/open-sse/services/usage.ts";
+import { getCredentialRefreshExecutor } from "@fluxgatellm/open-sse/executors/credential.ts";
+import { getUsageForProvider } from "@fluxgatellm/open-sse/services/usage.ts";
 import {
   fetchAndSeedClaudeResetCreditUsage,
   withClaudeResetCreditCount,
-} from "@omniroute/open-sse/services/claudeResetCreditCount.ts";
-import { cooldownUntilMs } from "@omniroute/open-sse/services/accountFallback.ts";
-import { rotationGroupFor } from "@omniroute/open-sse/services/refreshSerializer.ts";
-import { readStoredVerificationUrl } from "@omniroute/open-sse/services/antigravityVerification.ts";
+} from "@fluxgatellm/open-sse/services/claudeResetCreditCount.ts";
+import { cooldownUntilMs } from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { rotationGroupFor } from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
+import { readStoredVerificationUrl } from "@fluxgatellm/open-sse/services/antigravityVerification.ts";
 import {
   extractCodeAssistOnboardTierId,
   extractCodeAssistSubscriptionTier,
-} from "@omniroute/open-sse/services/codeAssistSubscription.ts";
+} from "@fluxgatellm/open-sse/services/codeAssistSubscription.ts";
 import {
   extractAntigravityProjectIdFromPayload,
   getStoredAntigravityProjectId,
-} from "@omniroute/open-sse/services/antigravityProjectPersist.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/services/antigravityProjectPersist.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import { onUsageRecorded } from "./usageEvents";
 import { getProviderLimitsDisplayMap } from "./quotaDisplay";
 import {

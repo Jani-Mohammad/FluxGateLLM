@@ -44,9 +44,9 @@ import { providerModelMutationSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { normalizeNodeModelId } from "@/lib/providerModels/modelIdNormalization";
 import { getCachedProviderNodes } from "@/lib/db/readCache";
-import { resolveChatCoreTargetFormat } from "@omniroute/open-sse/handlers/chatCore/targetFormat";
-import { describeModelRequestDefaults } from "@omniroute/open-sse/services/modelRequestDefaults";
-import { getOpenAICompatibleType } from "@omniroute/open-sse/services/provider";
+import { resolveChatCoreTargetFormat } from "@fluxgatellm/open-sse/handlers/chatCore/targetFormat";
+import { describeModelRequestDefaults } from "@fluxgatellm/open-sse/services/modelRequestDefaults";
+import { getOpenAICompatibleType } from "@fluxgatellm/open-sse/services/provider";
 import { getModelSpec } from "@/shared/constants/modelSpecs";
 
 async function readModelRequestDefaultsProfile(provider: string, modelId: string) {

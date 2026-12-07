@@ -38,13 +38,13 @@ const kitProps = vi.hoisted(() => ({
   lineChart: [] as Array<Record<string, unknown>>,
   calendarHeatmap: [] as Array<Record<string, unknown>>,
 }));
-vi.mock("@omniroute/ui-kit/reporting-charts", () => ({
+vi.mock("@fluxgatellm/ui-kit/reporting-charts", () => ({
   LineChart: (props: Record<string, unknown>) => {
     kitProps.lineChart.push(props);
     return <div data-testid="kit-line-chart" />;
   },
 }));
-vi.mock("@omniroute/ui-kit/calendar-heatmap", () => ({
+vi.mock("@fluxgatellm/ui-kit/calendar-heatmap", () => ({
   CalendarHeatmap: (props: Record<string, unknown>) => {
     kitProps.calendarHeatmap.push(props);
     return <div data-testid="kit-calendar-heatmap" />;
@@ -66,11 +66,11 @@ vi.mock("next/link", () => ({
   ),
 }));
 
-const { Sidebar: KitSidebar, SidebarProvider } = await import("@omniroute/ui-kit/sidebar");
+const { Sidebar: KitSidebar, SidebarProvider } = await import("@fluxgatellm/ui-kit/sidebar");
 const { default: Sidebar } = await import("@/shared/components/Sidebar");
 const { default: NotificationToast } = await import("@/shared/components/NotificationToast");
 const { useNotificationStore } = await import("@/store/notificationStore");
-const { dismissToast } = await import("@omniroute/ui-kit/toast");
+const { dismissToast } = await import("@fluxgatellm/ui-kit/toast");
 const { default: CodePreview } = await import("@/shared/components/CodePreview");
 const { default: ModalWizard } = await import("@/shared/components/ModalWizard");
 const { ActivityCalendar } = await import("@/shared/components/analytics/ActivityCalendar");
@@ -256,7 +256,7 @@ describe("CodePreview adapter", () => {
 
   it("is the only importer of the kit CodePreview in the app", () => {
     const direct = sourceFiles()
-      .filter((file) => /from "@omniroute\/ui-kit\/code-preview"/.test(file.text))
+      .filter((file) => /from "@fluxgatellm\/ui-kit\/code-preview"/.test(file.text))
       .map((file) => file.path);
     expect(direct).toEqual(["src/shared/components/CodePreview.tsx"]);
   });
@@ -382,7 +382,7 @@ function sourceFiles(): SourceFile[] {
 
 /** Every JSX element of a kit component, whatever local name the file imports it under. */
 function kitElements(file: SourceFile, subpath: string, exportName: string) {
-  if (!file.text.includes(`@omniroute/ui-kit/${subpath}"`)) return [];
+  if (!file.text.includes(`@fluxgatellm/ui-kit/${subpath}"`)) return [];
   const tree = ts.createSourceFile(
     file.path,
     file.text,
@@ -394,7 +394,7 @@ function kitElements(file: SourceFile, subpath: string, exportName: string) {
   for (const statement of tree.statements) {
     if (
       !ts.isImportDeclaration(statement) ||
-      (statement.moduleSpecifier as ts.StringLiteral).text !== `@omniroute/ui-kit/${subpath}`
+      (statement.moduleSpecifier as ts.StringLiteral).text !== `@fluxgatellm/ui-kit/${subpath}`
     ) {
       continue;
     }

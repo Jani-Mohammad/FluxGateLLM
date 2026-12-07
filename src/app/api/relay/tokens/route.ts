@@ -4,7 +4,7 @@ import { getRelayTokens, createRelayToken } from "@/lib/db/relayProxies";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { requireOperatorCredential } from "@/lib/api/operatorCredential";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 /**
  * Minting hands out a reusable inference credential, so it is operator-only (dashboard

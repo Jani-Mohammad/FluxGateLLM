@@ -2,8 +2,8 @@
 
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import { DataTableFooter } from "@omniroute/ui-kit/data-table-shell";
-import { TableCell, TableHead } from "@omniroute/ui-kit/table";
+import { DataTableFooter } from "@fluxgatellm/ui-kit/data-table-shell";
+import { TableCell, TableHead } from "@fluxgatellm/ui-kit/table";
 import { Checkbox, Pager } from "@/shared/components";
 
 // Cells and footer shared by the model and combo catalog tables (kit Table cells, Checkbox

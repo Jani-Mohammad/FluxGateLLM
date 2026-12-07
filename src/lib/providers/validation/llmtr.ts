@@ -1,7 +1,7 @@
 import {
   LLMTR_CHAT_URL,
   LLMTR_VALIDATION_MODEL,
-} from "@omniroute/open-sse/config/providers/registry/llmtr/index.ts";
+} from "@fluxgatellm/open-sse/config/providers/registry/llmtr/index.ts";
 import { validateDirectChatProvider } from "./directChatProbe";
 import { buildBearerHeaders } from "./headers";
 import { resolveV1ChatCompletionsUrl } from "./urlHelpers";

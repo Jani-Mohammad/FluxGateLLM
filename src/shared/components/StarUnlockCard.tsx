@@ -3,8 +3,8 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { z } from "zod";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 
 import { OMNIROUTE_REPO_URL } from "@/shared/constants/projectLinks";
 

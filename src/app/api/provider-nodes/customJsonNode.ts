@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
-import { CUSTOM_JSON_API_TYPE } from "@omniroute/open-sse/config/customJson.ts";
+import { CUSTOM_JSON_API_TYPE } from "@fluxgatellm/open-sse/config/customJson.ts";
 import {
   CustomJsonError,
   normalizeCustomJsonConfig,
   type CustomJsonConfig,
-} from "@omniroute/open-sse/utils/customJson.ts";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/utils/customJson.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 
 type CustomJsonNodeResult =
   | { config: CustomJsonConfig | null; error?: undefined }
@@ -51,7 +51,7 @@ export async function probeCustomJsonEndpoint(input: {
   customHeaders?: Record<string, string> | null;
   modelId?: string;
 }) {
-  const { executeCustomJson } = await import("@omniroute/open-sse/executors/customJson.ts");
+  const { executeCustomJson } = await import("@fluxgatellm/open-sse/executors/customJson.ts");
   const model = input.modelId || "custom";
   const result = await executeCustomJson({
     model,

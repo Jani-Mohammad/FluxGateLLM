@@ -4,7 +4,7 @@ import {
   buildCanonicalToAliasMap,
   defaultOmniRouteEnrichmentFetcher,
   lookupEnrichment,
-} from "../../@omniroute/opencode-plugin-v2/src/shared/enrich.ts";
+} from "../../@fluxgatellm/opencode-plugin-v2/src/shared/enrich.ts";
 
 const originalFetch = globalThis.fetch;
 test.after(() => {

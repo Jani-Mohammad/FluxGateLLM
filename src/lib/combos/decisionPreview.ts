@@ -8,28 +8,28 @@
  * exists inside a live request (it runs through the combo's own dispatcher), so the preview
  * skips it.
  */
-import { parseModel } from "@omniroute/open-sse/services/model.ts";
+import { parseModel } from "@fluxgatellm/open-sse/services/model.ts";
 import {
   costKey,
   resolvePoolCosts,
   type PricingLookup,
-} from "@omniroute/open-sse/services/combo/candidateCost.ts";
-import { DECISION_ROUTER_FLAG } from "@omniroute/open-sse/services/autoCombo/decisionStrategy.ts";
+} from "@fluxgatellm/open-sse/services/combo/candidateCost.ts";
+import { DECISION_ROUTER_FLAG } from "@fluxgatellm/open-sse/services/autoCombo/decisionStrategy.ts";
 import {
   createDeciderForConfig,
   type DecisionRoutingContext,
-} from "@omniroute/open-sse/services/decision/factory.ts";
+} from "@fluxgatellm/open-sse/services/decision/factory.ts";
 import {
   MAX_DECISION_STATE_CHARS,
   buildDecisionMenu,
   describeDecisionMenu,
-} from "@omniroute/open-sse/services/decision/menu.ts";
-import type { DecisionRoutingConfig } from "@omniroute/open-sse/services/decision/schema.ts";
+} from "@fluxgatellm/open-sse/services/decision/menu.ts";
+import type { DecisionRoutingConfig } from "@fluxgatellm/open-sse/services/decision/schema.ts";
 import type {
   Decider,
   DecisionChoiceFailure,
-} from "@omniroute/open-sse/services/decision/types.ts";
-import { isRegisteredFeatureFlagEnabled } from "@omniroute/open-sse/utils/registeredFeatureFlag.ts";
+} from "@fluxgatellm/open-sse/services/decision/types.ts";
+import { isRegisteredFeatureFlagEnabled } from "@fluxgatellm/open-sse/utils/registeredFeatureFlag.ts";
 
 export interface DecisionPreviewInput {
   decision?: DecisionRoutingConfig;

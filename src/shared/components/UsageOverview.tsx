@@ -19,7 +19,7 @@ type OverviewStats = {
 };
 // The kit sparkline draws with recharts, which loads on demand (client only).
 const Sparkline = dynamic(
-  () => import("@omniroute/ui-kit/reporting-charts").then((m) => m.Sparkline),
+  () => import("@fluxgatellm/ui-kit/reporting-charts").then((m) => m.Sparkline),
   { ssr: false, loading: () => <div aria-hidden="true" className="h-8" /> }
 );
 

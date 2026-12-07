@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { CalendarHeatmap } from "@omniroute/ui-kit/calendar-heatmap";
+import { CalendarHeatmap } from "@fluxgatellm/ui-kit/calendar-heatmap";
 import { useDisplayTimeZone } from "@/shared/hooks/useDisplayTimeZone";
 import { dateKeyInTimeZone, shiftDateKey } from "@/shared/utils/displayTimeZone";
 

@@ -4,7 +4,7 @@ import { useState, useCallback } from "react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 // The kit Checkbox directly: the adapter does not type the kit `card` prop.
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import Button from "@/shared/components/Button";
 import { Spinner } from "@/shared/components/Loading";
 import Input from "@/shared/components/Input";

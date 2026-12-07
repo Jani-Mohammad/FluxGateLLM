@@ -17,7 +17,7 @@ import {
   readFalEvents,
   mergeFalEvent,
   type FalStreamState,
-} from "@omniroute/open-sse/handlers/fal/events";
+} from "@fluxgatellm/open-sse/handlers/fal/events";
 
 export type FalValue = Record<string, unknown>;
 type Model = { endpoint_id: string; metadata?: { display_name?: string; category?: string } };

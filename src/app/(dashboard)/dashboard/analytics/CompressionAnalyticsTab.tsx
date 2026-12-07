@@ -9,9 +9,9 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Progress } from "@omniroute/ui-kit/progress";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
-import { Stat, StatRow } from "@omniroute/ui-kit/stat";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
+import { Stat, StatRow } from "@fluxgatellm/ui-kit/stat";
 
 import { useProviderNodeMap, resolveProviderName } from "@/lib/display/useProviderNodeMap";
 import SegmentedControl from "@/shared/components/SegmentedControl";

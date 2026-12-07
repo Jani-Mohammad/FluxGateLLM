@@ -2,8 +2,8 @@
 
 import React, { useState, useMemo } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { Button } from "@omniroute/ui-kit/button";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { Button } from "@fluxgatellm/ui-kit/button";
 import {
   Table,
   TableBody,
@@ -11,8 +11,8 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { formatTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog";
+} from "@fluxgatellm/ui-kit/table";
+import { formatTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 import type { FreeTierSummary } from "@/shared/types/freeTierSummary";
 import { PROVIDER_COLORS as CHART_SERIES_COLORS } from "@/shared/components/analytics/chartColors";
 import Select from "@/shared/components/Select";

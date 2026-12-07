@@ -1,19 +1,19 @@
 import {
   antigravityClientEffortEnabled,
   withAntigravityClientEffortModels,
-} from "@omniroute/open-sse/config/antigravityClientEffort.ts";
+} from "@fluxgatellm/open-sse/config/antigravityClientEffort.ts";
 import {
   providerUsesAuthoritativeLiveCatalog,
   getRegistryEntry,
-} from "@omniroute/open-sse/config/providerRegistry";
-import { getSearchProvider } from "@omniroute/open-sse/config/searchRegistry.ts";
-import { resolveAntigravityModelId } from "@omniroute/open-sse/config/antigravityModelAliases.ts";
+} from "@fluxgatellm/open-sse/config/providerRegistry";
+import { getSearchProvider } from "@fluxgatellm/open-sse/config/searchRegistry.ts";
+import { resolveAntigravityModelId } from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
 import { getAzureDeployments, isAzureOpenAIProvider } from "@/domain/azureDeployments";
 import { isModelExcludedByConnection } from "@/domain/connectionModelRules";
 import {
   getProviderModels,
   PROVIDER_ID_TO_ALIAS,
-} from "@omniroute/open-sse/config/providerModels.ts";
+} from "@fluxgatellm/open-sse/config/providerModels.ts";
 import {
   ensureCursorAutoCatalogEntry,
   ensureCursorGrokEffortAliases,

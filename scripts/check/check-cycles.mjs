@@ -14,7 +14,7 @@
 //   2. The specifier regex matched `import|export … from` only. Every dynamic
 //      `import("…")` was invisible.
 //   3. `if (!specifier.startsWith(".")) continue` dropped every `@/` and
-//      `@omniroute/open-sse/` alias edge, i.e. most of the repo's own imports.
+//      `@fluxgatellm/open-sse/` alias edge, i.e. most of the repo's own imports.
 //
 // Live casualty: `src/lib/db/settings.ts:359` does
 // `await import("@/lib/config/runtimeSettings")`, and runtimeSettings imports
@@ -95,8 +95,8 @@ export function loadTsconfigAliases(cwd) {
 
 /**
  * Match a bare specifier against the tsconfig `paths` table.
- * Supports the two forms the repo uses: exact (`"@omniroute/open-sse"`) and
- * single-wildcard (`"@/*"`, `"@omniroute/open-sse/*"`).
+ * Supports the two forms the repo uses: exact (`"@fluxgatellm/open-sse"`) and
+ * single-wildcard (`"@/*"`, `"@fluxgatellm/open-sse/*"`).
  *
  * @param {string} specifier
  * @param {{ paths: Record<string, string[]> }} aliases

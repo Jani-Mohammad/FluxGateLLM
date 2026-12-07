@@ -1,6 +1,6 @@
 "use client";
 
-import { Slider } from "@omniroute/ui-kit/slider";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 
 interface PresetSliderProps {
   value: number;

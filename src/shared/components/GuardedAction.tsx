@@ -22,7 +22,7 @@ import { forwardRef } from "react";
 import {
   GuardedAction as KitGuardedAction,
   type GuardedActionProps as KitGuardedActionProps,
-} from "@omniroute/ui-kit/guarded-action";
+} from "@fluxgatellm/ui-kit/guarded-action";
 import { cn } from "@/shared/utils/cn";
 import { resolveKitButton, type ButtonProps, type ButtonSize, type ButtonVariant } from "./Button";
 import Icon from "./Icon";

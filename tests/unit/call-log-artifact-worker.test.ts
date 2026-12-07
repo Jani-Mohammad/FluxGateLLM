@@ -175,7 +175,7 @@ test("packaged JS bundles execute from standalone and scoped node_modules layout
 
     for (const scoped of [false, true]) {
       const runtimeRoot = scoped
-        ? path.join(layoutRoot, "node_modules", "@omniroute", "runtime")
+        ? path.join(layoutRoot, "node_modules", "@fluxgatellm", "runtime")
         : path.join(layoutRoot, "standalone");
       const workerFile = path.join(runtimeRoot, "src/lib/usage/callLogArtifactWorker.js");
       fs.mkdirSync(path.dirname(workerFile), { recursive: true });

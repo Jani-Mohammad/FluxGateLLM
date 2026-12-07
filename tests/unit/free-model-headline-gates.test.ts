@@ -13,7 +13,7 @@ import {
   isSocialGated,
   type FreeModelBudget,
   type FreeModelFreeType,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 import { isCatalogFreeModel } from "@/shared/utils/freeModels.ts";
 import { summarizeFreeTierBudget } from "../../scripts/docs/readmeFactsFreeTier.mjs";
 import { buildBudgetCardModel } from "../../scripts/research/gen-budget-card-svg.mjs";

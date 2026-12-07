@@ -3,8 +3,8 @@
 import { useCallback, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import Button from "@/shared/components/Button";
 
 const DISMISS_STORAGE_KEY = "omniroute-first-run-readiness-dismissed";

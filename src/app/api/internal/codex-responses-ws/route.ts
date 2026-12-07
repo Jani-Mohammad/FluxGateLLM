@@ -1,12 +1,12 @@
 import { NextResponse } from "next/server";
-import { newestChromeProfile } from "@omniroute/open-sse/utils/browserProfiles.ts";
+import { newestChromeProfile } from "@fluxgatellm/open-sse/utils/browserProfiles.ts";
 import {
   applyApiKeyCodexServiceMode,
   withApiKeyCodexServiceMode,
 } from "@/lib/providers/codexApiKeyServiceMode";
 import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
-import { CodexExecutor } from "@omniroute/open-sse/executors/codex.ts";
+import { CodexExecutor } from "@fluxgatellm/open-sse/executors/codex.ts";
 import { getApiKeyMetadata } from "@/lib/db/apiKeys";
 import { authorizeWebSocketHandshake, extractWsTokenFromRequest } from "@/lib/ws/handshake";
 import { getModelInfo } from "@/sse/services/model";
@@ -26,12 +26,12 @@ import {
   getMemorySettings,
   toMemoryRetrievalConfig,
 } from "@/lib/memory/settings";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
 import { resolveProxyForConnection } from "@/lib/db/settings";
-import { withCodexFingerprintCredentials } from "@omniroute/open-sse/config/codexIdentity.ts";
-import { withReasoningRuleContext } from "@omniroute/open-sse/utils/reasoningRuleContext.ts";
-import { proxyConfigToUrl } from "@omniroute/open-sse/utils/proxyDispatcher.ts";
+import { withCodexFingerprintCredentials } from "@fluxgatellm/open-sse/config/codexIdentity.ts";
+import { withReasoningRuleContext } from "@fluxgatellm/open-sse/utils/reasoningRuleContext.ts";
+import { proxyConfigToUrl } from "@fluxgatellm/open-sse/utils/proxyDispatcher.ts";
 import {
   attachReasoningRuleDirective,
   applyReasoningRuleDirective,
@@ -55,7 +55,7 @@ import {
   isExclusiveLeaseManagedKey,
   LeaseContextError,
 } from "@/sse/services/leaseContext";
-import { applyResponsesWsUpstreamHeaders } from "@omniroute/open-sse/handlers/chatCore/upstreamExecuteHeaders.ts";
+import { applyResponsesWsUpstreamHeaders } from "@fluxgatellm/open-sse/handlers/chatCore/upstreamExecuteHeaders.ts";
 
 const CODEX_RESPONSES_WS_URL = "wss://chatgpt.com/backend-api/codex/responses";
 const executor = new CodexExecutor();

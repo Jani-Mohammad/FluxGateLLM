@@ -10,9 +10,9 @@
  */
 
 import { getProviderConnectionById, updateProviderConnection } from "@/lib/db/providers";
-import { refreshCopilotToken } from "@omniroute/open-sse/services/tokenRefresh.ts";
-import { getGitHubCopilotRefreshHeaders } from "@omniroute/open-sse/config/providerHeaderProfiles.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { refreshCopilotToken } from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
+import { getGitHubCopilotRefreshHeaders } from "@fluxgatellm/open-sse/config/providerHeaderProfiles.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 
 type HealthCheckLogger = {
   info: (tag: string, msg: string) => void;

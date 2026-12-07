@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 
 import type { OnboardingState } from "../lib/onboardingState";
 import OnboardingClaudeCodeTab from "./OnboardingClaudeCodeTab";

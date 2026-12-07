@@ -3,7 +3,7 @@
 import { useMemo } from "react";
 import dynamic from "next/dynamic";
 import { useLocale, useTranslations } from "next-intl";
-import type { StackedBarDatum } from "@omniroute/ui-kit/reporting-charts";
+import type { StackedBarDatum } from "@fluxgatellm/ui-kit/reporting-charts";
 import Card from "../Card";
 import { CHART_SERIES, getSeriesColor } from "./chartColors";
 import { fmtCompact as fmt, fmtCost } from "@/shared/utils/formatting";
@@ -11,11 +11,11 @@ import { fmtCompact as fmt, fmtCost } from "@/shared/utils/formatting";
 // The kit charts draw with recharts, which stays out of the analytics bundle: the two plots load
 // on demand (client only), and the card keeps its place meanwhile.
 const StackedBarChart = dynamic(
-  () => import("@omniroute/ui-kit/reporting-charts").then((m) => m.StackedBarChart),
+  () => import("@fluxgatellm/ui-kit/reporting-charts").then((m) => m.StackedBarChart),
   { ssr: false, loading: () => <ChartPlaceholder height={215} /> }
 );
 const StackedAreaChart = dynamic(
-  () => import("@omniroute/ui-kit/reporting-charts").then((m) => m.StackedAreaChart),
+  () => import("@fluxgatellm/ui-kit/reporting-charts").then((m) => m.StackedAreaChart),
   { ssr: false, loading: () => <ChartPlaceholder height={240} /> }
 );
 

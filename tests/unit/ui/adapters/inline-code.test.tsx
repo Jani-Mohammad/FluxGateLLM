@@ -4,7 +4,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 
 const barrel = await import("@/shared/components");
-const kit = await import("@omniroute/ui-kit/inline-code");
+const kit = await import("@fluxgatellm/ui-kit/inline-code");
 
 afterEach(() => cleanup());
 

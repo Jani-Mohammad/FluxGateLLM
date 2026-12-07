@@ -1,4 +1,4 @@
-import type { EngineConfigField } from "@omniroute/open-sse/services/compression/engines/types";
+import type { EngineConfigField } from "@fluxgatellm/open-sse/services/compression/engines/types";
 
 type FormValues = Record<string, unknown>;
 

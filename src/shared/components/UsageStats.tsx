@@ -13,8 +13,8 @@ import SegmentedControl from "./SegmentedControl";
 import Toggle from "./Toggle";
 import { CardSkeleton } from "./Loading";
 import { fmtFull, fmtCost } from "@/shared/utils/formatting";
-import { SortableTableHead, type DataTableSortDirection } from "@omniroute/ui-kit/data-table-shell";
-import { Table, TableBody, TableCell, TableHeader, TableRow } from "@omniroute/ui-kit/table";
+import { SortableTableHead, type DataTableSortDirection } from "@fluxgatellm/ui-kit/data-table-shell";
+import { Table, TableBody, TableCell, TableHeader, TableRow } from "@fluxgatellm/ui-kit/table";
 
 export default function UsageStats() {
   const t = useTranslations("stats");

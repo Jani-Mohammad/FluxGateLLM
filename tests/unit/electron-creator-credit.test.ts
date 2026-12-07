@@ -27,7 +27,7 @@ describe("Electron desktop app creator credit", () => {
   it("names the creator as author, links the profile and keeps the maintainer email", () => {
     assert.deepEqual(pkg.author, {
       name: CREATOR_NAME,
-      email: "support@omniroute.online",
+      email: "support@fluxgatellm.online",
       url: CREATOR_URL,
     });
   });

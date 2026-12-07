@@ -1,11 +1,11 @@
 import { getSettings } from "@/lib/db/settings";
 import { isProviderBlockedByIdOrAlias } from "@/shared/utils/noAuthProviders";
 import { getProviderCredentials } from "@/sse/services/auth";
-import { searchKeyLockModel } from "@omniroute/open-sse/handlers/search/borrowedKeyLock.ts";
+import { searchKeyLockModel } from "@fluxgatellm/open-sse/handlers/search/borrowedKeyLock.ts";
 import { isCredentialDiagnosticSentinel } from "@/sse/services/credentialSentinel";
-import { isModelLocked } from "@omniroute/open-sse/services/accountFallback.ts";
+import { isModelLocked } from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import { orderAutoSearchFallbacks } from "@/lib/search/codexSearchAutoFallback";
-import { recordSearchUsageCost } from "@omniroute/open-sse/handlers/search/reportedCost.ts";
+import { recordSearchUsageCost } from "@fluxgatellm/open-sse/handlers/search/reportedCost.ts";
 import * as defaultLog from "@/sse/utils/logger";
 import {
   getAllSearchProviders,
@@ -18,13 +18,13 @@ import {
   type SearchProviderConfig,
   autoSearchCandidates,
   admitsAutoCandidate,
-} from "@omniroute/open-sse/config/searchRegistry.ts";
-import { handleSearch, type SearchResponse } from "@omniroute/open-sse/handlers/search.ts";
+} from "@fluxgatellm/open-sse/config/searchRegistry.ts";
+import { handleSearch, type SearchResponse } from "@fluxgatellm/open-sse/handlers/search.ts";
 import {
   computeCacheKey,
   getOrCoalesce,
   SEARCH_CACHE_DEFAULT_TTL_MS,
-} from "@omniroute/open-sse/services/searchCache.ts";
+} from "@fluxgatellm/open-sse/services/searchCache.ts";
 
 type SearchLogger = typeof defaultLog;
 

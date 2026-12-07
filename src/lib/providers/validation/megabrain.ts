@@ -4,7 +4,7 @@
  * `mb-v1-…` key. `GET /api/profile/limits` is a free authenticated read that accepts
  * both an API key and the device-code token (401 for a bad one), so it is the auth check.
  */
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { buildBearerHeaders } from "./headers";
 import { toValidationErrorResult, validationRead } from "./transport";
 import { normalizeBaseUrl } from "./urlHelpers";

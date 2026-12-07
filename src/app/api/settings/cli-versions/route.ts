@@ -8,7 +8,7 @@ import {
   type CliVersionOverrides,
   type CliVersionSource,
   type CliVersionStatus,
-} from "@omniroute/open-sse/config/cliVersions.ts";
+} from "@fluxgatellm/open-sse/config/cliVersions.ts";
 import {
   CLAUDE_CODE_CLIENT_VERSION,
   getClaudeCodeClientVersion,
@@ -18,7 +18,7 @@ import {
   DEFAULT_CODEX_CLIENT_VERSION,
   getCodexClientVersion,
   getCodexAdvertisedVersionSource,
-} from "@omniroute/open-sse/config/codexClient.ts";
+} from "@fluxgatellm/open-sse/config/codexClient.ts";
 import { updateCliVersionSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";

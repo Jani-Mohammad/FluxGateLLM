@@ -7,7 +7,7 @@ import { numberToText, textToNumber } from "../../../numberFieldText";
 import {
   GITHUB_CREDIT_LIMIT_FIELD,
   parseGitHubCreditLimitInput,
-} from "@omniroute/open-sse/services/githubCreditLimit.ts";
+} from "@fluxgatellm/open-sse/services/githubCreditLimit.ts";
 
 type CreditLimitConnection = {
   id?: string;

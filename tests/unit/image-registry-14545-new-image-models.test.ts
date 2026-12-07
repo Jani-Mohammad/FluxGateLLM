@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { getImageModelEntry } from "@omniroute/open-sse/config/imageRegistry.ts";
+import { getImageModelEntry } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
 
 // #14545 — providers with image-generation capability that are missing from the
 // static IMAGE_PROVIDERS registry are silently invisible to the image catalog

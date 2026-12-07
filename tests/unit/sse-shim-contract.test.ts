@@ -59,8 +59,8 @@ test("src/sse service wrappers delegate to open-sse and shared infrastructure", 
   const modelSource = readProjectFile("src/sse/services/model.ts");
   const loggerSource = readProjectFile("src/sse/utils/logger.ts");
 
-  assert.match(tokenRefreshSource, /@omniroute\/open-sse\/services\/tokenRefresh\.ts/);
-  assert.match(modelSource, /@omniroute\/open-sse\/services\/model\.ts/);
+  assert.match(tokenRefreshSource, /@fluxgatellm\/open-sse\/services\/tokenRefresh\.ts/);
+  assert.match(modelSource, /@fluxgatellm\/open-sse\/services\/model\.ts/);
   assert.match(loggerSource, /@\/shared\/utils\/logger/);
   assert.doesNotMatch(loggerSource, /console\.(log|warn|error|info|debug)/);
 });

@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Progress, type ProgressTone } from "@omniroute/ui-kit/progress";
+import { Progress, type ProgressTone } from "@fluxgatellm/ui-kit/progress";
 import type { SkillCoverage } from "@/lib/agentSkills/types";
 import type { JSX } from "react";
 

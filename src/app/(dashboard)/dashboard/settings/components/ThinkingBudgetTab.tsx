@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
-import { RadioGroup, RadioGroupItem } from "@omniroute/ui-kit/radio-group";
-import { Slider } from "@omniroute/ui-kit/slider";
+import { RadioGroup, RadioGroupItem } from "@fluxgatellm/ui-kit/radio-group";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 import { Card } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import IconChip from "@/shared/components/IconChip";

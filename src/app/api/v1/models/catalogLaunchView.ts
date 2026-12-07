@@ -11,8 +11,8 @@
  * empty suffix, so no other client's catalog or cache key changes.
  */
 
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import {
   resolveLaunchSessionToken,
   type LaunchSessionRecord,

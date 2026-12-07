@@ -23,10 +23,10 @@ for (const path of ROUTES) {
   test(`${path} imports sanitizeErrorMessage from open-sse/utils/error`, () => {
     const source = readFileSync(path, "utf8");
     assert.ok(
-      /import\s*\{[^}]*\bsanitizeErrorMessage\b[^}]*\}\s*from\s*["']@omniroute\/open-sse\/utils\/error["']/.test(
+      /import\s*\{[^}]*\bsanitizeErrorMessage\b[^}]*\}\s*from\s*["']@fluxgatellm\/open-sse\/utils\/error["']/.test(
         source
       ),
-      `expected ${path} to import sanitizeErrorMessage from "@omniroute/open-sse/utils/error"`
+      `expected ${path} to import sanitizeErrorMessage from "@fluxgatellm/open-sse/utils/error"`
     );
   });
 

@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useId, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import { Spinner } from "./Loading";
 import Modal from "./Modal";
 import Button from "./Button";

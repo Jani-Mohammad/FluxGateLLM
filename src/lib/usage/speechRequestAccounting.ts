@@ -1,5 +1,5 @@
 import { after } from "next/server";
-import { speechUsage } from "@omniroute/open-sse/utils/speechUsage.ts";
+import { speechUsage } from "@fluxgatellm/open-sse/utils/speechUsage.ts";
 import { saveCallLog } from "./callLogs";
 import {
   attachMediaResponseMeta,

@@ -472,14 +472,14 @@ if (existsSync(cliSrcFile)) {
   }
 }
 
-// ── Step 8.8: Build @omniroute/opencode-plugin ──────────────
+// ── Step 8.8: Build @fluxgatellm/opencode-plugin ──────────────
 // The plugin ships bundled inside the omniroute npm package (see root
-// package.json "files": ["@omniroute/", ...]). Its built `dist/` MUST be
+// package.json "files": ["@fluxgatellm/", ...]). Its built `dist/` MUST be
 // present in the publish tarball so `omniroute setup opencode` can copy it
 // into the user's OpenCode plugin dir. If the build fails we surface the
 // error — shipping without the plugin's dist breaks the documented install
 // flow for every downstream user.
-const opencodePluginSrc = join(ROOT, "@omniroute", "opencode-plugin");
+const opencodePluginSrc = join(ROOT, "@fluxgatellm", "opencode-plugin");
 const opencodePluginDist = join(opencodePluginSrc, "dist", "index.js");
 if (existsSync(opencodePluginSrc) && existsSync(join(opencodePluginSrc, "package.json"))) {
   // The plugin's tsup config is ESM-only (format: ["esm"]), so a successful
@@ -487,7 +487,7 @@ if (existsSync(opencodePluginSrc) && existsSync(join(opencodePluginSrc, "package
   // dist/index.cjs. Gate the skip solely on dist/index.js.
   const pluginAlreadyBuilt = existsSync(opencodePluginDist);
   if (!pluginAlreadyBuilt) {
-    console.log("\n  🔨 Building @omniroute/opencode-plugin (tsup)...");
+    console.log("\n  🔨 Building @fluxgatellm/opencode-plugin (tsup)...");
     try {
       // The plugin is a standalone package (not an npm workspace), so the root
       // install never populates its node_modules — and tsup with `dts: true`
@@ -538,7 +538,7 @@ if (existsSync(opencodePluginSrc) && existsSync(join(opencodePluginSrc, "package
         for (let attempt = 1; attempt <= 3; attempt++) {
           try {
             if (attempt > 1) {
-              console.log(`  🔄 @omniroute/opencode-plugin npm ci retry (attempt ${attempt}/3)`);
+              console.log(`  🔄 @fluxgatellm/opencode-plugin npm ci retry (attempt ${attempt}/3)`);
             }
             runPluginInstall();
             installError = null;
@@ -562,17 +562,17 @@ if (existsSync(opencodePluginSrc) && existsSync(join(opencodePluginSrc, "package
         stdio: "inherit",
         env: { ...process.env, NODE_ENV: "production" },
       });
-      console.log("  ✅ @omniroute/opencode-plugin bundled to @omniroute/opencode-plugin/dist/");
+      console.log("  ✅ @fluxgatellm/opencode-plugin bundled to @fluxgatellm/opencode-plugin/dist/");
     } catch (err: any) {
-      console.error("  ❌ Failed to build @omniroute/opencode-plugin:", err.message);
+      console.error("  ❌ Failed to build @fluxgatellm/opencode-plugin:", err.message);
       console.error("     The published package would be missing the plugin dist.");
       console.error(
-        "     Run `cd @omniroute/opencode-plugin && npm ci --ignore-scripts --include=dev && npm run build` to debug."
+        "     Run `cd @fluxgatellm/opencode-plugin && npm ci --ignore-scripts --include=dev && npm run build` to debug."
       );
       process.exit(1);
     }
   } else {
-    console.log("  ✅ @omniroute/opencode-plugin dist/ already present (skipping rebuild)");
+    console.log("  ✅ @fluxgatellm/opencode-plugin dist/ already present (skipping rebuild)");
   }
   // Remove plugin node_modules after build — hard links created by npm ci on Linux
   // (CI runner) end up in the tarball as LINK entries, which npm registry rejects with
@@ -581,10 +581,10 @@ if (existsSync(opencodePluginSrc) && existsSync(join(opencodePluginSrc, "package
   const pluginNodeModules = join(opencodePluginSrc, "node_modules");
   if (existsSync(pluginNodeModules)) {
     rmSync(pluginNodeModules, { recursive: true, force: true });
-    console.log("  🧹 Removed @omniroute/opencode-plugin/node_modules (hard link guard)");
+    console.log("  🧹 Removed @fluxgatellm/opencode-plugin/node_modules (hard link guard)");
   }
 } else {
-  console.log("  ⏭️  @omniroute/opencode-plugin not found in workspace (skipping build)");
+  console.log("  ⏭️  @fluxgatellm/opencode-plugin not found in workspace (skipping build)");
 }
 
 // ── Step 9: Copy shared utilities needed at runtime ────────

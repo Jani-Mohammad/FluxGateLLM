@@ -4,8 +4,8 @@ import test from "node:test";
 import {
   FREE_MODEL_BUDGETS,
   computeFreeModelTotals,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { AI_PROVIDERS, AGGREGATOR_PROVIDER_IDS } from "@/shared/constants/providers.ts";
 
 // https://api.xkiro.com/v1/models and https://xkiro.com/ (2026-11-27): 38 free chat models

@@ -1,7 +1,7 @@
 import {
   getCopilotModelRejections,
   normalizeRejectedModel,
-} from "@omniroute/open-sse/services/copilotModelRejections.ts";
+} from "@fluxgatellm/open-sse/services/copilotModelRejections.ts";
 import {
   hasEligibleConnectionForModel,
   isModelAdvertisedByConnection,

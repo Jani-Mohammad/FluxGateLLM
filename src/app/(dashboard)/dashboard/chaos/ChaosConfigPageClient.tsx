@@ -16,7 +16,7 @@
  */
 "use client";
 
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { Spinner } from "@/shared/components/Loading";
 import { useChaosConfigPage } from "./useChaosConfigPage";
 import { ChaosModeSelector } from "./components/ChaosModeSelector";

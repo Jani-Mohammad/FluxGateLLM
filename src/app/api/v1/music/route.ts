@@ -8,8 +8,8 @@ import { getComboByName } from "@/lib/db/combos";
 import { runModelEndpointCombo } from "@/lib/combos/modelEndpointCombo";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import { resolveKeyConnectionScope } from "@/sse/services/keyConnectionScope";
-import { parseMusicModel } from "@omniroute/open-sse/config/musicRegistry.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { parseMusicModel } from "@fluxgatellm/open-sse/config/musicRegistry.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 
 export async function OPTIONS() {
   return elevenLabsOptionsResponse();

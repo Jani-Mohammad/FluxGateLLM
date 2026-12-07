@@ -15,7 +15,7 @@
  * `./tokenAccounting` accept both and extract the right fields.
  */
 import type { AgentContext } from "./usageHistory/agentSessionUsage";
-import type { AgentSessionTurn } from "@omniroute/open-sse/handlers/chatCore/agentSessionTurn.ts";
+import type { AgentSessionTurn } from "@fluxgatellm/open-sse/handlers/chatCore/agentSessionTurn.ts";
 
 export interface UsageEntry {
   provider?: string | null;

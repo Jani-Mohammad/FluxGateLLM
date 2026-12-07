@@ -13,7 +13,7 @@
  *       content_block_stop, message_delta, message_stop
  */
 
-import { restoreDeclaredToolName } from "@omniroute/open-sse/services/declaredToolCasing";
+import { restoreDeclaredToolName } from "@fluxgatellm/open-sse/services/declaredToolCasing";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 

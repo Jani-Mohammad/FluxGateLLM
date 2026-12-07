@@ -8,9 +8,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { resetDbInstance } from "@/lib/db/core.ts";
-import { FORMATS } from "@omniroute/open-sse/translator/formats.ts";
-import { translateRequest } from "@omniroute/open-sse/translator/index.ts";
-import { buildKiroPayload } from "@omniroute/open-sse/translator/request/openai-to-kiro.ts";
+import { FORMATS } from "@fluxgatellm/open-sse/translator/formats.ts";
+import { translateRequest } from "@fluxgatellm/open-sse/translator/index.ts";
+import { buildKiroPayload } from "@fluxgatellm/open-sse/translator/request/openai-to-kiro.ts";
 
 test.after(() => resetDbInstance());
 

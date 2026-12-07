@@ -1,6 +1,6 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
-import { buildDevinChildEnv } from "@omniroute/open-sse/executors/devin-cli-agentic";
+import { buildDevinChildEnv } from "@fluxgatellm/open-sse/executors/devin-cli-agentic";
 
 const execFileAsync = promisify(execFile);
 const STATUS_TIMEOUT_MS = 8_000;

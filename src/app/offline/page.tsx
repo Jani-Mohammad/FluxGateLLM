@@ -5,7 +5,7 @@ import { OmniRouteLockup } from "@/shared/components/OmniRouteLogo";
 
 import { useSyncExternalStore } from "react";
 import Link from "next/link";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

@@ -1,5 +1,5 @@
 import { getComboPreflightModelInfo } from "./chat/comboPreflightModelInfo.ts";
-import { requiresQoderHttpTransport } from "@omniroute/open-sse/services/qoderCapabilities";
+import { requiresQoderHttpTransport } from "@fluxgatellm/open-sse/services/qoderCapabilities";
 import { randomUUID } from "crypto";
 import { resolveChatRequestBody } from "./requestBody";
 import { getComboCredentialAvailability } from "./comboCredentialAvailability.ts";
@@ -10,8 +10,8 @@ export { buildClientRawRequest, resolveDispatchClientRawRequest };
 import { normalizeReasoningRequest } from "@/shared/reasoning/effortStandardization";
 import { isDetailedLoggingEnabled } from "@/lib/db/detailedLogs";
 import { resolvePreviousResponseState } from "@/lib/db/responsesContinuationStore";
-import { normalizeResponsesPreviousResponseIdMode } from "@omniroute/open-sse/utils/responsesStatePolicy.ts";
-import { FORMATS } from "@omniroute/open-sse/translator/formats.ts";
+import { normalizeResponsesPreviousResponseIdMode } from "@fluxgatellm/open-sse/utils/responsesStatePolicy.ts";
+import { FORMATS } from "@fluxgatellm/open-sse/translator/formats.ts";
 import { resolveRoutingModel, RoutingModelOps } from "./resolveRoutingModel";
 import { resolveApiKeyForcedModel } from "./apiKeyForcedModel";
 import {
@@ -28,57 +28,57 @@ import {
   lockModel,
   recordModelLockoutFailure,
   isDailyQuotaExhausted,
-} from "@omniroute/open-sse/services/accountFallback.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import {
   applyAvalancheSuppressionHeaders,
   evaluateAvalancheRisk,
   resolveAvalancheSettings,
-} from "@omniroute/open-sse/services/accountFallback/antiAvalanche.ts";
-import { estimateTokens } from "@omniroute/open-sse/services/contextManager.ts";
-import { getCodexPlanType } from "@omniroute/open-sse/services/codexPlanEligibility.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback/antiAvalanche.ts";
+import { estimateTokens } from "@fluxgatellm/open-sse/services/contextManager.ts";
+import { getCodexPlanType } from "@fluxgatellm/open-sse/services/codexPlanEligibility.ts";
 import { getCombo } from "../services/model";
-import { stripContextWindowSuffix } from "@omniroute/open-sse/services/model.ts";
-import { parseModelServiceTier } from "@omniroute/open-sse/utils/modelServiceTier.ts";
-import { resolveBareModelToConnectionDefault } from "@omniroute/open-sse/services/model.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { trustedInternalTestMark } from "@omniroute/open-sse/utils/selfHop.ts";
+import { stripContextWindowSuffix } from "@fluxgatellm/open-sse/services/model.ts";
+import { parseModelServiceTier } from "@fluxgatellm/open-sse/utils/modelServiceTier.ts";
+import { resolveBareModelToConnectionDefault } from "@fluxgatellm/open-sse/services/model.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { trustedInternalTestMark } from "@fluxgatellm/open-sse/utils/selfHop.ts";
 import { ASSESSMENT_PROBE_MARK, refuseUnisolatedChatProbe } from "@/lib/providers/chatProbePolicy";
-import { acceptHeaderForcesStream } from "@omniroute/open-sse/utils/aiSdkCompat.ts";
-import { normalizeVisionImagesInBody } from "@omniroute/open-sse/utils/visionImageNormalization.ts";
+import { acceptHeaderForcesStream } from "@fluxgatellm/open-sse/utils/aiSdkCompat.ts";
+import { normalizeVisionImagesInBody } from "@fluxgatellm/open-sse/utils/visionImageNormalization.ts";
 import {
   isAntigravityRefusalReplay,
   usesAntigravity429Budget,
-} from "@omniroute/open-sse/services/antigravity429Guard.ts";
-import { applyNoThinkingAlias } from "@omniroute/open-sse/utils/noThinkingAlias.ts";
+} from "@fluxgatellm/open-sse/services/antigravity429Guard.ts";
+import { applyNoThinkingAlias } from "@fluxgatellm/open-sse/utils/noThinkingAlias.ts";
 import { resolveCcDiscoveryAliasStrip } from "@/lib/ccDiscoveryAliasResolve";
-import { handleComboChat, shouldSkipConnDisable } from "@omniroute/open-sse/services/combo.ts";
+import { handleComboChat, shouldSkipConnDisable } from "@fluxgatellm/open-sse/services/combo.ts";
 import "./chat/syncedModelsReader";
-import type { ComboLike, SingleModelTarget } from "@omniroute/open-sse/services/combo/types.ts";
-import { mergeAbortSignals } from "@omniroute/open-sse/executors/base.ts";
-import { resolveRequestAutoControls } from "@omniroute/open-sse/services/autoCombo/requestControls.ts";
-import { isVerifiedNativeCodexRequest } from "@omniroute/open-sse/config/codexIdentity.ts";
-import { runWithTurnExecutionOwnership } from "@omniroute/open-sse/handlers/chatCore/turnExecutionContext.ts";
+import type { ComboLike, SingleModelTarget } from "@fluxgatellm/open-sse/services/combo/types.ts";
+import { mergeAbortSignals } from "@fluxgatellm/open-sse/executors/base.ts";
+import { resolveRequestAutoControls } from "@fluxgatellm/open-sse/services/autoCombo/requestControls.ts";
+import { isVerifiedNativeCodexRequest } from "@fluxgatellm/open-sse/config/codexIdentity.ts";
+import { runWithTurnExecutionOwnership } from "@fluxgatellm/open-sse/handlers/chatCore/turnExecutionContext.ts";
 import { resolveComboCompressionOptions } from "./chat/comboCompressionOptions.ts";
-import { resolveComboConfig } from "@omniroute/open-sse/services/comboConfig.ts";
-import { injectHandoffIntoBody } from "@omniroute/open-sse/services/contextHandoff.ts";
-import { runWithTransientBackendRetry } from "@omniroute/open-sse/services/transientBackendRetry.ts";
-import { isMarkedLocalProcessPressureResponse } from "@omniroute/open-sse/utils/localPressureResponse.ts";
+import { resolveComboConfig } from "@fluxgatellm/open-sse/services/comboConfig.ts";
+import { injectHandoffIntoBody } from "@fluxgatellm/open-sse/services/contextHandoff.ts";
+import { runWithTransientBackendRetry } from "@fluxgatellm/open-sse/services/transientBackendRetry.ts";
+import { isMarkedLocalProcessPressureResponse } from "@fluxgatellm/open-sse/utils/localPressureResponse.ts";
 import {
   HTTP_STATUS,
   ANTIGRAVITY_PRE_RESPONSE_TIMEOUT_CODE,
   REQUEST_SCOPED_UPSTREAM_TIMEOUT_CODE,
-} from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/config/constants.ts";
 import {
   getTargetFormat,
   detectFormatFromEndpoint,
   detectFormatFromUrl,
-} from "@omniroute/open-sse/services/provider.ts";
+} from "@fluxgatellm/open-sse/services/provider.ts";
 import {
   getModelTargetFormat,
   PROVIDER_ID_TO_ALIAS,
-} from "@omniroute/open-sse/config/providerModels.ts";
-import { getPassthroughProviders } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { isPassiveCodex } from "@omniroute/open-sse/services/tokenRefresh/passiveCodex.ts";
+} from "@fluxgatellm/open-sse/config/providerModels.ts";
+import { getPassthroughProviders } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { isPassiveCodex } from "@fluxgatellm/open-sse/services/tokenRefresh/passiveCodex.ts";
 import * as log from "../utils/logger";
 import { checkAndRefreshToken } from "../services/tokenRefresh";
 import {
@@ -91,7 +91,7 @@ import { createHookContext, runHooks, initPreRequestRegistry } from "@/lib/middl
 import { rejectPeerRequest } from "@/shared/resilience/peerRouting";
 import { isChatGptWebCodexModel } from "@/shared/constants/chatgptWebCodex";
 import { deleteHandoff, getHandoff } from "@/lib/db/contextHandoffs";
-import { scopeHandoffSessionId } from "@omniroute/open-sse/services/combo/handoffSessionScope.ts";
+import { scopeHandoffSessionId } from "@fluxgatellm/open-sse/services/combo/handoffSessionScope.ts";
 import { updateCombo } from "@/lib/db/combos";
 import { isModelAllowedForKey } from "@/lib/db/apiKeys";
 import { promoteSuccessfulComboModel } from "@/lib/combos/autoPromote";
@@ -155,7 +155,7 @@ import { discardServerOnlyBodyFields } from "./chat/serverOnlyBodyFields.ts";
 import {
   resolveClientSessionId,
   resolveConversationId,
-} from "@omniroute/open-sse/services/conversationTracker.ts";
+} from "@fluxgatellm/open-sse/services/conversationTracker.ts";
 import { isRequestShapeError } from "../services/requestShape";
 import {
   classifyProviderBreakerResult,
@@ -163,9 +163,9 @@ import {
   isProviderBreakerFailureStatus,
   resolveStreamReadinessClassificationError,
 } from "./chatPredicates";
-import { markAntigravityMissingCloudCodeProject } from "@omniroute/open-sse/services/antigravityProjectPersist.ts";
-import { connectionHasExtraKeys } from "@omniroute/open-sse/services/apiKeyRotator.ts";
-import { wrapResponseWithOAuthSessionRelease } from "@omniroute/open-sse/services/oauthSessionOccupancy.ts";
+import { markAntigravityMissingCloudCodeProject } from "@fluxgatellm/open-sse/services/antigravityProjectPersist.ts";
+import { connectionHasExtraKeys } from "@fluxgatellm/open-sse/services/apiKeyRotator.ts";
+import { wrapResponseWithOAuthSessionRelease } from "@fluxgatellm/open-sse/services/oauthSessionOccupancy.ts";
 import {
   inheritProviderProbeResponse,
   inheritResponsePolicies,
@@ -205,7 +205,7 @@ import {
 
 // Pipeline integration — wired modules
 import { classify429FromError, type FailureKind } from "@/shared/utils/classify429";
-import { isSubscriptionQuotaText } from "@omniroute/open-sse/services/quotaTextCooldowns.ts";
+import { isSubscriptionQuotaText } from "@fluxgatellm/open-sse/services/quotaTextCooldowns.ts";
 import { resolveUseUpstream429BreakerHints } from "@/shared/utils/providerHints";
 import { isFeatureFlagEnabled, isRotationAttributionEnabled } from "@/shared/utils/featureFlags";
 import * as reEgress from "../services/sameAccountEgressRetry";
@@ -227,16 +227,16 @@ import { authorizeRequiredApiKeyStream } from "@/shared/utils/requiredApiKeyTran
 import { enforceApiKeyPolicy } from "../../shared/utils/apiKeyPolicy";
 import { rejectIfMeteredBudgetExceeded } from "@/lib/usage/meteredBudgetPolicy";
 import { hasProviderQuotaBypassScope } from "../../shared/constants/apiKeyPolicyScopes";
-import { cloneBoundedForLog } from "@omniroute/open-sse/utils/requestLogger.ts";
+import { cloneBoundedForLog } from "@fluxgatellm/open-sse/utils/requestLogger.ts";
 import { handleInternalUsageCommand } from "@/lib/usage/internalUsageCommand";
 import {
   applyTaskAwareRouting,
   getTaskRoutingConfig,
-} from "@omniroute/open-sse/services/taskAwareRouter.ts";
+} from "@fluxgatellm/open-sse/services/taskAwareRouter.ts";
 import {
   hasNativeWebSearchTool,
   resolveWebSearchRouteOverride,
-} from "@omniroute/open-sse/services/webSearchRouting.ts";
+} from "@fluxgatellm/open-sse/services/webSearchRouting.ts";
 import {
   generateSessionId as generateStableSessionId,
   touchSession,
@@ -244,26 +244,26 @@ import {
   checkSessionLimit,
   registerKeySession,
   isSessionRegisteredForKey,
-} from "@omniroute/open-sse/services/sessionManager.ts";
-import { startQuotaMonitor } from "@omniroute/open-sse/services/quotaMonitor.ts";
-import { isFallbackDecision } from "@omniroute/open-sse/services/emergencyFallback.ts";
+} from "@fluxgatellm/open-sse/services/sessionManager.ts";
+import { startQuotaMonitor } from "@fluxgatellm/open-sse/services/quotaMonitor.ts";
+import { isFallbackDecision } from "@fluxgatellm/open-sse/services/emergencyFallback.ts";
 import {
   registerCodexConnection,
   registerCodexQuotaFetcher,
-} from "@omniroute/open-sse/services/codexQuotaFetcher.ts";
-import { registerBailianCodingPlanQuotaFetcher } from "@omniroute/open-sse/services/bailianQuotaFetcher.ts";
-import { registerQwenTokenPlanQuotaFetcher } from "@omniroute/open-sse/services/qwenTokenPlanQuotaFetcher.ts";
-import { registerCrofUsageFetcher } from "@omniroute/open-sse/services/crofUsageFetcher.ts";
-import { registerDeepseekQuotaFetcher } from "@omniroute/open-sse/services/deepseekQuotaFetcher.ts";
+} from "@fluxgatellm/open-sse/services/codexQuotaFetcher.ts";
+import { registerBailianCodingPlanQuotaFetcher } from "@fluxgatellm/open-sse/services/bailianQuotaFetcher.ts";
+import { registerQwenTokenPlanQuotaFetcher } from "@fluxgatellm/open-sse/services/qwenTokenPlanQuotaFetcher.ts";
+import { registerCrofUsageFetcher } from "@fluxgatellm/open-sse/services/crofUsageFetcher.ts";
+import { registerDeepseekQuotaFetcher } from "@fluxgatellm/open-sse/services/deepseekQuotaFetcher.ts";
 import {
   registerMoonshotQuotaFetcher,
   registerMoonshotFetchersForNodes,
-} from "@omniroute/open-sse/services/moonshotQuotaFetcher.ts";
-import { registerOpenrouterQuotaFetcher } from "@omniroute/open-sse/services/openrouterQuotaFetcher.ts";
-import { registerOpencodeQuotaFetcher } from "@omniroute/open-sse/services/opencodeQuotaFetcher.ts";
-import { registerGrokWebQuotaFetcher } from "@omniroute/open-sse/services/grokQuotaFetcher.ts";
-import { registerGenericQuotaFetchers } from "@omniroute/open-sse/services/genericQuotaFetcher.ts";
-import { registerQuotaTrackersBatch } from "@omniroute/open-sse/services/quotaTrackersBatch.ts";
+} from "@fluxgatellm/open-sse/services/moonshotQuotaFetcher.ts";
+import { registerOpenrouterQuotaFetcher } from "@fluxgatellm/open-sse/services/openrouterQuotaFetcher.ts";
+import { registerOpencodeQuotaFetcher } from "@fluxgatellm/open-sse/services/opencodeQuotaFetcher.ts";
+import { registerGrokWebQuotaFetcher } from "@fluxgatellm/open-sse/services/grokQuotaFetcher.ts";
+import { registerGenericQuotaFetchers } from "@fluxgatellm/open-sse/services/genericQuotaFetcher.ts";
+import { registerQuotaTrackersBatch } from "@fluxgatellm/open-sse/services/quotaTrackersBatch.ts";
 import {
   disableCooldownAwareRetry,
   getCooldownAwareRetryDecision,

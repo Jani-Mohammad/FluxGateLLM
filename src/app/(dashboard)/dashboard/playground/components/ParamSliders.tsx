@@ -3,7 +3,7 @@
 // src/app/(dashboard)/dashboard/playground/components/ParamSliders.tsx
 
 import { useTranslations } from "next-intl";
-import { Slider } from "@omniroute/ui-kit/slider";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 import Input from "@/shared/components/Input";
 import NumberInput, { whenNumber } from "@/shared/components/NumberInput";
 import Toggle from "@/shared/components/Toggle";

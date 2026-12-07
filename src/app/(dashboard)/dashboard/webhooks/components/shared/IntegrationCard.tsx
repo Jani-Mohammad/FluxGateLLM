@@ -1,6 +1,6 @@
 "use client";
 
-import { Tile } from "@omniroute/ui-kit/tile";
+import { Tile } from "@fluxgatellm/ui-kit/tile";
 import Badge from "@/shared/components/Badge";
 import Icon from "@/shared/components/Icon";
 

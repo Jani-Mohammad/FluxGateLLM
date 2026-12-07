@@ -9,13 +9,13 @@ import { isAnthropicMessagesRequest } from "@/shared/utils/anthropicErrorEnvelop
 import {
   calendarWeekWindowMs,
   isValidIanaTimeZone,
-} from "@omniroute/open-sse/services/dailyQuotaReset.ts";
+} from "@fluxgatellm/open-sse/services/dailyQuotaReset.ts";
 import {
   buildErrorBody,
   errorResponse,
   resolveRetryAfterInstant,
   sanitizeErrorMessage,
-} from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   getUnpricedUsageBudgetPolicy,
   type UnpricedUsageBudgetPolicy,

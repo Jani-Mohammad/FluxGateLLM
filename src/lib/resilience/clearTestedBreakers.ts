@@ -5,7 +5,7 @@
  */
 import { resolveProviderId } from "@/shared/constants/providers";
 import { getCircuitBreaker } from "@/shared/utils/circuitBreaker";
-import { connectionCircuitBreakerName } from "@omniroute/open-sse/services/connectionCircuitBreaker.ts";
+import { connectionCircuitBreakerName } from "@fluxgatellm/open-sse/services/connectionCircuitBreaker.ts";
 
 /**
  * A valid connection test proves the provider answers: close the provider breaker and the

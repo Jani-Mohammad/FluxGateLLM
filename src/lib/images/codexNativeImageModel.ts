@@ -3,7 +3,7 @@
  * claim is rewritten to `codex/<id>`. Prefixed ids and the default (flag off)
  * are left alone, so existing OpenAI clients keep their backend.
  */
-import { parseImageModel } from "@omniroute/open-sse/config/imageRegistry.ts";
+import { parseImageModel } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
 import { isCodexNativeImagesEnabled } from "@/lib/db/codexNativeImages";
 
 function nativeImagesEnabled(): boolean {

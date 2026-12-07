@@ -3,7 +3,7 @@ import React, { act } from "react";
 import { createRoot, hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
-import { SidebarProvider, Sidebar as KitSidebar } from "@omniroute/ui-kit/sidebar";
+import { SidebarProvider, Sidebar as KitSidebar } from "@fluxgatellm/ui-kit/sidebar";
 import Sidebar from "@/shared/components/Sidebar";
 import FeatureFlagsGrid from "@/app/(dashboard)/dashboard/settings/components/FeatureFlagsGrid";
 

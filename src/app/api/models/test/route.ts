@@ -5,7 +5,7 @@ import { DEFAULT_MODEL_TEST_TIMEOUT_MS, runSingleModelTest } from "@/lib/api/mod
 import { getActiveSyncedCatalog } from "@/lib/db/models/activeSyncedCatalog";
 import { hasNoRunnableEndpointAdapter } from "@/lib/providerModels/endpointAdapterAvailability";
 import { isModelEndpointCapabilityGateEnabled } from "@/lib/providerModels/endpointCapabilityGateFlag";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getSettings } from "@/lib/db/settings";
 import { isFreeModel, providerHasFreeModels } from "@/shared/utils/freeModels";
 

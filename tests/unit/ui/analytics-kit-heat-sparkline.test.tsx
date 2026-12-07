@@ -27,7 +27,7 @@ vi.mock("next/dynamic", () => ({
 }));
 
 const sparklineProps: Array<Record<string, any>> = [];
-vi.mock("@omniroute/ui-kit/reporting-charts", () => ({
+vi.mock("@fluxgatellm/ui-kit/reporting-charts", () => ({
   Sparkline: (props: Record<string, any>) => {
     sparklineProps.push(props);
     return <div data-testid="kit-sparkline" role="img" aria-label={props.ariaLabel} />;

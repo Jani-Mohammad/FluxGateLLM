@@ -17,8 +17,8 @@ import os from "node:os";
 import path from "node:path";
 
 import { makeManagementSessionRequest } from "../../helpers/managementSession.ts";
-import { deriveDefaultPlan } from "@omniroute/open-sse/services/compression/deriveDefaultPlan.ts";
-import { ENGINE_IDS } from "@omniroute/open-sse/services/compression/engineCatalog.ts";
+import { deriveDefaultPlan } from "@fluxgatellm/open-sse/services/compression/deriveDefaultPlan.ts";
+import { ENGINE_IDS } from "@fluxgatellm/open-sse/services/compression/engineCatalog.ts";
 
 // ─── isolated temp DB ─────────────────────────────────────────────────────────
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { SortableTableHead } from "@omniroute/ui-kit/data-table-shell";
+import { SortableTableHead } from "@fluxgatellm/ui-kit/data-table-shell";
 import {
   Table,
   TableBody,
@@ -9,7 +9,7 @@ import {
   TableCell,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { Badge, Button, InlineCode } from "@/shared/components";
 import CatalogTestBadge from "./CatalogTestBadge";
 import {

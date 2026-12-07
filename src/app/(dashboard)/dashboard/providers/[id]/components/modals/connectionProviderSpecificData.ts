@@ -1,4 +1,4 @@
-import type { ByteplusEndpointMode } from "@omniroute/open-sse/config/byteplus.ts";
+import type { ByteplusEndpointMode } from "@fluxgatellm/open-sse/config/byteplus.ts";
 import { isAzureOpenAIProvider, normalizeAzureDeployments } from "@/domain/azureDeployments";
 import { parseExcludedModelsInput, parseRoutingTagsInput } from "../../providerInputParsers";
 import {

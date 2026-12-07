@@ -140,7 +140,7 @@ function lowerCasePricing(raw: unknown): PricingByProvider {
 
 async function loadPricer(): Promise<PriceRow> {
   const { getPricing } = await import("@/lib/db/settings");
-  const { PROVIDER_ID_TO_ALIAS } = await import("@omniroute/open-sse/config/providerModels");
+  const { PROVIDER_ID_TO_ALIAS } = await import("@fluxgatellm/open-sse/config/providerModels");
   const pricingByProvider = lowerCasePricing(await getPricing());
   const context: PricingResolutionContext = {
     cache: new Map(),

@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Sheet, SheetContent, SheetTitle } from "@omniroute/ui-kit/sheet";
+import { Sheet, SheetContent, SheetTitle } from "@fluxgatellm/ui-kit/sheet";
 import Button from "@/shared/components/Button";
 import GuardedAction from "@/shared/components/GuardedAction";
 import { StatusDot } from "@/shared/components/flow/StatusDot";

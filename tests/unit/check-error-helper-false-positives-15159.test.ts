@@ -82,7 +82,7 @@ test("FP-2: a sanctioned builder called MULTI-LINE is not a leak on its field li
 });
 
 test("FP-2b: the same applies to the open-sse canonical builder across lines", () => {
-  const src = `import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+  const src = `import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
   export function fail(err: unknown) {
     return new Response(
       JSON.stringify(

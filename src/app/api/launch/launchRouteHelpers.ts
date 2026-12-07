@@ -17,7 +17,7 @@
 
 import { z } from "zod";
 
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { SYNTHETIC_SELF_LOOP_API_KEY_ID } from "@/shared/constants/apiKeyIdentities";
 import { isLoopbackRequest } from "@/shared/utils/apiAuth";
 import { extractApiKey } from "@/sse/services/auth";

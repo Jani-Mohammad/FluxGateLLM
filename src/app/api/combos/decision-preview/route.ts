@@ -4,7 +4,7 @@ import { buildDecisionPreview } from "@/lib/combos/decisionPreview";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { decisionPreviewSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 /**
  * POST /api/combos/decision-preview

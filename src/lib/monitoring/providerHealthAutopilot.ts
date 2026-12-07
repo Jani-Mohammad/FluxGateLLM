@@ -5,8 +5,8 @@ import { getCachedProviderConnectionById } from "@/lib/db/readCache";
 import { isRetestAutoDisabledEnabled } from "@/lib/credentialHealth/retestAutoDisabledFlag";
 import { applyOperatorActivationIntent } from "@/lib/providers/operatorDisable";
 import { toNumberOrNull } from "@/shared/utils/numeric";
-import { clearProviderFailure, clearModelLock } from "@omniroute/open-sse/services/accountFallback";
-import { resolveProviderAlias } from "@omniroute/open-sse/services/model";
+import { clearProviderFailure, clearModelLock } from "@fluxgatellm/open-sse/services/accountFallback";
+import { resolveProviderAlias } from "@fluxgatellm/open-sse/services/model";
 
 type JsonRecord = Record<string, unknown>;
 
@@ -251,8 +251,8 @@ export async function buildProviderHealthAutopilotReport(
   const [{ getAllCircuitBreakerStatuses }, { getAllModelLockouts }, quotaMonitor] =
     await Promise.all([
       import("@/shared/utils/circuitBreaker"),
-      import("@omniroute/open-sse/services/accountFallback"),
-      import("@omniroute/open-sse/services/quotaMonitor.ts").catch(() => null),
+      import("@fluxgatellm/open-sse/services/accountFallback"),
+      import("@fluxgatellm/open-sse/services/quotaMonitor.ts").catch(() => null),
     ]);
 
   // Connections generally use canonical ids, while breakers, lockouts, and quota

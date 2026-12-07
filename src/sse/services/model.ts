@@ -1,7 +1,7 @@
 // Re-export from open-sse with localDb integration
 import { isReservedComboName } from "@/lib/combos/autoNames";
 import { getStoredAutoComboByName, resolveStoredAutoCombo } from "@/lib/combos/storedAutoCombo";
-import { isBuiltInAutoRoute } from "@omniroute/open-sse/services/autoCombo/builtinCatalog";
+import { isBuiltInAutoRoute } from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog";
 import { getModelAliases, getCustomModels } from "@/lib/db/models";
 import { getComboById, getComboByNameInsensitive } from "@/lib/db/combos";
 import { getCachedComboByName } from "@/lib/db/readCache";
@@ -20,17 +20,17 @@ import {
   stripContextWindowSuffix,
   resolveProviderAlias,
   isKnownCatalogModelId,
-} from "@omniroute/open-sse/services/model.ts";
-import { getLearnedReasoningEffortForModel } from "@omniroute/open-sse/services/learnedReasoningEffortCaps.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { splitGpt62ReasoningSelector } from "@omniroute/open-sse/config/gpt62Models.ts";
-import { isUnverifiedCheaperInferenceBatchVariant } from "@omniroute/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
-import { ANTIGRAVITY_MODEL_ALIASES } from "@omniroute/open-sse/config/antigravityModelAliases.ts";
+} from "@fluxgatellm/open-sse/services/model.ts";
+import { getLearnedReasoningEffortForModel } from "@fluxgatellm/open-sse/services/learnedReasoningEffortCaps.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { splitGpt62ReasoningSelector } from "@fluxgatellm/open-sse/config/gpt62Models.ts";
+import { isUnverifiedCheaperInferenceBatchVariant } from "@fluxgatellm/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
+import { ANTIGRAVITY_MODEL_ALIASES } from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
 import {
   claudeEffortLevelsFor,
   shouldExposeClaudeEffortVariants,
-} from "@omniroute/open-sse/utils/claudeEffortVariants.ts";
-import { getRegisteredProviderEffortBaseModelId } from "@omniroute/open-sse/utils/registeredEffortVariants.ts";
+} from "@fluxgatellm/open-sse/utils/claudeEffortVariants.ts";
+import { getRegisteredProviderEffortBaseModelId } from "@fluxgatellm/open-sse/utils/registeredEffortVariants.ts";
 import { canGrandfatherProviderPrefix } from "@/lib/providers/providerPrefixCollision";
 import { getReservedProviderPrefixes } from "@/shared/constants/reservedProviderPrefixes";
 import { getProviderByAlias } from "@/shared/constants/providers";
@@ -49,8 +49,8 @@ import {
   isCommonChatGptWebRetirementError,
 } from "@/shared/constants/chatgptWebRetirement";
 import { commonChatGptWebRetirementResponse } from "@/lib/providers/chatgptWebRetirementResponse";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 
 export { parseModel, stripContextWindowSuffix };
 

@@ -1,7 +1,7 @@
 // Pure helpers for the live (`/api/providers/<connId>/models`) catalog shown in
 // ModelSelectModal. Kept free of React imports so node:test can exercise them.
 
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import {
   AI_PROVIDERS,
   isAnthropicCompatibleProvider,

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Checkbox } from "@omniroute/ui-kit/checkbox";
+import { Checkbox } from "@fluxgatellm/ui-kit/checkbox";
 import Button from "@/shared/components/Button";
 
 interface FreeProviderOption {

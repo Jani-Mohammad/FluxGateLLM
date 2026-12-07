@@ -3,9 +3,9 @@ import { v1CountTokensSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { countTextTokens, type TokenizerContext } from "@/shared/utils/tiktokenCounter";
 import { isRuntimeProviderRetirementError } from "@/shared/constants/providerRetirement";
-import { getExecutor } from "@omniroute/open-sse/executors/index.ts";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { getExecutor } from "@fluxgatellm/open-sse/executors/index.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import { isCommonChatGptWebRetirementError } from "@/shared/constants/chatgptWebRetirement";
 import { getModelInfo } from "@/sse/services/model";
 import { wouldRefuseAgent } from "@/lib/guardrails/agentGuard/enforcement";
@@ -14,7 +14,7 @@ import { resolveApiKeyUpstreamScope } from "@/shared/utils/apiKeyUpstreamScope";
 import { isCredentialDiagnosticSentinel } from "@/sse/services/credentialSentinel";
 import { safeResolveProxy } from "@/sse/handlers/chatHelpers";
 import * as log from "@/sse/utils/logger";
-import { isInputTokenCountPlausible } from "@omniroute/open-sse/utils/usageTracking.ts";
+import { isInputTokenCountPlausible } from "@fluxgatellm/open-sse/utils/usageTracking.ts";
 
 /**
  * Handle CORS preflight

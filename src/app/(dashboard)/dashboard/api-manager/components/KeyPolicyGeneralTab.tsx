@@ -1,6 +1,6 @@
 "use client";
 
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import Card from "@/shared/components/Card";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";

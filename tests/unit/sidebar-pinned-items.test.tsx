@@ -44,7 +44,7 @@ function makeContainer(): HTMLElement {
 // collapsed state comes from the provider. The kit is imported after vi.resetModules() together
 // with the Sidebar so both share one SidebarContext instance.
 async function loadHarness() {
-  const { SidebarProvider, Sidebar: KitSidebar } = await import("@omniroute/ui-kit/sidebar");
+  const { SidebarProvider, Sidebar: KitSidebar } = await import("@fluxgatellm/ui-kit/sidebar");
   const { default: Sidebar } = await import("@/shared/components/Sidebar");
   return function Harness({ collapsed = false }: { collapsed?: boolean }) {
     return (

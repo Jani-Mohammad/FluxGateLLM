@@ -1,8 +1,8 @@
-import { getCodexOperationScope } from "@omniroute/open-sse/services/codexAccount/fences.ts";
+import { getCodexOperationScope } from "@fluxgatellm/open-sse/services/codexAccount/fences.ts";
 import {
   StaleCodexOperationError,
   type CodexConnectionFence,
-} from "@omniroute/open-sse/services/codexAccount/fenceTypes.ts";
+} from "@fluxgatellm/open-sse/services/codexAccount/fenceTypes.ts";
 import { getDbInstance, rowToCamel } from "./core";
 import { decryptConnectionFields } from "./encryption";
 
@@ -10,7 +10,7 @@ export {
   StaleCodexOperationError,
   STALE_CODEX_OPERATION_CODE,
   type CodexConnectionFence,
-} from "@omniroute/open-sse/services/codexAccount/fenceTypes.ts";
+} from "@fluxgatellm/open-sse/services/codexAccount/fenceTypes.ts";
 
 export {
   getCodexOperationFence,
@@ -18,7 +18,7 @@ export {
   bindCodexResponseFence,
   runWithCodexResponseFence,
   isCodexResponseCurrent,
-} from "@omniroute/open-sse/services/codexAccount/fences.ts";
+} from "@fluxgatellm/open-sse/services/codexAccount/fences.ts";
 
 type RecordValue = Record<string, unknown>;
 function record(value: unknown): RecordValue {

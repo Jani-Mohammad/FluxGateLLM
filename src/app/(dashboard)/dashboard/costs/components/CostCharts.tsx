@@ -3,8 +3,8 @@
 import { useTranslations } from "next-intl";
 import { Card } from "@/shared/components";
 import { CHART_SERIES, getSeriesColor } from "@/shared/components/analytics/chartColors";
-import { chartTheme } from "@omniroute/ui-kit/chart-theme";
-import { LineChart } from "@omniroute/ui-kit/reporting-charts";
+import { chartTheme } from "@fluxgatellm/ui-kit/chart-theme";
+import { LineChart } from "@fluxgatellm/ui-kit/reporting-charts";
 import {
   ResponsiveContainer,
   PieChart,

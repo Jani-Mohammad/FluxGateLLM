@@ -33,7 +33,7 @@ import {
 import { syncToCloud } from "@/lib/cloudSync";
 import { triggerAutoModelSync } from "@/lib/providerModels/autoModelSyncTrigger";
 import { startLocalServer } from "@/lib/oauth/utils/server";
-import { runWithProxyContextOrDirect } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { runWithProxyContextOrDirect } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import {
   jsonObjectSchema,
   oauthDeviceCompleteSchema,
@@ -46,8 +46,8 @@ import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import {
   isQwenworkProvider,
   qwenworkEnterpriseDomainSchema,
-} from "@omniroute/open-sse/services/qwenwork.ts";
-import { errorResponse, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/services/qwenwork.ts";
+import { errorResponse, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { GITLAB_DUO_OAUTH_SETUP_MESSAGE } from "@/shared/constants/gitlabDuoSetupMessage";
 import { keychainImportOnlyGuard } from "./keychainImportOnly";
 import { buildRemoteOAuthHint } from "./remoteOAuthHint";

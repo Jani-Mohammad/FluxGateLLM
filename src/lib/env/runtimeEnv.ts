@@ -1,5 +1,5 @@
 import { z } from "zod";
-import * as passive from "@omniroute/open-sse/services/tokenRefresh/passiveCodex.ts";
+import * as passive from "@fluxgatellm/open-sse/services/tokenRefresh/passiveCodex.ts";
 
 import { validateSecrets } from "@/shared/utils/secretsValidator";
 

@@ -11,8 +11,8 @@ import { normalizeRoutingTags } from "@/domain/tagRouter";
 import {
   splitClaudeEffortSuffix,
   getProviderModels,
-} from "@omniroute/open-sse/config/providerModels.ts";
-import { splitKimiCodingEffortVariant } from "@omniroute/open-sse/utils/kimiCodingEffortVariant.ts";
+} from "@fluxgatellm/open-sse/config/providerModels.ts";
+import { splitKimiCodingEffortVariant } from "@fluxgatellm/open-sse/utils/kimiCodingEffortVariant.ts";
 import {
   codexModelFamilySupportsExtendedEffort,
   isCodexExtendedEffortBaseModel,

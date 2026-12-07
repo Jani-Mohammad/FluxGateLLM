@@ -6,4 +6,4 @@ export {
   markLocalModelPolicyResponse,
   type ModelAccessMetadata,
   type ResolvedModelPermission,
-} from "@omniroute/open-sse/services/resolvedModelAccess.ts";
+} from "@fluxgatellm/open-sse/services/resolvedModelAccess.ts";

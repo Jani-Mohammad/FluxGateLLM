@@ -17,8 +17,8 @@ import {
   requireOperatorCredential,
 } from "@/lib/api/operatorCredential";
 import { getSettings } from "@/lib/db/settings";
-import { setSystemPromptConfig } from "@omniroute/open-sse/services/systemPrompt.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { setSystemPromptConfig } from "@fluxgatellm/open-sse/services/systemPrompt.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   readRequestBodyWithLimit,
   RequestBodyTooLargeError,

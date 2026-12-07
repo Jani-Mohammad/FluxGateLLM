@@ -1,7 +1,7 @@
 import { z } from "zod";
 
-import { decodePublicCred, resolvePublicCred } from "@omniroute/open-sse/utils/publicCreds.ts";
-import { readResponseTextWithinCap } from "@omniroute/open-sse/utils/responseBodyCap.ts";
+import { decodePublicCred, resolvePublicCred } from "@fluxgatellm/open-sse/utils/publicCreds.ts";
+import { readResponseTextWithinCap } from "@fluxgatellm/open-sse/utils/responseBodyCap.ts";
 import { beginRadarStarVerification, getRadarStarState } from "@/lib/db/radarStar";
 
 import { getRadarFeedBaseUrl } from "./feedBaseUrl";

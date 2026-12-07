@@ -21,10 +21,10 @@
  * header is read and nothing is allocated.
  */
 
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { resolveComboSetupConfig } from "@omniroute/open-sse/services/comboConfig.ts";
-import { FORMATS } from "@omniroute/open-sse/translator/formats.ts";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { resolveComboSetupConfig } from "@fluxgatellm/open-sse/services/comboConfig.ts";
+import { FORMATS } from "@fluxgatellm/open-sse/translator/formats.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   getProviderById,
   isAnthropicCompatibleProvider,

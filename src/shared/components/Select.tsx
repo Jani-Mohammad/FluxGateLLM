@@ -2,9 +2,9 @@
 
 import { useId, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
-import { NativeSelect as KitNativeSelect } from "@omniroute/ui-kit/native-select";
-import { Select as KitSelect, SelectItem as KitSelectItem } from "@omniroute/ui-kit/select";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { NativeSelect as KitNativeSelect } from "@fluxgatellm/ui-kit/native-select";
+import { Select as KitSelect, SelectItem as KitSelectItem } from "@fluxgatellm/ui-kit/select";
 import { cn } from "@/shared/utils/cn";
 
 interface SelectOption {

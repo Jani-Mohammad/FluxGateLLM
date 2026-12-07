@@ -5,7 +5,7 @@
  */
 "use client";
 
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import Icon from "@/shared/components/Icon";
 
 import { useState, useEffect, useRef } from "react";

@@ -7,8 +7,8 @@ import {
   validateCatalogEvidence,
 } from "../../scripts/check/freeCatalogEvidence.mjs";
 
-import { FREE_CATALOG_CURATED_AT } from "@omniroute/open-sse/config/freeModelCatalog.data.ts";
-import { FREE_TIER_BUDGETS } from "@omniroute/open-sse/config/freeTierCatalog.ts";
+import { FREE_CATALOG_CURATED_AT } from "@fluxgatellm/open-sse/config/freeModelCatalog.data.ts";
+import { FREE_TIER_BUDGETS } from "@fluxgatellm/open-sse/config/freeTierCatalog.ts";
 import {
   FREE_MODEL_BUDGETS,
   FREE_QUOTA_UNIT,
@@ -22,12 +22,12 @@ import {
   freeTypesInBucket,
   isCountingGated,
   isSocialGated,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 import {
   computeFreeCatalogCounts,
   resolveFreeAccessType,
-} from "@omniroute/open-sse/config/freeModelCatalog.counts.ts";
-import { FREE_TIER_PROVIDER_SET } from "@omniroute/open-sse/config/freeTierProviders.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.counts.ts";
+import { FREE_TIER_PROVIDER_SET } from "@fluxgatellm/open-sse/config/freeTierProviders.ts";
 import { isCatalogFreeModel } from "@/shared/utils/freeModels.ts";
 import { membershipFromProviderConstants } from "./_helpers/providerAccessMembership.ts";
 import { PROVIDER_EXPECTATIONS } from "./free-provider-coverage.expectations.ts";

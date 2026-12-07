@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import { getRangeStartIso } from "@/lib/usage/analyticsDateRange";
 import { shiftDateKey } from "@/shared/utils/displayTimeZone";
 import { displayTimeZoneQuerySchema } from "@/shared/validation/displayTimeZone";

@@ -4,9 +4,9 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

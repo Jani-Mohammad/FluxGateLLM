@@ -2,8 +2,8 @@
 
 import { useEffect, useId, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
-import { Field } from "@omniroute/ui-kit/field";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import { Card, Button, Input, Select, Toggle, Textarea, Badge } from "@/shared/components";
 import {
   PII_BUILTIN_TYPES,

@@ -388,7 +388,7 @@ export function bumpLockfile(text, version) {
   let out = text.replace(/^( {2}"version":\s*")[^"]*(")/m, `$1${version}$2`);
   out = out.replace(/^( {4}"": \{\n(?: {6}.*\n)*? {6}"version":\s*")[^"]*(")/m, `$1${version}$2`);
   out = out.replace(
-    /^( {4}"open-sse": \{\n {6}"name": "@omniroute\/open-sse",\n {6}"version":\s*")[^"]*(")/m,
+    /^( {4}"open-sse": \{\n {6}"name": "@fluxgatellm\/open-sse",\n {6}"version":\s*")[^"]*(")/m,
     `$1${version}$2`
   );
   const lock = JSON.parse(out);

@@ -24,14 +24,14 @@ test("usage analytics keeps Recharts behind a lazy boundary", () => {
     assert.doesNotMatch(source, /import\("recharts"\)/);
     assert.doesNotMatch(
       source,
-      /import\s+\{[^}]*\}\s+from\s+["']@omniroute\/ui-kit\/reporting-charts["']/,
+      /import\s+\{[^}]*\}\s+from\s+["']@fluxgatellm\/ui-kit\/reporting-charts["']/,
       `${filePath} must not import the kit recharts charts statically (types only)`
     );
   }
   for (const filePath of usesKitCharts) {
     const source = readFileSync(filePath, "utf8");
     assert.match(source, /import dynamic from "next\/dynamic"/);
-    assert.match(source, /dynamic\(\s*\(\) => import\("@omniroute\/ui-kit\/reporting-charts"\)/);
+    assert.match(source, /dynamic\(\s*\(\) => import\("@fluxgatellm\/ui-kit\/reporting-charts"\)/);
     assert.match(source, /ssr: false/);
   }
   assert.equal(

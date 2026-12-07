@@ -6,9 +6,9 @@ const repoRoot = new URL("../../../", import.meta.url);
 const lockfiles = [
   "package-lock.json",
   "electron/package-lock.json",
-  "@omniroute/opencode-plugin/package-lock.json",
-  "@omniroute/opencode-plugin-v2/package-lock.json",
-  "@omniroute/opencode-provider/package-lock.json",
+  "@fluxgatellm/opencode-plugin/package-lock.json",
+  "@fluxgatellm/opencode-plugin-v2/package-lock.json",
+  "@fluxgatellm/opencode-provider/package-lock.json",
 ];
 
 const advisories = new Map([

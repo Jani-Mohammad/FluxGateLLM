@@ -8,7 +8,7 @@ import Input from "@/shared/components/Input";
 import Select from "@/shared/components/Select";
 import Textarea from "@/shared/components/Textarea";
 import Toggle from "@/shared/components/Toggle";
-import { Tile } from "@omniroute/ui-kit/tile";
+import { Tile } from "@fluxgatellm/ui-kit/tile";
 import { useTranslations } from "next-intl";
 import CompressionTokenSaverCard, {
   type CompressionTokenSaverConfig,

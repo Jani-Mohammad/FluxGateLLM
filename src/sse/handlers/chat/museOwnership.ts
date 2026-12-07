@@ -10,8 +10,8 @@
 
 import { getProviderConnections } from "@/lib/db/providers";
 import { museScopeHasRecordedItems, readMuseOwnershipValue } from "@/lib/db/museSessionOwnership";
-import { isMusePolicyRefusal } from "@omniroute/open-sse/services/musePolicyRefusal.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { isMusePolicyRefusal } from "@fluxgatellm/open-sse/services/musePolicyRefusal.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import * as log from "../../utils/logger";
 import { markProviderBoundResponse } from "./providerBoundResponse.ts";
 import {

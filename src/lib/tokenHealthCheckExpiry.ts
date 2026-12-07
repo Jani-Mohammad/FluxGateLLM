@@ -3,7 +3,7 @@
  * token health sweep. Extracted from tokenHealthCheck.ts (file-size ceiling);
  * re-exported from there, so existing imports keep working.
  */
-import { parseTokenExpiryMs } from "@omniroute/open-sse/utils/tokenExpiry.ts";
+import { parseTokenExpiryMs } from "@fluxgatellm/open-sse/utils/tokenExpiry.ts";
 
 // The parser lives in the engine (open-sse → src boundary ratchet); re-exported so existing
 // imports from this module keep working.

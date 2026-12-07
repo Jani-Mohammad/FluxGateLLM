@@ -20,8 +20,8 @@
 import {
   createGeminiToolCallIdPairing,
   createStableGeminiCallIdFactory,
-} from "@omniroute/open-sse/translator/helpers/geminiToolCallIds.ts";
-import { geminiFunctionParameters } from "@omniroute/open-sse/translator/helpers/geminiFunctionParameters.ts";
+} from "@fluxgatellm/open-sse/translator/helpers/geminiToolCallIds.ts";
+import { geminiFunctionParameters } from "@fluxgatellm/open-sse/translator/helpers/geminiFunctionParameters.ts";
 
 interface GeminiFunctionCall {
   name?: string;

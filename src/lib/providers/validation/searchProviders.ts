@@ -8,12 +8,12 @@ import { toValidationErrorResult, validationWrite } from "./transport";
 import {
   NIMBLE_CLIENT_SOURCE,
   NIMBLE_CLIENT_SOURCE_HEADER,
-} from "@omniroute/open-sse/config/nimble.ts";
+} from "@fluxgatellm/open-sse/config/nimble.ts";
 import {
   KEENABLE_API_BASE,
   KEENABLE_APP_TITLE,
   KEENABLE_TITLE_HEADER,
-} from "@omniroute/open-sse/config/keenable.ts";
+} from "@fluxgatellm/open-sse/config/keenable.ts";
 
 // Providers whose HTTP 400 means "bad credentials", not a request-shape quirk. Google Custom
 // Search answers 400 for an invalid API key (API_KEY_INVALID) and for an unknown Search Engine ID

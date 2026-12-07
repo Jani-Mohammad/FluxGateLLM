@@ -8,7 +8,7 @@ import { runModelEndpointCombo } from "@/lib/combos/modelEndpointCombo";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import { resolveKeyConnectionScope } from "@/sse/services/keyConnectionScope";
 import { elevenLabsSoundGenerationSchema } from "@/shared/validation/schemas/elevenlabs";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 
 export async function OPTIONS() {
   return elevenLabsOptionsResponse();

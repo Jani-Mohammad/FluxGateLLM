@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import type { JsonTreeNode } from "@omniroute/ui-kit/json-tree";
+import type { JsonTreeNode } from "@fluxgatellm/ui-kit/json-tree";
 import type { InterceptedRequest } from "@/mitm/inspector/types";
 import Button from "@/shared/components/Button";
 import { JsonViewer } from "../shared/JsonViewer";

@@ -1,5 +1,5 @@
 import { CHATGPT_WEB_CODEX_CONNECTOR_NAME } from "@/shared/constants/chatgptWebCodex";
-import { resolveByteplusEndpointMode } from "@omniroute/open-sse/config/byteplus.ts";
+import { resolveByteplusEndpointMode } from "@fluxgatellm/open-sse/config/byteplus.ts";
 import { defaultValidationModelIdForProvider } from "../../providerPageHelpers";
 import { computeConnectionDefaultName } from "./computeConnectionDefaultName";
 import { EMPTY_QUOTA_SCRAPING_FIELDS } from "./QuotaScrapingFields";

@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useMemo, useCallback } from "react";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { Button, EmptyState, Input, SegmentedControl, Select, Skeleton } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import SidebarPinButton from "@/shared/components/SidebarPinButton";

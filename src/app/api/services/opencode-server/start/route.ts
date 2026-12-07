@@ -1,6 +1,6 @@
 import { createErrorResponse } from "@/lib/api/errorResponse";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
-import { startOpencodeServer } from "@omniroute/open-sse/services/opencodeServerLauncher.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
+import { startOpencodeServer } from "@fluxgatellm/open-sse/services/opencodeServerLauncher.ts";
 
 import { toServiceStatus } from "../_status";
 

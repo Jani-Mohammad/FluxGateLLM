@@ -19,8 +19,8 @@ function staticImports(file: string): string[] {
 function resolveSpec(fromFile: string, spec: string): string | null {
   if (spec === "playwright-core" || spec === "playwright") return spec;
   let base: string | null = null;
-  if (spec.startsWith("@omniroute/open-sse/")) {
-    base = path.join(ROOT, "open-sse", spec.slice("@omniroute/open-sse/".length));
+  if (spec.startsWith("@fluxgatellm/open-sse/")) {
+    base = path.join(ROOT, "open-sse", spec.slice("@fluxgatellm/open-sse/".length));
   } else if (spec.startsWith("@/")) {
     base = path.join(ROOT, "src", spec.slice(2));
   } else if (spec.startsWith(".")) {

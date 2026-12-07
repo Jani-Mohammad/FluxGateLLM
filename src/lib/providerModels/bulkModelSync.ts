@@ -1,4 +1,4 @@
-import { getSearchProvider } from "@omniroute/open-sse/config/searchRegistry";
+import { getSearchProvider } from "@fluxgatellm/open-sse/config/searchRegistry";
 import {
   providerLacksModelListing,
   providerUsesCuratedModelsOnly,

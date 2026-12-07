@@ -134,26 +134,26 @@ describe("aliasResolver.resolveAlias (pure)", () => {
   });
 });
 
-describe("aliasResolver.resolveAlias — @omniroute/open-sse aliases", () => {
+describe("aliasResolver.resolveAlias — @fluxgatellm/open-sse aliases", () => {
   it("exposes ALIAS_MAP with three entries matching tsconfig paths", () => {
     assert.equal(ALIAS_MAP.length, 3, "must have 3 alias entries");
     // @/
     assert.equal(ALIAS_MAP[0].prefix, "@/");
     assert.equal(ALIAS_MAP[0].target, "src");
     assert.equal(ALIAS_MAP[0].exact, false);
-    // @omniroute/open-sse/ (subpath)
-    assert.equal(ALIAS_MAP[1].prefix, "@omniroute/open-sse/");
+    // @fluxgatellm/open-sse/ (subpath)
+    assert.equal(ALIAS_MAP[1].prefix, "@fluxgatellm/open-sse/");
     assert.equal(ALIAS_MAP[1].target, "open-sse");
     assert.equal(ALIAS_MAP[1].exact, false);
-    // @omniroute/open-sse (exact package name)
-    assert.equal(ALIAS_MAP[2].prefix, "@omniroute/open-sse");
+    // @fluxgatellm/open-sse (exact package name)
+    assert.equal(ALIAS_MAP[2].prefix, "@fluxgatellm/open-sse");
     assert.equal(ALIAS_MAP[2].target, "open-sse");
     assert.equal(ALIAS_MAP[2].exact, true);
   });
 
-  it("resolves @omniroute/open-sse (bare) to open-sse/index.ts", () => {
-    const got = resolveAlias("@omniroute/open-sse", REPO_ROOT);
-    assert.ok(got, "expected non-null URL for @omniroute/open-sse");
+  it("resolves @fluxgatellm/open-sse (bare) to open-sse/index.ts", () => {
+    const got = resolveAlias("@fluxgatellm/open-sse", REPO_ROOT);
+    assert.ok(got, "expected non-null URL for @fluxgatellm/open-sse");
     assert.ok(got.startsWith("file://"), "must be a file URL");
     const fsPath = fileURLToPath(got);
     assert.ok(
@@ -162,8 +162,8 @@ describe("aliasResolver.resolveAlias — @omniroute/open-sse aliases", () => {
     );
   });
 
-  it("resolves @omniroute/open-sse/services/usage to open-sse/services/usage.ts", () => {
-    const got = resolveAlias("@omniroute/open-sse/services/usage", REPO_ROOT);
+  it("resolves @fluxgatellm/open-sse/services/usage to open-sse/services/usage.ts", () => {
+    const got = resolveAlias("@fluxgatellm/open-sse/services/usage", REPO_ROOT);
     assert.ok(got, "expected non-null URL");
     const fsPath = fileURLToPath(got);
     assert.ok(
@@ -172,8 +172,8 @@ describe("aliasResolver.resolveAlias — @omniroute/open-sse aliases", () => {
     );
   });
 
-  it("resolves @omniroute/open-sse/utils/proxyFetch to open-sse/utils/proxyFetch.ts", () => {
-    const got = resolveAlias("@omniroute/open-sse/utils/proxyFetch", REPO_ROOT);
+  it("resolves @fluxgatellm/open-sse/utils/proxyFetch to open-sse/utils/proxyFetch.ts", () => {
+    const got = resolveAlias("@fluxgatellm/open-sse/utils/proxyFetch", REPO_ROOT);
     assert.ok(got, "expected non-null URL");
     const fsPath = fileURLToPath(got);
     assert.ok(
@@ -182,17 +182,17 @@ describe("aliasResolver.resolveAlias — @omniroute/open-sse aliases", () => {
     );
   });
 
-  it("returns null for non-existent @omniroute/open-sse/* paths", () => {
-    assert.equal(resolveAlias("@omniroute/open-sse/does/not/exist", REPO_ROOT), null);
+  it("returns null for non-existent @fluxgatellm/open-sse/* paths", () => {
+    assert.equal(resolveAlias("@fluxgatellm/open-sse/does/not/exist", REPO_ROOT), null);
   });
 
-  it("returns null for @omniroute/other (unmatched scope)", () => {
-    assert.equal(resolveAlias("@omniroute/other", REPO_ROOT), null);
-    assert.equal(resolveAlias("@omniroute/other/pkg", REPO_ROOT), null);
+  it("returns null for @fluxgatellm/other (unmatched scope)", () => {
+    assert.equal(resolveAlias("@fluxgatellm/other", REPO_ROOT), null);
+    assert.equal(resolveAlias("@fluxgatellm/other/pkg", REPO_ROOT), null);
   });
 
-  it("rejects path-traversal via @omniroute/open-sse/../../etc/passwd", () => {
-    assert.equal(resolveAlias("@omniroute/open-sse/../../etc/passwd", REPO_ROOT), null);
+  it("rejects path-traversal via @fluxgatellm/open-sse/../../etc/passwd", () => {
+    assert.equal(resolveAlias("@fluxgatellm/open-sse/../../etc/passwd", REPO_ROOT), null);
   });
 });
 

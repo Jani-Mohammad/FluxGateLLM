@@ -11,8 +11,8 @@ import {
   type AdaptiveAdmissionAdmitted,
   type AdaptiveAdmissionFailureOutcome,
   type AdaptiveAdmissionRuntime,
-} from "@omniroute/open-sse/services/admission/runtime.ts";
-import type { PerTargetAdmissionHook } from "@omniroute/open-sse/services/admission/types.ts";
+} from "@fluxgatellm/open-sse/services/admission/runtime.ts";
+import type { PerTargetAdmissionHook } from "@fluxgatellm/open-sse/services/admission/types.ts";
 import { capClientRetryAfter } from "@/shared/middleware/clientRetryAfterCap";
 
 /** Single fairness bucket for unauthenticated / keyless traffic. Opaque; never a raw key. */

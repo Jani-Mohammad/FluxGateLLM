@@ -52,7 +52,7 @@ function kitTableRowNames(sf: ts.SourceFile): Set<string> {
   const names = new Set<string>();
   for (const stmt of sf.statements) {
     if (!ts.isImportDeclaration(stmt) || !ts.isStringLiteral(stmt.moduleSpecifier)) continue;
-    if (stmt.moduleSpecifier.text !== "@omniroute/ui-kit/table") continue;
+    if (stmt.moduleSpecifier.text !== "@fluxgatellm/ui-kit/table") continue;
     const named = stmt.importClause?.namedBindings;
     if (!named || !ts.isNamedImports(named)) continue;
     for (const el of named.elements) {
@@ -156,16 +156,16 @@ test("the guard sees a bare onClick and accepts the kit activatable row", () => 
       return file;
     };
     const bad = write("Bad.tsx", [
-      `import { TableRow } from "@omniroute/ui-kit/table";`,
+      `import { TableRow } from "@fluxgatellm/ui-kit/table";`,
       `export const A = () => <TableRow onClick={() => open()} className="cursor-pointer" />;`,
       `export const B = () => <TableRow onClick={open}><td /></TableRow>;`,
     ]);
     const aliased = write("Aliased.tsx", [
-      `import { TableRow as Row } from "@omniroute/ui-kit/table";`,
+      `import { TableRow as Row } from "@fluxgatellm/ui-kit/table";`,
       `export const C = () => <Row onClick={open} />;`,
     ]);
     const good = write("Good.tsx", [
-      `import { TableRow } from "@omniroute/ui-kit/table";`,
+      `import { TableRow } from "@fluxgatellm/ui-kit/table";`,
       `export const D = () => <TableRow onActivate={() => open()} selected={on} />;`,
       `export const H = () => <TableRow onActivate={open} onClick={track} />;`,
       `export const E = () => <TableRow><td><button onClick={open} /></td></TableRow>;`,

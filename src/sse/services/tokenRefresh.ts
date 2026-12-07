@@ -1,10 +1,10 @@
 // Re-export from open-sse with local logger
 import * as log from "../utils/logger";
-import * as passive from "@omniroute/open-sse/services/tokenRefresh/passiveCodex.ts";
-import { stripTrailingSlashes } from "@omniroute/open-sse/utils/urlSanitize.ts";
-import { isTransientRefreshError } from "@omniroute/open-sse/services/tokenRefresh/transientError.ts";
-import { registerCredentialRefresher } from "@omniroute/open-sse/utils/registeredCredentialRefresher.ts";
-import { registerCodexRefreshPersistence } from "@omniroute/open-sse/services/codexAccount/refreshPersistence.ts";
+import * as passive from "@fluxgatellm/open-sse/services/tokenRefresh/passiveCodex.ts";
+import { stripTrailingSlashes } from "@fluxgatellm/open-sse/utils/urlSanitize.ts";
+import { isTransientRefreshError } from "@fluxgatellm/open-sse/services/tokenRefresh/transientError.ts";
+import { registerCredentialRefresher } from "@fluxgatellm/open-sse/utils/registeredCredentialRefresher.ts";
+import { registerCodexRefreshPersistence } from "@fluxgatellm/open-sse/services/codexAccount/refreshPersistence.ts";
 import { updateProviderConnection } from "@/lib/db/providers";
 import {
   captureCodexConnectionFence,
@@ -33,7 +33,7 @@ import {
   refreshTokenByProvider as _refreshTokenByProvider,
   formatProviderCredentials as _formatProviderCredentials,
   getAllAccessTokens as _getAllAccessTokens,
-} from "@omniroute/open-sse/services/tokenRefresh.ts";
+} from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
 
 // DEPRECATED: withConnectionRefreshMutex was removed. The per-connection mutex
 // is now consolidated in open-sse/services/tokenRefresh.ts and protected by

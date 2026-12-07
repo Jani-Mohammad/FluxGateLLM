@@ -9,10 +9,10 @@
  * hand-edited file can never smuggle credentials or foreign connection ids in.
  */
 import { z } from "zod";
-import { validateComboDAG } from "@omniroute/open-sse/services/combo/comboStructure.ts";
-import { clampComboDepth } from "@omniroute/open-sse/services/combo/comboPredicates.ts";
-import { resolveProviderAlias } from "@omniroute/open-sse/services/providerAlias.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { validateComboDAG } from "@fluxgatellm/open-sse/services/combo/comboStructure.ts";
+import { clampComboDepth } from "@fluxgatellm/open-sse/services/combo/comboPredicates.ts";
+import { resolveProviderAlias } from "@fluxgatellm/open-sse/services/providerAlias.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { validateCompositeTiersConfig } from "@/lib/combos/compositeTiers";
 import { stripDeadComboConfigKeys } from "@/lib/combos/deadConfigKeys";
 import { normalizeComboModels } from "@/lib/combos/steps";

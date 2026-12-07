@@ -13,7 +13,7 @@ import { getDbInstance } from "@/lib/db/core";
 import { getAllProviderLimitsCache, getProviderLimitsCache } from "@/lib/db/providerLimits";
 import { getProviderQuotaWindowStart } from "@/lib/db/quotaResetEvents";
 import { calculateCostDetailed } from "@/lib/usage/costCalculator";
-import { PROVIDER_ID_TO_ALIAS } from "@omniroute/open-sse/config/providerModels.ts";
+import { PROVIDER_ID_TO_ALIAS } from "@fluxgatellm/open-sse/config/providerModels.ts";
 
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 const COST_BATCH_SIZE = 512;

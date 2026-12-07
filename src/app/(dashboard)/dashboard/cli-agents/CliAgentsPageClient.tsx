@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { CLI_TOOLS } from "@/shared/constants/cliTools";
 import { CardSkeleton } from "@/shared/components";
 import Button from "@/shared/components/Button";

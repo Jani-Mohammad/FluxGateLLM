@@ -18,11 +18,11 @@
     "forceConsistentCasingInFileNames": true,
     "paths": {
       "@/*": ["./src/*"],
-      "@omniroute/open-sse": ["./open-sse"],
-      "@omniroute/open-sse/*": ["./open-sse/*"],
-      "@omniroute/browser-pool": ["./packages/browser-pool/src"],
-      "@omniroute/ui-kit": ["./packages/ui-kit/src"],
-      "@omniroute/ui-kit/*": ["./packages/ui-kit/src/*"]
+      "@fluxgatellm/open-sse": ["./open-sse"],
+      "@fluxgatellm/open-sse/*": ["./open-sse/*"],
+      "@fluxgatellm/browser-pool": ["./packages/browser-pool/src"],
+      "@fluxgatellm/ui-kit": ["./packages/ui-kit/src"],
+      "@fluxgatellm/ui-kit/*": ["./packages/ui-kit/src/*"]
     },
     "plugins": [
       {
@@ -57,7 +57,7 @@
     ".tmp",
     ".claude",
     ".worktrees",
-    "@omniroute",
+    "@fluxgatellm",
     "_tasks",
     "_ideia",
     "_mono_repo",

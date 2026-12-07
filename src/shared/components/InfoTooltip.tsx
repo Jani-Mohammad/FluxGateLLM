@@ -1,8 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { InfoTooltip as KitInfoTooltip } from "@omniroute/ui-kit/info-tooltip";
-import type { TooltipSide } from "@omniroute/ui-kit/tooltip";
+import { InfoTooltip as KitInfoTooltip } from "@fluxgatellm/ui-kit/info-tooltip";
+import type { TooltipSide } from "@fluxgatellm/ui-kit/tooltip";
 
 interface InfoTooltipProps {
   /** The help shown in the tooltip. */

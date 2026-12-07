@@ -1,6 +1,6 @@
 import { useId, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
-import { formatTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog";
+import { formatTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 import { formatCuratedDate } from "@/app/(dashboard)/dashboard/usage/components/FreeBudgetCard";
 import type { FreeTierActivePromotions } from "@/shared/types/freeTierSummary";
 

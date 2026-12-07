@@ -127,7 +127,7 @@ test("toggle thumb is vertically centred in its track", () => {
   // so "centred" is geometry: top === (track height - 2 × 1px border - thumb height) / 2, for
   // the kit default and for the kit `sm` size that Toggle size="xs"|"sm" renders.
   const toggle = read("src/shared/components/Toggle.tsx");
-  assert.match(toggle, /from "@omniroute\/ui-kit\/switch"/);
+  assert.match(toggle, /from "@fluxgatellm\/ui-kit\/switch"/);
   assert.doesNotMatch(toggle, /"mt-0\.5"/);
   const rem = (css: string, selector: string, prop: string) => {
     const at = css.indexOf(`${selector} {`);

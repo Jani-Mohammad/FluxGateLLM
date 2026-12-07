@@ -9,7 +9,7 @@ import {
   qwenworkOrigin,
   readQwenworkDeviceToken,
   type QwenworkProvider,
-} from "@omniroute/open-sse/services/qwenwork.ts";
+} from "@fluxgatellm/open-sse/services/qwenwork.ts";
 import { QWENWORK_CONFIG, QWENWORK_ENTERPRISE_CONFIG } from "../constants/oauth";
 
 const FLOW_SECONDS = 300;

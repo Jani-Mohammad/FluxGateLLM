@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { readResponseTextWithinCap } from "@omniroute/open-sse/utils/responseBodyCap.ts";
+import { readResponseTextWithinCap } from "@fluxgatellm/open-sse/utils/responseBodyCap.ts";
 
 import { setRadarStarLastGateResult } from "@/lib/db/radar";
 

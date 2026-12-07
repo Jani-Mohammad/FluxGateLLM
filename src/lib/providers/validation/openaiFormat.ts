@@ -2,22 +2,22 @@
 // Extracted from validation.ts (god-file decomposition) — top-level functions; behavior is
 // byte-identical to the original inline defs.
 import { randomUUID } from "node:crypto";
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { buildCommandCodeCliHeaders } from "@omniroute/open-sse/executors/commandCode.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { buildCommandCodeCliHeaders } from "@fluxgatellm/open-sse/executors/commandCode.ts";
 import {
   COMMAND_CODE_ZDR_HEADER,
   applyCommandCodeZdrHeader,
   isCommandCodeZdrEnabled,
-} from "@omniroute/open-sse/executors/commandCode/zdr.ts";
+} from "@fluxgatellm/open-sse/executors/commandCode/zdr.ts";
 import {
   detectReasoningControl,
   getReasoningControlEndpointFingerprint,
-} from "@omniroute/open-sse/utils/reasoningControl.ts";
+} from "@fluxgatellm/open-sse/utils/reasoningControl.ts";
 import {
   discoverBedrockNativeModels,
   isBedrockNativeApiError,
   isBedrockNativeAuthError,
-} from "@omniroute/open-sse/services/bedrock.ts";
+} from "@fluxgatellm/open-sse/services/bedrock.ts";
 import { addModelsSuffix, normalizeBaseUrl, resolveChatUrl } from "./urlHelpers";
 import { applyCustomUserAgent, buildBearerHeaders, mergeConnectionCustomHeaders } from "./headers";
 import { toValidationErrorResult, validationRead, validationWrite } from "./transport";

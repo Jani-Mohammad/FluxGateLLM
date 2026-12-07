@@ -1,5 +1,5 @@
 import { WEB_COOKIE_PROVIDERS, resolveProviderId } from "@/shared/constants/providers";
-import { findWordPressLoggedInEntry } from "@omniroute/open-sse/utils/wordpressSessionKey.ts";
+import { findWordPressLoggedInEntry } from "@fluxgatellm/open-sse/utils/wordpressSessionKey.ts";
 
 export type WebSessionCredentialRequirement =
   | {

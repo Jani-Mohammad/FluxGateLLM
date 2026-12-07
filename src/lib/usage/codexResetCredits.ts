@@ -13,16 +13,16 @@ import {
   refreshAndUpdateCredentials,
 } from "@/lib/usage/providerLimits";
 import { releaseCodexCooldownAfterResetCredit } from "@/lib/usage/resetCreditCooldownRelease";
-import { invalidateCodexQuotaCache } from "@omniroute/open-sse/services/codexQuotaFetcher.ts";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
-import { getCodexBackendIdentityHeaders } from "@omniroute/open-sse/config/codexClient.ts";
+import { invalidateCodexQuotaCache } from "@fluxgatellm/open-sse/services/codexQuotaFetcher.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
+import { getCodexBackendIdentityHeaders } from "@fluxgatellm/open-sse/config/codexClient.ts";
 import {
   applyCodexAccountHeaders,
   CODEX_PAT_REPLACEMENT_MESSAGE,
   isCodexPatCredentials,
-} from "@omniroute/open-sse/services/codexAccountHeaders.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+} from "@fluxgatellm/open-sse/services/codexAccountHeaders.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 const CODEX_RESET_CREDIT_CONSUME_URL =
   "https://chatgpt.com/backend-api/wham/rate-limit-reset-credits/consume";

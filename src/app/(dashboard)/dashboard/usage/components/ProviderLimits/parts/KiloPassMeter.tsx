@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Progress, type ProgressBand } from "@omniroute/ui-kit/progress";
+import { Progress, type ProgressBand } from "@fluxgatellm/ui-kit/progress";
 import { getBarColor } from "../utils";
 import { translateUsageOrFallback } from "../i18nFallback";
 import Icon from "@/shared/components/Icon";

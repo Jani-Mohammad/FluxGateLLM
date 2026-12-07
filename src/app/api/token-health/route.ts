@@ -7,9 +7,9 @@
 
 import { getProviderConnections } from "@/lib/db/providers";
 import { getAllAccessTokens } from "@/sse/services/tokenRefresh";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
-import { isDeprecatedProvider } from "@omniroute/open-sse/services/tokenRefresh.ts";
-import { rotationGroupFor } from "@omniroute/open-sse/services/refreshSerializer.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
+import { isDeprecatedProvider } from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
+import { rotationGroupFor } from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth.ts";
 
 export async function GET() {

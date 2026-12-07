@@ -3,8 +3,8 @@
 import { memo, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 
-import { Field } from "@omniroute/ui-kit/field";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Badge from "@/shared/components/Badge";
 import {
   Button,

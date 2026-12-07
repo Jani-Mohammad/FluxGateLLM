@@ -113,8 +113,8 @@ const HOSTILE_INTERNAL_ERROR =
   "    at getProviderCreds (/srv/app/src/sse/services/auth.ts:2943:11)";
 
 async function buildSearchInternalErrorBody(): Promise<string> {
-  const { buildErrorBody } = await import("@omniroute/open-sse/utils/error.ts");
-  const { HTTP_STATUS } = await import("@omniroute/open-sse/config/constants.ts");
+  const { buildErrorBody } = await import("@fluxgatellm/open-sse/utils/error.ts");
+  const { HTTP_STATUS } = await import("@fluxgatellm/open-sse/config/constants.ts");
   return JSON.stringify(
     buildErrorBody(HTTP_STATUS.SERVER_ERROR, HOSTILE_INTERNAL_ERROR, undefined, {
       type: "internal_server_error",

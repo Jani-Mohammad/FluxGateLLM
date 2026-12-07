@@ -2,7 +2,7 @@
 
 import { useState, useCallback, type ReactElement } from "react";
 import { useTranslations } from "next-intl";
-import { Popover, PopoverContent, PopoverTrigger } from "@omniroute/ui-kit/popover";
+import { Popover, PopoverContent, PopoverTrigger } from "@fluxgatellm/ui-kit/popover";
 import Button from "@/shared/components/Button";
 import Input from "@/shared/components/Input";
 import { useDisplayTimeZone } from "@/shared/hooks/useDisplayTimeZone";

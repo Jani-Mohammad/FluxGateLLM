@@ -17,7 +17,7 @@
  * external charge. One value that cannot be read leaves the whole list out.
  */
 
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { createLogger } from "@/shared/utils/logger";
 import {
   MAX_MEMBER_SLICES,

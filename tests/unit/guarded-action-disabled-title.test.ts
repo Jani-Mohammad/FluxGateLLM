@@ -254,6 +254,6 @@ test("the dashboard shell shares one kit TooltipProvider", () => {
     path.join(ROOT, "src/shared/components/layouts/DashboardLayout.tsx"),
     "utf8"
   );
-  assert.match(source, /import \{ TooltipProvider \} from "@omniroute\/ui-kit\/tooltip";/);
+  assert.match(source, /import \{ TooltipProvider \} from "@fluxgatellm\/ui-kit\/tooltip";/);
   assert.match(source, /<TooltipProvider>\s*<DashboardShell[\s\S]*<\/TooltipProvider>/);
 });

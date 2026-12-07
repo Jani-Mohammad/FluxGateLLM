@@ -1,6 +1,6 @@
-import { splitCodexReasoningSuffix } from "@omniroute/open-sse/executors/codex/reasoningSuffix.ts";
-import { resolveAntigravityModelId } from "@omniroute/open-sse/config/antigravityModelAliases.ts";
-import { isRegisteredImageModel } from "@omniroute/open-sse/config/imageRegistry";
+import { splitCodexReasoningSuffix } from "@fluxgatellm/open-sse/executors/codex/reasoningSuffix.ts";
+import { resolveAntigravityModelId } from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
+import { isRegisteredImageModel } from "@fluxgatellm/open-sse/config/imageRegistry";
 import { isModelAdvertisedByConnection } from "@/domain/connectionModelRules";
 import { getAzureDeployments, isAzureOpenAIProvider } from "@/domain/azureDeployments";
 import { isSelfHostedChatProvider } from "@/shared/constants/providers";

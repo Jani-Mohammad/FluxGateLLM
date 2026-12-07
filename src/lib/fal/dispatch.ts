@@ -2,16 +2,16 @@ import {
   FalError,
   falTrackingUrl,
   normalizeFalOutput,
-} from "@omniroute/open-sse/handlers/fal/client";
+} from "@fluxgatellm/open-sse/handlers/fal/client";
 import {
   compileFalInput,
   falRecord,
   type FalDefinition,
   type FalRecord,
   type FalTransport,
-} from "@omniroute/open-sse/handlers/fal/schema";
-import { connectFalRealtime, falRealtimePath } from "@omniroute/open-sse/handlers/fal/realtime";
-import { connectFalHttpWebsocket } from "@omniroute/open-sse/handlers/fal/httpWebsocket";
+} from "@fluxgatellm/open-sse/handlers/fal/schema";
+import { connectFalRealtime, falRealtimePath } from "@fluxgatellm/open-sse/handlers/fal/realtime";
+import { connectFalHttpWebsocket } from "@fluxgatellm/open-sse/handlers/fal/httpWebsocket";
 import {
   reserveFalJob,
   saveFalJob,

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { BYTEPLUS_ENDPOINT_MODES } from "@omniroute/open-sse/config/byteplus.ts";
+import { BYTEPLUS_ENDPOINT_MODES } from "@fluxgatellm/open-sse/config/byteplus.ts";
 import {
   MODEL_SUPPORTED_ENDPOINT_VALUES,
   normalizeModelSupportedEndpoints,
@@ -17,18 +17,18 @@ import {
 import {
   isValidIanaTimeZone,
   isValidResetHour,
-} from "@omniroute/open-sse/services/dailyQuotaReset.ts";
+} from "@fluxgatellm/open-sse/services/dailyQuotaReset.ts";
 import {
   upstreamHeadersRecordSchema,
   modelCompatPerProtocolSchema,
   customHeadersSchema,
 } from "./misc.ts";
 import { isValidProviderIconUrl } from "@/shared/validation/iconUrl";
-import { customJsonConfigSchema } from "@omniroute/open-sse/utils/customJson.ts";
+import { customJsonConfigSchema } from "@fluxgatellm/open-sse/utils/customJson.ts";
 import { THINKING_REPLAY_MODES } from "@/shared/constants/modelCompat";
-import { modelRequestDefaultsSchema } from "@omniroute/open-sse/config/modelRequestDefaults";
+import { modelRequestDefaultsSchema } from "@fluxgatellm/open-sse/config/modelRequestDefaults";
 import { SYSTEM_ONE_NODE_ALIAS, SYSTEM_ONE_NODE_TYPE } from "@/shared/constants/systemOneProvider";
-import { isSystemOneBuiltinPrefix } from "@omniroute/open-sse/config/systemOneRegistry.ts";
+import { isSystemOneBuiltinPrefix } from "@fluxgatellm/open-sse/config/systemOneRegistry.ts";
 import {
   MODEL_CONCURRENCY_MAX_CAP,
   MODEL_CONCURRENCY_MAX_KEY_LENGTH,

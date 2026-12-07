@@ -26,9 +26,9 @@ test("chat route calls the batch registrar after imports, before generic", () =>
   const chat = read("src/sse/handlers/chat.ts");
   assert.match(
     chat,
-    /import\s*\{\s*registerQuotaTrackersBatch\s*\}\s*from\s*"@omniroute\/open-sse\/services\/quotaTrackersBatch\.ts"/
+    /import\s*\{\s*registerQuotaTrackersBatch\s*\}\s*from\s*"@fluxgatellm\/open-sse\/services\/quotaTrackersBatch\.ts"/
   );
-  assert.doesNotMatch(chat, /import\s*"@omniroute\/open-sse\/services\/quotaTrackersBatch\.ts"/);
+  assert.doesNotMatch(chat, /import\s*"@fluxgatellm\/open-sse\/services\/quotaTrackersBatch\.ts"/);
   const body = chat.slice(chat.lastIndexOf('from "../services/leaseContext"'));
   const call = body.indexOf("registerQuotaTrackersBatch()");
   const generic = body.indexOf("registerGenericQuotaFetchers()");
@@ -41,7 +41,7 @@ test("node instrumentation calls the batch registrar after the dynamic import re
   // contract changed by #13330: Prettier reflowed the dynamic import onto one line, so match
   // the awaited import independent of whitespace instead of a hard-coded line break.
   const importMatch =
-    /await\s+import\(\s*"@omniroute\/open-sse\/services\/quotaTrackersBatch\.ts"/.exec(source);
+    /await\s+import\(\s*"@fluxgatellm\/open-sse\/services\/quotaTrackersBatch\.ts"/.exec(source);
   const imported = importMatch ? importMatch.index : -1;
   const called = source.indexOf("registerQuotaTrackersBatch()");
   assert.ok(imported >= 0, "instrumentation must await the batch module");

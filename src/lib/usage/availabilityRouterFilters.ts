@@ -3,19 +3,19 @@ import type { ProviderConnectionView } from "@/lib/db/providers/lazyConnectionVi
 import {
   getCodexChildCooldown,
   isCodexChildUnavailable,
-} from "@omniroute/open-sse/services/codexAccount/index.ts";
+} from "@fluxgatellm/open-sse/services/codexAccount/index.ts";
 import {
   getAlibabaFreeDrainedModels,
   isAlibabaModelFreeDrained,
   isAlibabaModelStudioProvider,
-} from "@omniroute/open-sse/services/alibabaFreeTier.ts";
-import { getAntigravityFamilyCooldownUntil } from "@omniroute/open-sse/services/antigravityFamilyCooldown.ts";
+} from "@fluxgatellm/open-sse/services/alibabaFreeTier.ts";
+import { getAntigravityFamilyCooldownUntil } from "@fluxgatellm/open-sse/services/antigravityFamilyCooldown.ts";
 import {
   getAntigravityQuotaFamily,
   isAntigravityQuotaProvider,
-} from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
-import { CODEX_SPARK_MODEL_ID } from "@omniroute/open-sse/config/codexQuotaScopes.ts";
-import { getProviderModels } from "@omniroute/open-sse/config/providerModels.ts";
+} from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
+import { CODEX_SPARK_MODEL_ID } from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
+import { getProviderModels } from "@fluxgatellm/open-sse/config/providerModels.ts";
 import type { QuotaAvailabilityWindow } from "./availabilityTypes";
 import type { AvailabilityScopeInput } from "./availabilityScopes";
 

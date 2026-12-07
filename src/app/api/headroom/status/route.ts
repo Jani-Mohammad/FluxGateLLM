@@ -7,7 +7,7 @@ import {
 } from "@/lib/headroom/detect";
 import { getManagedPid } from "@/lib/headroom/process";
 import { createErrorResponse } from "@/lib/api/errorResponse";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { getRequestPeerLocality } from "@/shared/utils/apiAuth";
 
 export const dynamic = "force-dynamic";

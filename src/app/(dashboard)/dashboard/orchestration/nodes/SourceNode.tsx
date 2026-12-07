@@ -2,7 +2,7 @@
 import { memo } from "react";
 import { Handle, Position } from "@xyflow/react";
 import { useTranslations } from "next-intl";
-import { FlowNode } from "@omniroute/ui-kit/flow-node";
+import { FlowNode } from "@fluxgatellm/ui-kit/flow-node";
 import Badge from "@/shared/components/Badge";
 import { cn } from "@/shared/utils/cn";
 import { ORCH_STATES, orchStateBadgeVariant, type OrchNode } from "../model/orchestrationTypes";

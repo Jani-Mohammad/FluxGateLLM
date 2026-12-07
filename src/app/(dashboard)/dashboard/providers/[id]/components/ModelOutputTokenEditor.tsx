@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
-import { Input as KitInput } from "@omniroute/ui-kit/input";
+import { Input as KitInput } from "@fluxgatellm/ui-kit/input";
 import { Badge, Button } from "@/shared/components";
 import { parseContextWindowOverrideInput, providerText } from "../providerPageHelpers";
 

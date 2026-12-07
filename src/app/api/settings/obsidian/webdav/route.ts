@@ -3,7 +3,7 @@ import { z } from "zod";
 import { isAuthenticated } from "@/shared/utils/apiAuth";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { requireOperatorCredential } from "@/lib/api/operatorCredential";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import {
   getObsidianSyncStatus,
   enableObsidianVaultSync,

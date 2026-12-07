@@ -3,7 +3,7 @@
  *
  * The packaged Turbopack build compiles `open-sse/utils/resourcePressure.ts`
  * once per entry graph: the relative specifier used inside `open-sse/` and the
- * `@omniroute/open-sse/utils/resourcePressure.ts` alias used from `src/` are
+ * `@fluxgatellm/open-sse/utils/resourcePressure.ts` alias used from `src/` are
  * distinct modules to the bundler (module ids 7186 vs 51118 in the
  * 2026-10-09 `.build/next` evidence). Before the fix, each compiled copy owned
  * a private `defaultRuntime` singleton, so a runtime reload through one copy

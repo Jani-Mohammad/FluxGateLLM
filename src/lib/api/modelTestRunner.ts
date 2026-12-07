@@ -19,19 +19,19 @@ import {
   chatProbeLeavesNoConversation,
   isChatProbeRefusal,
 } from "@/lib/providers/chatProbePolicy";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
-import { isImageOnlyModel } from "@omniroute/open-sse/config/imageRegistry";
-import { withRateLimit } from "@omniroute/open-sse/services/rateLimitManager";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
+import { isImageOnlyModel } from "@fluxgatellm/open-sse/config/imageRegistry";
+import { withRateLimit } from "@fluxgatellm/open-sse/services/rateLimitManager";
 import {
   isCreditsExhausted,
   isDailyQuotaExhausted,
-} from "@omniroute/open-sse/services/accountFallback";
+} from "@fluxgatellm/open-sse/services/accountFallback";
 import { looksLikeQuotaExhausted } from "@/shared/utils/classify429";
-import { getTrustedLocalRateLimitError } from "@omniroute/open-sse/services/rateLimitManager/errors";
+import { getTrustedLocalRateLimitError } from "@fluxgatellm/open-sse/services/rateLimitManager/errors";
 import { runAsProbe } from "@/shared/utils/probeOrigin";
 import { isConnectionUnavailableToAuxiliaryActivity } from "@/lib/exclusiveLeaseIsolation";
 import { resolveSelfLoopBearer } from "@/shared/middleware/chatAdmissionIdentity";
-import { ownListenerSelfHopToken, SELF_HOP_HEADER } from "@omniroute/open-sse/utils/selfHop";
+import { ownListenerSelfHopToken, SELF_HOP_HEADER } from "@fluxgatellm/open-sse/utils/selfHop";
 
 const INTERNAL_ORIGIN = "http://omniroute.internal";
 export const DEFAULT_MODEL_TEST_TIMEOUT_MS = 30_000;

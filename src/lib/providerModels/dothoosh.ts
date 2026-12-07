@@ -6,13 +6,13 @@ import {
   DOTHOOSH_MIRROR,
   preferredDotHooshFormat,
   readDotHooshFormats,
-} from "@omniroute/open-sse/config/providers/registry/dothoosh/index.ts";
-import type { DotHooshFormat } from "@omniroute/open-sse/config/providers/registry/dothoosh/index.ts";
+} from "@fluxgatellm/open-sse/config/providers/registry/dothoosh/index.ts";
+import type { DotHooshFormat } from "@fluxgatellm/open-sse/config/providers/registry/dothoosh/index.ts";
 import { getSyncedAvailableModelsForConnection } from "@/lib/db/models";
 import { toDiscoveryFailure, type DiscoveryFailure } from "@/shared/discovery/degradedCause";
 import { SAFE_OUTBOUND_FETCH_PRESETS, safeOutboundFetch } from "@/shared/network/safeOutboundFetch";
 import { getProviderOutboundGuard } from "@/shared/network/outboundUrlGuardPolicy";
-import { registerDotHooshModelResolver } from "@omniroute/open-sse/utils/registeredDotHooshModelResolver.ts";
+import { registerDotHooshModelResolver } from "@fluxgatellm/open-sse/utils/registeredDotHooshModelResolver.ts";
 
 const POSITIVE_LIMIT = z.number().int().positive().optional().catch(undefined);
 const MODEL = z.object({

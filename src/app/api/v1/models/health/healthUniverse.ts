@@ -121,14 +121,14 @@ async function loadModalityRows(): Promise<ModalityRow[]> {
   const rows: ModalityRow[] = [];
   const loaders: Array<() => Promise<unknown>> = [
     async () =>
-      (await import("@omniroute/open-sse/config/embeddingRegistry")).getAllEmbeddingModels(),
-    async () => (await import("@omniroute/open-sse/config/imageRegistry")).getAllImageModels(),
-    async () => (await import("@omniroute/open-sse/config/rerankRegistry")).getAllRerankModels(),
-    async () => (await import("@omniroute/open-sse/config/audioRegistry")).getAllAudioModels(),
+      (await import("@fluxgatellm/open-sse/config/embeddingRegistry")).getAllEmbeddingModels(),
+    async () => (await import("@fluxgatellm/open-sse/config/imageRegistry")).getAllImageModels(),
+    async () => (await import("@fluxgatellm/open-sse/config/rerankRegistry")).getAllRerankModels(),
+    async () => (await import("@fluxgatellm/open-sse/config/audioRegistry")).getAllAudioModels(),
     async () =>
-      (await import("@omniroute/open-sse/config/moderationRegistry")).getAllModerationModels(),
-    async () => (await import("@omniroute/open-sse/config/videoRegistry")).getAllVideoModels(),
-    async () => (await import("@omniroute/open-sse/config/musicRegistry")).getAllMusicModels(),
+      (await import("@fluxgatellm/open-sse/config/moderationRegistry")).getAllModerationModels(),
+    async () => (await import("@fluxgatellm/open-sse/config/videoRegistry")).getAllVideoModels(),
+    async () => (await import("@fluxgatellm/open-sse/config/musicRegistry")).getAllMusicModels(),
   ];
   for (const load of loaders) {
     let listed: unknown = null;

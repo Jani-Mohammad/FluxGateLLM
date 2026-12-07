@@ -83,8 +83,8 @@ vi.mock("@/domain/quotaCache", async (original) => ({
   ...(await original<typeof import("@/domain/quotaCache")>()),
   setQuotaCache: guard.blocked("setQuotaCache"),
 }));
-vi.mock("@omniroute/open-sse/services/quotaPreflight.ts", async (original) => {
-  const actual = await original<typeof import("@omniroute/open-sse/services/quotaPreflight.ts")>();
+vi.mock("@fluxgatellm/open-sse/services/quotaPreflight.ts", async (original) => {
+  const actual = await original<typeof import("@fluxgatellm/open-sse/services/quotaPreflight.ts")>();
   return {
     ...actual,
     registerQuotaFetcher: vi.fn((provider: string) => {
@@ -117,7 +117,7 @@ vi.mock("@/sse/services/tokenRefresh", () =>
     ].map((name) => [name, guard.blocked(name)])
   )
 );
-vi.mock("@omniroute/open-sse/services/tokenRefresh.ts", () =>
+vi.mock("@fluxgatellm/open-sse/services/tokenRefresh.ts", () =>
   Object.fromEntries(
     ["refreshAccessToken", "refreshTokenByProvider", "getAccessToken"].map((name) => [
       name,
@@ -187,7 +187,7 @@ it("availability GET reads snapshots without fetchers, writes, refreshes or shar
   fetch.mockClear();
   const { registerQuotaFetchers } = await import("@/instrumentation-node");
   await registerQuotaFetchers();
-  const preflight = await import("@omniroute/open-sse/services/quotaPreflight.ts");
+  const preflight = await import("@fluxgatellm/open-sse/services/quotaPreflight.ts");
   expect(guard.fetchers.size).toBeGreaterThan(0);
   expect([...preflight.getRegisteredQuotaFetchers().keys()].sort()).toEqual(
     [...guard.fetchers.keys()].sort()
@@ -246,7 +246,7 @@ it("availability GET reads snapshots without fetchers, writes, refreshes or shar
       import("@/domain/quotaCache"),
       import("@/lib/usage/providerLimits"),
       import("@/sse/services/tokenRefresh"),
-      import("@omniroute/open-sse/services/tokenRefresh.ts"),
+      import("@fluxgatellm/open-sse/services/tokenRefresh.ts"),
       import("@/app/api/providers/[id]/test/route"),
       import("@/lib/api/modelTestRunner"),
       import("@/lib/db/providerLimits"),

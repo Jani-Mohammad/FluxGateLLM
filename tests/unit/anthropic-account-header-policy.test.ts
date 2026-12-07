@@ -5,11 +5,11 @@ import {
   isAnthropicAccountHeader,
   shouldStripAnthropicAccountHeaders,
   type AnthropicAccountHeaderPolicyKeyInfo,
-} from "@omniroute/open-sse/handlers/chatCore/upstreamAccountHeaders.ts";
+} from "@fluxgatellm/open-sse/handlers/chatCore/upstreamAccountHeaders.ts";
 import {
   buildStreamingResponseHeaders,
   type StreamingResponseHeadersMeta,
-} from "@omniroute/open-sse/handlers/chatCore/responseHeaders.ts";
+} from "@fluxgatellm/open-sse/handlers/chatCore/responseHeaders.ts";
 
 // Per-API-key policy for forwarding the
 // upstream anthropic-ratelimit-*/anthropic-organization-id headers on the

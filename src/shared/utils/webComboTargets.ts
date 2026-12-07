@@ -1,5 +1,5 @@
-import { SEARCH_PROVIDERS } from "@omniroute/open-sse/config/searchRegistry.ts";
-import { WEB_FETCH_PROVIDERS } from "@omniroute/open-sse/config/webFetchProviders.ts";
+import { SEARCH_PROVIDERS } from "@fluxgatellm/open-sse/config/searchRegistry.ts";
+import { WEB_FETCH_PROVIDERS } from "@fluxgatellm/open-sse/config/webFetchProviders.ts";
 
 export interface WebComboTarget {
   id: "web" | "fetch";

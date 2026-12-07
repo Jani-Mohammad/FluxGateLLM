@@ -1,4 +1,4 @@
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 import { NextResponse } from "next/server";
 import type { z } from "zod";
 import { KeyTemplateError } from "@/lib/db/keyTemplates/errors.ts";

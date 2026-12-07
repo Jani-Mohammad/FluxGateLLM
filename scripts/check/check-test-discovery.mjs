@@ -25,7 +25,7 @@
 // Limitações documentadas:
 //  - Vitest exclude deve ser literal; expressões dinâmicas falham fechadas.
 //  - Quarentena tem coletor separado e nunca conta como execução ativa/saudável.
-//  - @omniroute/* ficam fora do walk (têm CI próprio: opencode-*-ci.yml).
+//  - @fluxgatellm/* ficam fora do walk (têm CI próprio: opencode-*-ci.yml).
 import fs from "node:fs";
 import path from "node:path";
 

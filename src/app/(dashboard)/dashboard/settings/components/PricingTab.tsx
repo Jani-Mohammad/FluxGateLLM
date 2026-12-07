@@ -2,8 +2,8 @@
 
 import { useState, useEffect, useCallback, useMemo } from "react";
 import { useTranslations } from "next-intl";
-import { EmptyState } from "@omniroute/ui-kit/empty-state";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { EmptyState } from "@fluxgatellm/ui-kit/empty-state";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import {
   Table,
   TableBody,
@@ -11,7 +11,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { Badge, Card, Button, Input, NumberInput, whenNumber } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import ProviderIcon from "@/shared/components/ProviderIcon";

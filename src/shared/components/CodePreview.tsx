@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 import {
   CodePreview as KitCodePreview,
   type CodePreviewProps,
-} from "@omniroute/ui-kit/code-preview";
+} from "@fluxgatellm/ui-kit/code-preview";
 
 const plainText = (value: React.ReactNode) =>
   typeof value === "string" && value.trim() !== "" ? value : undefined;

@@ -1,8 +1,8 @@
 import {
   isUserCallableAntigravityModelId,
   toClientAntigravityModelId,
-} from "@omniroute/open-sse/config/antigravityModelAliases.ts";
-import { isUserVisibleAgyQuotaModelId } from "@omniroute/open-sse/config/agyModels.ts";
+} from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
+import { isUserVisibleAgyQuotaModelId } from "@fluxgatellm/open-sse/config/agyModels.ts";
 
 type JsonRecord = Record<string, unknown>;
 

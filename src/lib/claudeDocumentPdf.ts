@@ -3,7 +3,7 @@
  * modality row. Opus, Sonnet and Haiku generations 4 and 5, plus Fable and
  * Mythos. Claude 3 and earlier stay on the vision-only fallback.
  */
-import { ciTransportSupportsInput } from "@omniroute/open-sse/utils/ciTransportInput.ts";
+import { ciTransportSupportsInput } from "@fluxgatellm/open-sse/utils/ciTransportInput.ts";
 
 const VISION_PDF_PROVIDERS = new Set(["openai", "claude", "anthropic", "gemini", "vertex"]);
 

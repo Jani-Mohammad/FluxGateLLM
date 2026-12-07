@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useFormatter, useTranslations } from "next-intl";
-import { Slider } from "@omniroute/ui-kit/slider";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 import {
   Button,
   Card,

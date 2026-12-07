@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { SectionHeader } from "@omniroute/ui-kit/page-header";
+import { SectionHeader } from "@fluxgatellm/ui-kit/page-header";
 import { Badge, Button, ProviderCardGrid } from "@/shared/components";
 import { computeNextBlockedProviders } from "@/shared/utils/noAuthProviders";
 import type { ProviderEntry } from "../providerPageUtils";

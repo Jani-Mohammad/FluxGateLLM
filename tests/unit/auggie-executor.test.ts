@@ -16,7 +16,7 @@ import path from "node:path";
 import { writeNodeCliFixture } from "../helpers/nodeCliFixture.ts";
 
 const { AuggieExecutor, buildAuggiePrompt, resolveAuggieBin, resolveAuggieModel } =
-  await import("@omniroute/open-sse/executors/auggie");
+  await import("@fluxgatellm/open-sse/executors/auggie");
 
 const TMP_DIR = fs.mkdtempSync(path.join(os.tmpdir(), "omniroute-auggie-test-"));
 
@@ -456,7 +456,7 @@ test("buildUrl/buildHeaders/transformRequest match the CLI-passthrough shape", (
 
 test("initAuggieModels discovers models from `auggie model list` output", async () => {
   const { initAuggieModels, resolveAuggieModel, __resetAuggieModels } =
-    await import("@omniroute/open-sse/executors/auggie");
+    await import("@fluxgatellm/open-sse/executors/auggie");
   __resetAuggieModels(); // wipe stale cache from previous tests
   const bin = writeFakeBin(
     "fake-auggie-list.sh",
@@ -476,7 +476,7 @@ test("initAuggieModels discovers models from `auggie model list` output", async 
 });
 
 test("execute() spawns a model discovered via auto-fetch", async () => {
-  const { __resetAuggieModels } = await import("@omniroute/open-sse/executors/auggie");
+  const { __resetAuggieModels } = await import("@fluxgatellm/open-sse/executors/auggie");
   __resetAuggieModels();
   const bin = writeFakeBin(
     "fake-auggie-autofetch.sh",
@@ -509,7 +509,7 @@ test("execute() spawns a model discovered via auto-fetch", async () => {
 });
 
 test("initAuggieModels failure does not block execute() for a known model", async () => {
-  const { __resetAuggieModels } = await import("@omniroute/open-sse/executors/auggie");
+  const { __resetAuggieModels } = await import("@fluxgatellm/open-sse/executors/auggie");
   __resetAuggieModels();
   const bin = writeFakeBin(
     "fake-auggie-crash.sh",

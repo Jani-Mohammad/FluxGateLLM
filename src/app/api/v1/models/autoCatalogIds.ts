@@ -3,13 +3,13 @@ import {
   AUTO_SUFFIX_VARIANTS,
   AUTO_TEMPLATE_VARIANTS,
   createBuiltinAutoCombo,
-} from "@omniroute/open-sse/services/autoCombo/builtinCatalog";
-import { VALID_VARIANTS } from "@omniroute/open-sse/services/autoCombo/autoPrefix";
+} from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog";
+import { VALID_VARIANTS } from "@fluxgatellm/open-sse/services/autoCombo/autoPrefix";
 import {
   createVirtualAutoCombo,
   createVirtualAutoComboFromPrepared,
   type PreparedVirtualAutoComboInputs,
-} from "@omniroute/open-sse/services/autoCombo/virtualFactory";
+} from "@fluxgatellm/open-sse/services/autoCombo/virtualFactory";
 
 /**
  * Ids the `/v1/models` catalog advertises for the built-in auto combos.

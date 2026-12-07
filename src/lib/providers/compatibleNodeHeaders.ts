@@ -1,4 +1,4 @@
-import { applyCustomHeaders } from "@omniroute/open-sse/executors/default/customHeaders.ts";
+import { applyCustomHeaders } from "@fluxgatellm/open-sse/executors/default/customHeaders.ts";
 import {
   isAnthropicCompatibleProvider,
   isOpenAICompatibleProvider,

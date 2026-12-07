@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import Checkbox from "@/shared/components/Checkbox";
 
 const WEBHOOK_EVENTS = [

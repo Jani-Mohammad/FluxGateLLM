@@ -1,6 +1,6 @@
 "use client";
 
-import { SortableTableHead } from "@omniroute/ui-kit/data-table-shell";
+import { SortableTableHead } from "@fluxgatellm/ui-kit/data-table-shell";
 
 /**
  * Model Breakdown table for Usage analytics (#8769).
@@ -29,7 +29,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 
 interface ModelTableProps {
   byModel?: ModelBreakdownRow[] | null;

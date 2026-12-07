@@ -10,7 +10,7 @@ import {
   CODEX_PAT_REPLACEMENT_MESSAGE,
   CODEX_WHOAMI_URL,
   redactSecret,
-} from "@omniroute/open-sse/services/codexAccountHeaders.ts";
+} from "@fluxgatellm/open-sse/services/codexAccountHeaders.ts";
 
 const whoamiSchema = z
   .object({

@@ -2,8 +2,8 @@
 
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { EmptyState } from "@omniroute/ui-kit/empty-state";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { EmptyState } from "@fluxgatellm/ui-kit/empty-state";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import Icon from "@/shared/components/Icon";
 
 /**

@@ -14,10 +14,10 @@ import {
   type FreeModelBudget,
   type FreeQuotaUnit,
   type RetiredFreeRow,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { computeFreeCatalogCounts } from "@omniroute/open-sse/config/freeModelCatalog.counts.ts";
-import { FREE_TIER_TOS } from "@omniroute/open-sse/config/freeTierCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { computeFreeCatalogCounts } from "@fluxgatellm/open-sse/config/freeModelCatalog.counts.ts";
+import { FREE_TIER_TOS } from "@fluxgatellm/open-sse/config/freeTierCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { getEligibleFreeOnboardingProviders } from "@/lib/providers/freeOnboarding.ts";
 import { PROVIDER_ENDPOINTS } from "@/shared/constants/config.ts";
 import {

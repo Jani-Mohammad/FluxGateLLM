@@ -53,8 +53,8 @@ import {
   FREE_MODEL_BUDGETS,
   grantsFreeAccess,
   type FreeModelBudget,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { FREE_TIER_TOS } from "@omniroute/open-sse/config/freeTierCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { FREE_TIER_TOS } from "@fluxgatellm/open-sse/config/freeTierCatalog.ts";
 import { recordAutoExclusion } from "./autoEvaluationTrace";
 import { SYNTHETIC_NOAUTH_CONNECTION_ID } from "./resilienceCandidateFilter";
 

@@ -20,9 +20,9 @@ import {
   VIDEO_PROVIDER_IDS,
 } from "@/shared/constants/providers";
 import { partitionNoAuthEntriesByBlocked } from "@/shared/utils/noAuthProviders";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { EmptyState as KitEmptyState } from "@omniroute/ui-kit/empty-state";
-import { SectionHeader } from "@omniroute/ui-kit/page-header";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { EmptyState as KitEmptyState } from "@fluxgatellm/ui-kit/empty-state";
+import { SectionHeader } from "@fluxgatellm/ui-kit/page-header";
 import { useRouter, useSearchParams } from "next/navigation";
 import { getErrorCode, getRelativeTime } from "@/shared/utils";
 import {

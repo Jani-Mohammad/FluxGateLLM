@@ -4,7 +4,7 @@ import test from "node:test";
 import {
   RETIRED_LEDGER_SINCE,
   type FreeModelBudget,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 
 import {
   assertCatalogWave,

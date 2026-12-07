@@ -2,8 +2,8 @@ import {
   MUSE_CODE_DEVICE_GRANT,
   isMuseDcaToken,
   museCodeHeaders,
-} from "@omniroute/open-sse/config/museCode.ts";
-import { mintMuseApiKey, type MuseMintedKey } from "@omniroute/open-sse/services/museCodeAuth.ts";
+} from "@fluxgatellm/open-sse/config/museCode.ts";
+import { mintMuseApiKey, type MuseMintedKey } from "@fluxgatellm/open-sse/services/museCodeAuth.ts";
 import { MUSE_CODE_CONFIG } from "../constants/oauth";
 import {
   museResponseRecord,

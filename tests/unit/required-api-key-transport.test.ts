@@ -3,7 +3,7 @@ import { AsyncResource } from "node:async_hooks";
 import test, { type TestContext } from "node:test";
 import { setTimeout as wait } from "node:timers/promises";
 
-import { SELF_HOP_HEADER, stampOwnListenerSelfHop } from "@omniroute/open-sse/utils/selfHop.ts";
+import { SELF_HOP_HEADER, stampOwnListenerSelfHop } from "@fluxgatellm/open-sse/utils/selfHop.ts";
 
 import { createChatPipelineHarness } from "../integration/_chatPipelineHarness.ts";
 

@@ -110,7 +110,7 @@ test("A2/D: the numeric fields of settings go through the shared NumberInput ada
   // The kit component is never imported directly: the adapter passes the app locale and the
   // Field label/hint/error wiring.
   assert.deepEqual(
-    FILES.filter(({ text }) => text.includes("@omniroute/ui-kit/number-input")).map(
+    FILES.filter(({ text }) => text.includes("@fluxgatellm/ui-kit/number-input")).map(
       ({ file }) => file
     ),
     []

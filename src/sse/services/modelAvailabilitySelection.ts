@@ -6,20 +6,20 @@ import {
 import type { ProviderConnectionView } from "@/lib/db/providers/lazyConnectionView";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";
 import { isProbeContext } from "@/shared/utils/probeOrigin";
-import { getDefaultExecutor } from "@omniroute/open-sse/executors/defaultResolver.ts";
-import { hasSpecializedExecutor } from "@omniroute/open-sse/executors/index.ts";
+import { getDefaultExecutor } from "@fluxgatellm/open-sse/executors/defaultResolver.ts";
+import { hasSpecializedExecutor } from "@fluxgatellm/open-sse/executors/index.ts";
 import {
   createModelAvailabilityDispatch,
   endpointKindFromUrl,
-} from "@omniroute/open-sse/services/modelAvailabilityEvidence.ts";
+} from "@fluxgatellm/open-sse/services/modelAvailabilityEvidence.ts";
 import type {
   ModelAvailabilityConnection,
   ModelAvailabilityObservation,
   ModelAvailabilityObserver,
   ModelAvailabilityScope,
-} from "@omniroute/open-sse/utils/modelAvailabilityTypes.ts";
-import { hasModelChangingPayloadRules } from "@omniroute/open-sse/services/payloadRules.ts";
-import { getOpenAICompatibleType } from "@omniroute/open-sse/services/provider.ts";
+} from "@fluxgatellm/open-sse/utils/modelAvailabilityTypes.ts";
+import { hasModelChangingPayloadRules } from "@fluxgatellm/open-sse/services/payloadRules.ts";
+import { getOpenAICompatibleType } from "@fluxgatellm/open-sse/services/provider.ts";
 import { warn } from "../utils/logger";
 import type {
   CredentialSelectionOptions,

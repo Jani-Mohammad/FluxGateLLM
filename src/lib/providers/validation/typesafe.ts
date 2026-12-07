@@ -9,7 +9,7 @@
 import {
   evaluateSystemOneChoice,
   type SystemOneChoiceUnavailable,
-} from "@omniroute/open-sse/services/typesafe/systemOne.ts";
+} from "@fluxgatellm/open-sse/services/typesafe/systemOne.ts";
 
 export async function validateTypesafeProvider({
   apiKey,

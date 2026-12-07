@@ -12,8 +12,8 @@
  * ADD-only meta headers are attached, matching the direct route.
  */
 import { getComboByName, getCombos } from "@/lib/db/combos";
-import { resolveComboTargets } from "@omniroute/open-sse/services/combo.ts";
-import { parseSpeechModel, getSpeechProvider } from "@omniroute/open-sse/config/audioRegistry.ts";
+import { resolveComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
+import { parseSpeechModel, getSpeechProvider } from "@fluxgatellm/open-sse/config/audioRegistry.ts";
 import { resolveDynamicAudioProviders } from "@/app/api/v1/_shared/audioProviderNodes";
 import {
   getProviderCredentialsWithQuotaPreflight,
@@ -26,13 +26,13 @@ import {
   isKeyScopeBlockedCredentials,
   keylessProviderRejection,
   type ComboKeyScope,
-} from "@omniroute/open-sse/services/comboKeyScope.ts";
-import { handleAudioSpeech } from "@omniroute/open-sse/handlers/audioSpeech.ts";
+} from "@fluxgatellm/open-sse/services/comboKeyScope.ts";
+import { handleAudioSpeech } from "@fluxgatellm/open-sse/handlers/audioSpeech.ts";
 import { accountSpeechResponse } from "@/lib/usage/speechRequestAccounting";
 import { generateRequestId } from "@/shared/utils/requestId";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   isTerminalMediaFailure,
   narrowMediaConnectionScope,

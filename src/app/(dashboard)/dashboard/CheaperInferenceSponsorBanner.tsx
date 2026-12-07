@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
-import { Button as KitButton } from "@omniroute/ui-kit/button";
+import { Button as KitButton } from "@fluxgatellm/ui-kit/button";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Icon from "@/shared/components/Icon";

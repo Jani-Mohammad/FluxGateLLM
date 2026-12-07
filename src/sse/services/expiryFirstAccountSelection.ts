@@ -28,7 +28,7 @@ import {
   resolveExpiryFirstConfig,
   resolveExpiryFirstDeadline,
   scoreExpiryFirstQuota,
-} from "@omniroute/open-sse/services/combo/quotaScoring.ts";
+} from "@fluxgatellm/open-sse/services/combo/quotaScoring.ts";
 
 interface QuotaCacheView {
   provider?: string;

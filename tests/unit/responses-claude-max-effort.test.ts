@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { resetDbInstance } from "@/lib/db/core.ts";
-import { openaiResponsesToOpenAIRequest } from "@omniroute/open-sse/translator/request/openai-responses.ts";
-import { normalizeResponsesReasoningEffort } from "@omniroute/open-sse/translator/request/openai-responses/helpers.ts";
-import { FORMATS } from "@omniroute/open-sse/translator/formats.ts";
-import { translateRequest } from "@omniroute/open-sse/translator/index.ts";
+import { openaiResponsesToOpenAIRequest } from "@fluxgatellm/open-sse/translator/request/openai-responses.ts";
+import { normalizeResponsesReasoningEffort } from "@fluxgatellm/open-sse/translator/request/openai-responses/helpers.ts";
+import { FORMATS } from "@fluxgatellm/open-sse/translator/formats.ts";
+import { translateRequest } from "@fluxgatellm/open-sse/translator/index.ts";
 
 test.after(() => resetDbInstance());
 

@@ -10,7 +10,7 @@ import React, { act } from "react";
 import { createRoot } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { createPortal } from "react-dom";
-import { TableBody, TableCell, TableRow } from "@omniroute/ui-kit/table";
+import { TableBody, TableCell, TableRow } from "@fluxgatellm/ui-kit/table";
 
 const cleanups: Array<() => void> = [];
 

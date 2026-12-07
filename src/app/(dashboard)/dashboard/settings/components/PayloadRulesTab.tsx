@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useId, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { Field } from "@omniroute/ui-kit/field";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import { Badge, Card, Button, Textarea } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 

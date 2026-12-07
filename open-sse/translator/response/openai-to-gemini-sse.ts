@@ -27,7 +27,7 @@
  * Ported from upstream decolua/9router#225 by @SteelMorgan.
  */
 
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   chargeRetained,
   isRetainedBudgetExceeded,

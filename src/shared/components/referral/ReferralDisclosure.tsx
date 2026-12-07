@@ -1,6 +1,6 @@
 "use client";
 
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import { useTranslations } from "next-intl";
 import { useId } from "react";
 

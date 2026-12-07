@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { getTeam } from "@/lib/db/teams";
 import { getTeamUsageReport } from "@/lib/db/teamUsageAnalytics";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 
 type RouteParams = { params: Promise<{ id: string }> };
 export const dynamic = "force-dynamic";

@@ -1,4 +1,4 @@
-import { isAccountDeactivated } from "@omniroute/open-sse/services/accountFallback.ts";
+import { isAccountDeactivated } from "@fluxgatellm/open-sse/services/accountFallback.ts";
 
 export type GeminiProjectBlock =
   "gemini_free_tier_ineligible" | "gemini_prepay_depleted" | "gemini_monthly_spend_cap";

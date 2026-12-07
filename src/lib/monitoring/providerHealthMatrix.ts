@@ -4,9 +4,9 @@ import { getSyncedAvailableModelsByConnection } from "@/lib/db/models";
 import { getProviderConnections } from "@/lib/db/providers";
 import { getDbInstance } from "@/lib/db/core";
 import { getAllCircuitBreakerStatuses } from "@/shared/utils/circuitBreaker";
-import { getAllModelLockouts } from "@omniroute/open-sse/services/accountFallback";
-import { resolveProviderAlias } from "@omniroute/open-sse/services/model";
-import { getWebSessionPoolHealth } from "@omniroute/open-sse/services/webSessionPoolHealth";
+import { getAllModelLockouts } from "@fluxgatellm/open-sse/services/accountFallback";
+import { resolveProviderAlias } from "@fluxgatellm/open-sse/services/model";
+import { getWebSessionPoolHealth } from "@fluxgatellm/open-sse/services/webSessionPoolHealth";
 import { createHealthSnapshotCache } from "./healthSnapshotCache";
 
 type JsonRecord = Record<string, unknown>;

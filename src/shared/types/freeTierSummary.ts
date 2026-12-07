@@ -1,4 +1,4 @@
-import type { FreeModelBudget, FreeModelTotals } from "@omniroute/open-sse/config/freeModelCatalog";
+import type { FreeModelBudget, FreeModelTotals } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 
 export interface FreeTierSummarySource {
   kind: "release" | "radar";

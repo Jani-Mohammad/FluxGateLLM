@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { CORS_HEADERS } from "@/shared/utils/cors";
 import { radarRouteGate } from "./routeGate";
 import { radarSyncBodyError, validateRadarSyncBody } from "./syncRequest";

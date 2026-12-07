@@ -29,7 +29,7 @@
  */
 
 import { CORS_HEADERS, handleCorsOptions } from "@/shared/utils/cors";
-import { stripSensitiveResponseHeaders } from "@omniroute/open-sse/utils/upstreamResponseHeaders";
+import { stripSensitiveResponseHeaders } from "@fluxgatellm/open-sse/utils/upstreamResponseHeaders";
 import { createInjectionGuard } from "@/middleware/promptInjectionGuard";
 import { wouldRefuseAgent } from "@/lib/guardrails/agentGuard/enforcement";
 import * as log from "@/sse/utils/logger";
@@ -38,8 +38,8 @@ import {
   buildErrorBody,
   parseUpstreamError,
   sanitizeErrorMessage,
-} from "@omniroute/open-sse/utils/error";
-import { getProviderPluginManifestHeader } from "@omniroute/open-sse/config/providerPluginManifestUrl.ts";
+} from "@fluxgatellm/open-sse/utils/error";
+import { getProviderPluginManifestHeader } from "@fluxgatellm/open-sse/config/providerPluginManifestUrl.ts";
 import { z } from "zod";
 import {
   checkIpRateLimit,
@@ -127,7 +127,7 @@ export async function POST(request: Request) {
   try {
     // 1. Auth + rate limit — duplicated from the TS route so this route is
     //    standalone (we don't import the relay handler to keep the import
-    //    graph from pulling in 30MB of @omniroute/open-sse when the user
+    //    graph from pulling in 30MB of @fluxgatellm/open-sse when the user
     //    is only using the sidecar path).
     const rawToken = extractToken(request);
     if (!rawToken) {

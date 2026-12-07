@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createProviderConnection } from "@/lib/db/providers";
 import { resetDbInstance } from "@/lib/db/core";
 import { callVisionModel, type VisionModelConfig } from "@/lib/guardrails/visionBridgeHelpers";
-import { isModelLocked } from "@omniroute/open-sse/services/accountFallback.ts";
+import { isModelLocked } from "@fluxgatellm/open-sse/services/accountFallback.ts";
 test.after(() => resetDbInstance());
 test("#18268: model-scoped 400 locks the Vision Bridge model and fallback continues", async () => {
   const connection = await createProviderConnection({

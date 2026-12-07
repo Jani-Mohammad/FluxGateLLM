@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { getWebSessionPoolHealth } from "@omniroute/open-sse/services/webSessionPoolHealth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { getWebSessionPoolHealth } from "@fluxgatellm/open-sse/services/webSessionPoolHealth";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 export const dynamic = "force-dynamic";
 

@@ -1,4 +1,4 @@
-import type { CompressionEngineId } from "@omniroute/open-sse/services/compression/types.ts";
+import type { CompressionEngineId } from "@fluxgatellm/open-sse/services/compression/types.ts";
 import type { ApiKeyCodexServiceMode } from "../../../shared/constants/codexServiceMode";
 import type { AccessSchedule, RateLimitRule } from "./types";
 import { normalizeModelAccessUpdate, type ModelAccessMode } from "./modelAccessMode";

@@ -55,8 +55,8 @@ const SELF_VARIANT =
   /^(sm|md|lg|xl|2xl|max-(sm|md|lg|xl|2xl)|dark|hover|focus|focus-visible|active|disabled|group-hover|rtl|ltr)$/;
 
 const KIT_TABLE_SOURCES = new Set([
-  "@omniroute/ui-kit/table",
-  "@omniroute/ui-kit/data-table-shell",
+  "@fluxgatellm/ui-kit/table",
+  "@fluxgatellm/ui-kit/data-table-shell",
 ]);
 const KIT_TABLE_TAGS = new Set(["TableCell", "TableHead", "SortableTableHead"]);
 const isButtonAdapterSource = (source: string) =>
@@ -310,7 +310,7 @@ test("the detector flags dead classes and leaves working ones", () => {
     deadClassesIn(
       path.join(ROOT, "src/app/sample.tsx"),
       `import Button from "@/shared/components/Button";
-       import { TableCell, TableHead } from "@omniroute/ui-kit/table";
+       import { TableCell, TableHead } from "@fluxgatellm/ui-kit/table";
        export const x = (${jsx});`
     ).map((hit) => hit.replace(/^\S+ /, ""));
 

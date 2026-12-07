@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useState, useEffect, useCallback } from "react";
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Slider } from "@omniroute/ui-kit/slider";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Badge from "@/shared/components/Badge";

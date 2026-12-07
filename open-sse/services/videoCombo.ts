@@ -17,10 +17,10 @@
  */
 import type { PrepareFalInput } from "../handlers/fal/compatibility.ts";
 import { getComboByName, getCombos } from "@/lib/db/combos";
-import { resolveComboTargets } from "@omniroute/open-sse/services/combo.ts";
-import { getVideoProvider } from "@omniroute/open-sse/config/videoRegistry.ts";
-import type { VideoMediaSink } from "@omniroute/open-sse/handlers/videoGeneration/job.ts";
-import { resolveVideoCredentialProvider } from "@omniroute/open-sse/handlers/videoGeneration/googleFlow.ts";
+import { resolveComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
+import { getVideoProvider } from "@fluxgatellm/open-sse/config/videoRegistry.ts";
+import type { VideoMediaSink } from "@fluxgatellm/open-sse/handlers/videoGeneration/job.ts";
+import { resolveVideoCredentialProvider } from "@fluxgatellm/open-sse/handlers/videoGeneration/googleFlow.ts";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,
@@ -30,8 +30,8 @@ import {
   isKeyScopeBlockedCredentials,
   scopeComboTargetsForKey,
   type ComboKeyScope,
-} from "@omniroute/open-sse/services/comboKeyScope.ts";
-import { handleVideoGeneration } from "@omniroute/open-sse/handlers/videoGeneration.ts";
+} from "@fluxgatellm/open-sse/services/comboKeyScope.ts";
+import { handleVideoGeneration } from "@fluxgatellm/open-sse/handlers/videoGeneration.ts";
 import {
   isMediaGenerationFailure,
   promptRequiredResponse,
@@ -45,8 +45,8 @@ import {
 } from "@/app/api/v1/_shared/videoModelResolution";
 import type { VideoModelTarget } from "@/app/api/v1/_shared/videoModelResolution";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import * as logger from "@/sse/utils/logger";
 import { projectComboForEndpoint } from "./combo/endpointCapabilities.ts";
 import { orderCapabilityTargets } from "./combo/capabilityTargetOrder.ts";

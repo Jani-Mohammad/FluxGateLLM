@@ -51,7 +51,7 @@ export const SECRET_SCAN_DIRS = [
   "electron",
   "scripts",
   "packages",
-  "@omniroute",
+  "@fluxgatellm",
   "deploy",
   "docker",
   ".github",

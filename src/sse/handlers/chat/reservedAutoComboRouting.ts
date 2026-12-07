@@ -1,4 +1,4 @@
-import { getImageModelEntry, isImageOnlyModel } from "@omniroute/open-sse/config/imageRegistry.ts";
+import { getImageModelEntry, isImageOnlyModel } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
 import { isReservedComboName } from "@/lib/combos/autoNames";
 import { getComboByName } from "@/lib/db/combos";
 import { getRequestedModelEndpointMismatch } from "@/lib/providerModels/modelEndpointGuard";

@@ -1,5 +1,5 @@
-import { kiroApiKeyRuntimeHost } from "@omniroute/open-sse/services/kiroRegion.ts";
-import { buildKiroIdentityHeaders } from "@omniroute/open-sse/shared/kiroIdentity.ts";
+import { kiroApiKeyRuntimeHost } from "@fluxgatellm/open-sse/services/kiroRegion.ts";
+import { buildKiroIdentityHeaders } from "@fluxgatellm/open-sse/shared/kiroIdentity.ts";
 
 // Kiro runtime probe — falls back to a generateAssistantResponse call when an API key
 // cannot list profiles. Extracted from validation.ts (god-file decomposition) — top-level

@@ -7,7 +7,7 @@ const { default: NotificationToast, toToastText } =
   await import("@/shared/components/NotificationToast");
 const { useNotificationStore } = await import("@/store/notificationStore");
 const { default: Modal } = await import("@/shared/components/Modal");
-const { dismissToast } = await import("@omniroute/ui-kit/toast");
+const { dismissToast } = await import("@fluxgatellm/ui-kit/toast");
 
 afterEach(() => {
   cleanup();

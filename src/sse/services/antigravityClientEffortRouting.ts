@@ -1,7 +1,7 @@
 import {
   isAntigravityClientEffortModel,
   planAntigravityClientEffortRoute,
-} from "@omniroute/open-sse/config/antigravityClientEffort.ts";
+} from "@fluxgatellm/open-sse/config/antigravityClientEffort.ts";
 import {
   getCustomModels,
   getFreshAntigravityModelsForConnection,

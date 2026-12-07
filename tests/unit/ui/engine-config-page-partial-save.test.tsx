@@ -10,11 +10,11 @@ import {
   aggressiveEngine,
   liteEngine,
   ultraEngine,
-} from "@omniroute/open-sse/services/compression/engines/cavemanAdapter.ts";
+} from "@fluxgatellm/open-sse/services/compression/engines/cavemanAdapter.ts";
 import {
   DEFAULT_AGGRESSIVE_CONFIG,
   DEFAULT_ULTRA_CONFIG,
-} from "@omniroute/open-sse/services/compression/types.ts";
+} from "@fluxgatellm/open-sse/services/compression/types.ts";
 
 type Settings = Record<string, unknown>;
 

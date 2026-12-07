@@ -4,8 +4,8 @@
 
 import { useState, useEffect, useCallback } from "react";
 
-import { PageHeader, SectionHeader } from "@omniroute/ui-kit/page-header";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { PageHeader, SectionHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";
 import IconChip from "@/shared/components/IconChip";

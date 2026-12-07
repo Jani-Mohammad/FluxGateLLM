@@ -2,7 +2,7 @@ import {
   clearRecoveredProviderState,
   getProviderCredentialsWithQuotaPreflight,
 } from "@/sse/services/auth";
-import { buildErrorBody, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { CORS_HEADERS, handleCorsOptions } from "@/shared/utils/cors";
 import {
   enforceApiKeyPolicyWithScope,

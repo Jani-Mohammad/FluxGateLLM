@@ -4,9 +4,9 @@ import {
   SYNTX_FALLBACK_MODELS,
   discoverSyntxModels,
   type SyntxCatalogModel,
-} from "@omniroute/open-sse/services/syntxModels.ts";
-import { looksLikeJwt, resolveSyntxToken } from "@omniroute/open-sse/services/syntxAuth.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+} from "@fluxgatellm/open-sse/services/syntxModels.ts";
+import { looksLikeJwt, resolveSyntxToken } from "@fluxgatellm/open-sse/services/syntxAuth.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   toDiscoveryFailure,
   type DiscoveryFailure,

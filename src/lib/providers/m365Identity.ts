@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { parseM365PastedCredential } from "@omniroute/open-sse/utils/m365Credentials.ts";
+import { parseM365PastedCredential } from "@fluxgatellm/open-sse/utils/m365Credentials.ts";
 import { providerSpecificSecretKeysIn } from "@/lib/db/providers/providerSpecificDataSecrets";
 
 const guid = z.string().regex(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i);

@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { formatTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog";
+import { formatTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 
 import { resolveReferralPresentation } from "@/lib/radar/promotionsCompute";
 import { localizePromotionText, type RadarPromotion } from "@/lib/radar/promotionsSchema";

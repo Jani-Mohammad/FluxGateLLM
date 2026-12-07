@@ -206,7 +206,7 @@ const ERROR_HELPER_IMPORT_STATEMENT = new RegExp(
   String.raw`import\s*(?:type\s*)?\{([^}]*)\}\s*from\s*["'][^"']*` +
     ERROR_HELPER_MODULES +
     String.raw`(?:\.[tj]s)?["']` +
-    String.raw`|import\s*(?:type\s*)?\{([^}]*)\}\s*from\s*["']@omniroute/open-sse/utils/error(?:\.[tj]s)?["']`,
+    String.raw`|import\s*(?:type\s*)?\{([^}]*)\}\s*from\s*["']@fluxgatellm/open-sse/utils/error(?:\.[tj]s)?["']`,
   "g"
 );
 

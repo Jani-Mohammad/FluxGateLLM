@@ -2,13 +2,13 @@ import { KIRO_CONFIG, assertValidAwsRegion } from "../constants/oauth";
 import {
   buildExternalIdpRefreshParams,
   isExternalIdpAuthMethod,
-} from "@omniroute/open-sse/services/kiroExternalIdp.ts";
+} from "@fluxgatellm/open-sse/services/kiroExternalIdp.ts";
 import {
   KIRO_API_KEY_AUTO_REGION,
   KIRO_PROFILE_REGIONS,
   kiroApiKeyRuntimeHost,
-} from "@omniroute/open-sse/services/kiroRegion.ts";
-import { buildKiroIdentityHeaders } from "@omniroute/open-sse/shared/kiroIdentity.ts";
+} from "@fluxgatellm/open-sse/services/kiroRegion.ts";
+import { buildKiroIdentityHeaders } from "@fluxgatellm/open-sse/shared/kiroIdentity.ts";
 
 /**
  * Kiro OAuth Service

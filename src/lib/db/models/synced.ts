@@ -1,6 +1,6 @@
-import { isRetiredGitHubCopilotModelId } from "@omniroute/open-sse/config/providers/registry/github/retiredModels.ts";
-import { readDotHooshFormats } from "@omniroute/open-sse/config/providers/registry/dothoosh/index.ts";
-import { isUnverifiedCheaperInferenceBatchVariant } from "@omniroute/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
+import { isRetiredGitHubCopilotModelId } from "@fluxgatellm/open-sse/config/providers/registry/github/retiredModels.ts";
+import { readDotHooshFormats } from "@fluxgatellm/open-sse/config/providers/registry/dothoosh/index.ts";
+import { isUnverifiedCheaperInferenceBatchVariant } from "@fluxgatellm/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
 import type { VertexModelMetadataProvenance } from "@/lib/providerModels/vertexModelMetadata";
 
 import { asRecord, toNonEmptyString } from "./shared";

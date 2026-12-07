@@ -1,4 +1,4 @@
-import type { CompressionStats } from "@omniroute/open-sse/services/compression/types";
+import type { CompressionStats } from "@fluxgatellm/open-sse/services/compression/types";
 import Badge from "@/shared/components/Badge";
 
 export interface CompressionAnnotationProps {

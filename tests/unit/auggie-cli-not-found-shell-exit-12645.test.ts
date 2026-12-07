@@ -5,10 +5,10 @@ import os from "node:os";
 import path from "node:path";
 import { writeNodeCliFixture } from "../helpers/nodeCliFixture.ts";
 
-import type { ExecuteInput } from "@omniroute/open-sse/executors/base";
+import type { ExecuteInput } from "@fluxgatellm/open-sse/executors/base";
 
 const { AuggieExecutor, __resetAuggieModels } =
-  await import("@omniroute/open-sse/executors/auggie");
+  await import("@fluxgatellm/open-sse/executors/auggie");
 
 function makeFakeAuggieBin(dir: string, stderrLine: string): string {
   return writeNodeCliFixture(

@@ -1,7 +1,7 @@
 "use client";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import { useTranslations } from "next-intl";
-import { Kbd, KbdGroup } from "@omniroute/ui-kit/kbd";
+import { Kbd, KbdGroup } from "@fluxgatellm/ui-kit/kbd";
 import { Modal } from "@/shared/components";
 
 type AdaptaTutorialModalProps = {

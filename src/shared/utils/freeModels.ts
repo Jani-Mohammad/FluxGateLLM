@@ -1,4 +1,4 @@
-import { FREE_MODEL_BUDGETS, grantsFreeAccess } from "@omniroute/open-sse/config/freeModelCatalog";
+import { FREE_MODEL_BUDGETS, grantsFreeAccess } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 import {
   getProviderById,
   isAnthropicCompatibleProvider,

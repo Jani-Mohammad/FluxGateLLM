@@ -2,8 +2,8 @@
 
 import { forwardRef, useCallback, useId, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
-import { Input as KitInput, type InputSize } from "@omniroute/ui-kit/input";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { Input as KitInput, type InputSize } from "@fluxgatellm/ui-kit/input";
 import { cn } from "@/shared/utils/cn";
 import Icon from "./Icon";
 

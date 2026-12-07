@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { getProviderModels } from "@omniroute/open-sse/config/providerModels.ts";
-import { getClaudeCodeDefaultModels } from "@omniroute/open-sse/config/providerRegistry";
-import { resolveWildcardAlias } from "@omniroute/open-sse/services/wildcardRouter.ts";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { getProviderModels } from "@fluxgatellm/open-sse/config/providerModels.ts";
+import { getClaudeCodeDefaultModels } from "@fluxgatellm/open-sse/config/providerRegistry";
+import { resolveWildcardAlias } from "@fluxgatellm/open-sse/services/wildcardRouter.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { syncToCloud } from "@/lib/cloudSync";
 import { createCombo, getComboByNameInsensitive, getCombos } from "@/lib/db/combos";

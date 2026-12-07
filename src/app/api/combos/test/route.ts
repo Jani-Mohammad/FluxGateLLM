@@ -14,21 +14,21 @@ import {
   chatProbeLeavesNoConversation,
   isChatProbeRefusal,
 } from "@/lib/providers/chatProbePolicy";
-import { resolveNestedComboTargets } from "@omniroute/open-sse/services/combo.ts";
-import type { ComboLike, ResolvedComboTarget } from "@omniroute/open-sse/services/combo/types.ts";
+import { resolveNestedComboTargets } from "@fluxgatellm/open-sse/services/combo.ts";
+import type { ComboLike, ResolvedComboTarget } from "@fluxgatellm/open-sse/services/combo/types.ts";
 import {
   buildJevComboTestSummary,
   type JevComboTestSummary,
-} from "@omniroute/open-sse/services/combo/jevTestSummary.ts";
-import { TYPESAFE_PROVIDER_ID } from "@omniroute/open-sse/services/typesafe/systemOne.ts";
+} from "@fluxgatellm/open-sse/services/combo/jevTestSummary.ts";
+import { TYPESAFE_PROVIDER_ID } from "@fluxgatellm/open-sse/services/typesafe/systemOne.ts";
 import { getProviderCredentials } from "@/sse/services/auth";
 import { getCachedSettings } from "@/lib/db/readCache";
 import { resolveResilienceSettings } from "@/lib/resilience/settings";
 import { testComboSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
-import { ownListenerSelfHopToken, SELF_HOP_HEADER } from "@omniroute/open-sse/utils/selfHop";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
+import { ownListenerSelfHopToken, SELF_HOP_HEADER } from "@fluxgatellm/open-sse/utils/selfHop";
 import { isAutoComboId, materializeAutoCombo } from "@/lib/combos/autoVirtual";
 import type { ComboRecord } from "@/domain/persistence/comboRepositories";
 

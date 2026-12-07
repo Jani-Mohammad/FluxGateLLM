@@ -17,8 +17,8 @@
  * clock; the DB claim (see src/lib/db/codexWakeups.ts) keeps two processes from running
  * the same task. No tasks exist until the operator creates one.
  */
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getProviderConnectionById } from "@/lib/db/providers";
 import {
   claimCodexWakeupRun,

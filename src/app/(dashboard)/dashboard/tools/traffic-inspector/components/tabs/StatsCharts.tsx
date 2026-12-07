@@ -2,8 +2,8 @@
 
 import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip } from "recharts";
 import { useTranslations } from "next-intl";
-import { chartTheme } from "@omniroute/ui-kit/chart-theme";
-import { LineChart } from "@omniroute/ui-kit/reporting-charts";
+import { chartTheme } from "@fluxgatellm/ui-kit/chart-theme";
+import { LineChart } from "@fluxgatellm/ui-kit/reporting-charts";
 import type { InterceptedRequest } from "@/mitm/inspector/types";
 import Card from "@/shared/components/Card";
 

@@ -1,4 +1,4 @@
-import { getCodexClientVersion } from "@omniroute/open-sse/config/codexClient.ts";
+import { getCodexClientVersion } from "@fluxgatellm/open-sse/config/codexClient.ts";
 import type { SyncedAvailableModel } from "@/lib/db/models";
 import {
   compareCodexDiscoveryVersions,

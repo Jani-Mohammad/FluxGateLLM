@@ -1,6 +1,6 @@
 import { setCredentialHealth } from "@/lib/credentialHealth/cache";
-import { recoverKeyHealth } from "@omniroute/open-sse/services/apiKeyRotator.ts";
-import { isPassiveCodex } from "@omniroute/open-sse/services/tokenRefresh.ts";
+import { recoverKeyHealth } from "@fluxgatellm/open-sse/services/apiKeyRotator.ts";
+import { isPassiveCodex } from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
 import { applyDetectedControlUpdate, type ApiKeyValidationResult } from "./apiKeyTestResult";
 
 interface ConnectionHealthSnapshot {

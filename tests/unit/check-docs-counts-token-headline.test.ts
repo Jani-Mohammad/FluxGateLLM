@@ -17,7 +17,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { formatTokenHeadline as formatCatalogTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog.ts";
+import { formatTokenHeadline as formatCatalogTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 
 type TokenKind =
   "headline:steady" | "headline:first" | "rowSum:live" | "rowSum:total" | "retiredShare";

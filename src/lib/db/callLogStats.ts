@@ -1,10 +1,10 @@
 import { logicalCallSql, logicalCallWhere } from "./logicalCallSql";
 import { getDbInstance } from "./core";
-import { ERROR_TYPE_CONTRACT } from "@omniroute/open-sse/services/errorClassifier.ts";
+import { ERROR_TYPE_CONTRACT } from "@fluxgatellm/open-sse/services/errorClassifier.ts";
 import {
   SEARCH_CREDENTIAL_FALLBACKS,
   SEARCH_PROVIDERS,
-} from "@omniroute/open-sse/config/searchRegistry.ts";
+} from "@fluxgatellm/open-sse/config/searchRegistry.ts";
 import { foldUsageRowsByFamily } from "@/lib/providerFamilyAgg";
 import { NOAUTH_PROVIDERS } from "@/shared/constants/providers/noauth";
 import { isFeatureFlagEnabled } from "@/shared/utils/featureFlags";

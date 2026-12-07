@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 
 import { getDbInstance } from "./core";
 import { disableWebhooksWithHighFailures, recordWebhookDelivery } from "./webhooks";

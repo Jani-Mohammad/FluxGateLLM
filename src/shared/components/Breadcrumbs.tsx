@@ -21,7 +21,7 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "@omniroute/ui-kit/breadcrumb";
+} from "@fluxgatellm/ui-kit/breadcrumb";
 import { breadcrumbLabelRefs, routeHasPage } from "@/shared/utils/breadcrumbTrail";
 import { decodeRouteParam } from "@/shared/utils/decodeRouteParam";
 

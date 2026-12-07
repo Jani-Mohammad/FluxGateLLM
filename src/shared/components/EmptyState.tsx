@@ -5,7 +5,7 @@ import {
   EmptyState as KitEmptyState,
   type EmptyStateBorder,
   type EmptyStateLayout,
-} from "@omniroute/ui-kit/empty-state";
+} from "@fluxgatellm/ui-kit/empty-state";
 import Button from "./Button";
 import Icon from "./Icon";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import { Card, Button, Input, Toggle, Modal } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { AI_PROVIDERS } from "@/shared/constants/providers";

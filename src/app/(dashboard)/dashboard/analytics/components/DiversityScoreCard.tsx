@@ -2,8 +2,8 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-import { Progress } from "@omniroute/ui-kit/progress";
-import { RadialMeter } from "@omniroute/ui-kit/radial-meter";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
+import { RadialMeter } from "@fluxgatellm/ui-kit/radial-meter";
 
 import Icon from "@/shared/components/Icon";
 import Badge from "@/shared/components/Badge";

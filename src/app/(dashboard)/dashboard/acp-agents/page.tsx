@@ -2,8 +2,8 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";
 import { Card, Button, Input } from "@/shared/components";

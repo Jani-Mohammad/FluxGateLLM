@@ -1,4 +1,4 @@
-import { handleRerank } from "@omniroute/open-sse/handlers/rerank.ts";
+import { handleRerank } from "@fluxgatellm/open-sse/handlers/rerank.ts";
 import { recordModalCallCost } from "@/domain/costRules";
 import { MODAL_LEDGER_SERVICE_TIER } from "@/lib/db/costLedger";
 import { getRequestedModelEndpointMismatch } from "@/lib/providerModels/modelEndpointGuard";
@@ -7,9 +7,9 @@ import {
   clearRecoveredProviderState,
 } from "@/sse/services/auth";
 import { withInjectionGuard } from "@/middleware/promptInjectionGuard";
-import { parseRerankModel } from "@omniroute/open-sse/config/rerankRegistry.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { parseRerankModel } from "@fluxgatellm/open-sse/config/rerankRegistry.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import {
   createComboTargetKeyGate,
@@ -32,12 +32,12 @@ import { saveCallLog } from "@/lib/usageDb";
 import { recordSpecialtyRequestUsage } from "@/lib/usage/specialtyRequestAccounting";
 import { attachOmniRouteMetaHeaders } from "@/domain/omnirouteResponseMeta";
 import { generateRequestId } from "@/shared/utils/requestId";
-import { CORS_HEADERS } from "@omniroute/open-sse/utils/cors.ts";
-import { deriveRerankProviderForChatProvider } from "@omniroute/open-sse/config/rerankRegistry.ts";
+import { CORS_HEADERS } from "@fluxgatellm/open-sse/utils/cors.ts";
+import { deriveRerankProviderForChatProvider } from "@fluxgatellm/open-sse/config/rerankRegistry.ts";
 import { resolveAlibabaQwen3RerankUrl } from "@/shared/constants/alibabaProviderRegions";
 import { getComboByName, getCombos } from "@/lib/db/combos";
 import { getUserDatabaseSettings } from "@/lib/db/databaseSettings";
-import { handleComboChat } from "@omniroute/open-sse/services/combo.ts";
+import { handleComboChat } from "@fluxgatellm/open-sse/services/combo.ts";
 import * as log from "@/sse/utils/logger";
 
 /**
@@ -195,7 +195,7 @@ export async function handleValidatedRerankRequestBody(
     const prefix = body.model.split("/")[0];
     if (prefix && prefix !== body.model) {
       try {
-        const { REGISTRY } = await import("@omniroute/open-sse/config/providerRegistry.ts");
+        const { REGISTRY } = await import("@fluxgatellm/open-sse/config/providerRegistry.ts");
         const chatEntry = (REGISTRY as Record<string, { baseUrl?: string } | undefined>)[prefix];
         derivedProvider = deriveRerankProviderForChatProvider(prefix, chatEntry);
       } catch {

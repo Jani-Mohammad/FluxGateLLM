@@ -1,11 +1,11 @@
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import Link from "next/link";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import Badge from "@/shared/components/Badge";
 import EmptyState from "@/shared/components/EmptyState";
 import { AI_PROVIDERS } from "@/shared/constants/providers";
-import { resolveProviderServiceKinds } from "@omniroute/open-sse/config/mediaServiceKinds.ts";
+import { resolveProviderServiceKinds } from "@fluxgatellm/open-sse/config/mediaServiceKinds.ts";
 import type { MediaKind } from "../components/mediaKinds";
 import { MEDIA_KINDS } from "../components/mediaKinds";
 import MediaProviderKindNav from "../components/MediaProviderKindNav";

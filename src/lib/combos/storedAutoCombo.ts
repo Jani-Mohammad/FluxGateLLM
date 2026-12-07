@@ -1,4 +1,4 @@
-import { isBuiltInAutoRoute } from "@omniroute/open-sse/services/autoCombo/builtinCatalog";
+import { isBuiltInAutoRoute } from "@fluxgatellm/open-sse/services/autoCombo/builtinCatalog";
 import { getCachedComboByName } from "@/lib/db/readCache";
 import { isReservedComboName } from "./autoNames";
 

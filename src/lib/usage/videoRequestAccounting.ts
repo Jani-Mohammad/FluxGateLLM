@@ -1,5 +1,5 @@
-import { parseVideoModel } from "@omniroute/open-sse/config/videoRegistry.ts";
-import { handleVideoGeneration } from "@omniroute/open-sse/handlers/videoGeneration.ts";
+import { parseVideoModel } from "@fluxgatellm/open-sse/config/videoRegistry.ts";
+import { handleVideoGeneration } from "@fluxgatellm/open-sse/handlers/videoGeneration.ts";
 import { getCallLogApiKeyContext, trackMediaWrites } from "./callLogApiKeyContext";
 import { recordSpecialtyCallLog, recordSpecialtyRequestUsage } from "./specialtyRequestAccounting";
 

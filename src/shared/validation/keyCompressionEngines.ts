@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { ENGINE_IDS } from "@omniroute/open-sse/services/compression/engineCatalog.ts";
-import type { CompressionEngineId } from "@omniroute/open-sse/services/compression/types.ts";
+import { ENGINE_IDS } from "@fluxgatellm/open-sse/services/compression/engineCatalog.ts";
+import type { CompressionEngineId } from "@fluxgatellm/open-sse/services/compression/types.ts";
 
 const knownEngineIds = new Set(ENGINE_IDS);
 

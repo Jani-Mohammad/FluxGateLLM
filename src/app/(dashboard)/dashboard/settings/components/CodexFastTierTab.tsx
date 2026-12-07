@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Checkbox, CheckboxGroup } from "@omniroute/ui-kit/checkbox";
+import { Checkbox, CheckboxGroup } from "@fluxgatellm/ui-kit/checkbox";
 import { Button, Card, Toggle, Select } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import {

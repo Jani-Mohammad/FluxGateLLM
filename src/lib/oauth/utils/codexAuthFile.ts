@@ -8,9 +8,9 @@ import {
   getAccessToken,
   updateProviderCredentials,
 } from "@/sse/services/tokenRefresh";
-import { isUnrecoverableRefreshError } from "@omniroute/open-sse/services/tokenRefresh.ts";
+import { isUnrecoverableRefreshError } from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
 import { toRecord, toNonEmptyString, decodeJwtPayload } from "./codexAuthValues";
-import * as passive from "@omniroute/open-sse/services/tokenRefresh/passiveCodex.ts";
+import * as passive from "@fluxgatellm/open-sse/services/tokenRefresh/passiveCodex.ts";
 
 type JsonRecord = Record<string, unknown>;
 

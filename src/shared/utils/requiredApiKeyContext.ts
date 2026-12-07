@@ -5,8 +5,8 @@ import {
   isInternalAdmissionBypass,
   resolveSelfLoopBearer,
 } from "@/shared/middleware/chatAdmissionIdentity";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import type { ApiKeyMetadata } from "./apiKeyPolicy";
 import { getProcessStore } from "./processSingleton";
 import { timingSafeCompare } from "./timingSafeCompare";

@@ -12,7 +12,7 @@
  * @module domain/quotaCacheState
  */
 
-import type { ClaudeQuotaMetadata } from "@omniroute/open-sse/services/usage/quota.ts";
+import type { ClaudeQuotaMetadata } from "@fluxgatellm/open-sse/services/usage/quota.ts";
 import type { QuotaBurnMetrics } from "./quotaBurnMetrics.ts";
 
 // ─── Types ──────────────────────────────────────────────────────────────────

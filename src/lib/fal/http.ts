@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { FalError } from "@omniroute/open-sse/handlers/fal/client";
-import { errorResponse, sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { FalError } from "@fluxgatellm/open-sse/handlers/fal/client";
+import { errorResponse, sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { readRequestBodyWithLimit, getBodySizeLimit } from "@/shared/middleware/bodySizeGuard";
 import { isFalNativeEnabled } from "@/shared/utils/featureFlags";
 

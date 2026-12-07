@@ -3,9 +3,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { PageHeader, SectionHeader as KitSectionHeader } from "@omniroute/ui-kit/page-header";
-import { Progress } from "@omniroute/ui-kit/progress";
-import { Tile } from "@omniroute/ui-kit/tile";
+import { PageHeader, SectionHeader as KitSectionHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
+import { Tile } from "@fluxgatellm/ui-kit/tile";
 import {
   Table,
   TableBody,
@@ -13,7 +13,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Icon from "@/shared/components/Icon";

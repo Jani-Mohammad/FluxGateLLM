@@ -118,27 +118,27 @@ test("findUnexpectedArtifactPaths flags app pack files outside the allowlist", (
 });
 
 test("findUnexpectedArtifactPaths flags node_modules even inside an allowed prefix", () => {
-  // Regression guard: the allowlist grants the whole `@omniroute/opencode-provider/`
+  // Regression guard: the allowlist grants the whole `@fluxgatellm/opencode-provider/`
   // prefix, which used to authorize a nested node_modules inside it — 79 MB of
   // devDependencies (80% of the tarball) whenever the publish ran from a machine
   // that had installed inside that subpackage. package.json `files[]` excludes it
   // at the source; this asserts the gate FAILS instead of allowing a regression.
   const unexpectedPaths = findUnexpectedArtifactPaths(
     [
-      "@omniroute/opencode-provider/node_modules/tsup/package.json",
-      "@omniroute/opencode-provider/node_modules/esbuild/lib/main.js",
-      "@omniroute/opencode-provider/dist/index.js",
-      "@omniroute/opencode-provider/package.json",
+      "@fluxgatellm/opencode-provider/node_modules/tsup/package.json",
+      "@fluxgatellm/opencode-provider/node_modules/esbuild/lib/main.js",
+      "@fluxgatellm/opencode-provider/dist/index.js",
+      "@fluxgatellm/opencode-provider/package.json",
     ],
     {
       exactPaths: [],
-      prefixPaths: ["@omniroute/opencode-provider/"],
+      prefixPaths: ["@fluxgatellm/opencode-provider/"],
     }
   );
 
   assert.deepEqual(unexpectedPaths, [
-    "@omniroute/opencode-provider/node_modules/esbuild/lib/main.js",
-    "@omniroute/opencode-provider/node_modules/tsup/package.json",
+    "@fluxgatellm/opencode-provider/node_modules/esbuild/lib/main.js",
+    "@fluxgatellm/opencode-provider/node_modules/tsup/package.json",
   ]);
 });
 
@@ -192,7 +192,7 @@ test("package.json files[] excludes nested node_modules from the published packa
   assert.ok(
     files.includes("!**/node_modules/**"),
     'package.json "files" must keep the "!**/node_modules/**" negation — without it, ' +
-      "a nested install inside @omniroute/* ships ~79 MB of devDependencies."
+      "a nested install inside @fluxgatellm/* ships ~79 MB of devDependencies."
   );
 });
 
@@ -380,15 +380,15 @@ test("findMissingArtifactPaths flags missing root runtime files in the tarball",
   ]);
 });
 
-test("every shipped @omniroute workspace package is covered by an artifact prefix", () => {
+test("every shipped @fluxgatellm workspace package is covered by an artifact prefix", () => {
   const packageJson = JSON.parse(readFileSync("package.json", "utf8")) as { files: string[] };
-  assert.ok(packageJson.files.includes("@omniroute/"));
+  assert.ok(packageJson.files.includes("@fluxgatellm/"));
 
-  const workspacePackages = readdirSync("@omniroute", { withFileTypes: true })
-    .filter((entry) => entry.isDirectory() && existsSync(`@omniroute/${entry.name}/package.json`))
-    .map((entry) => `@omniroute/${entry.name}/`);
+  const workspacePackages = readdirSync("@fluxgatellm", { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && existsSync(`@fluxgatellm/${entry.name}/package.json`))
+    .map((entry) => `@fluxgatellm/${entry.name}/`);
 
-  assert.ok(workspacePackages.includes("@omniroute/opencode-plugin-v2/"));
+  assert.ok(workspacePackages.includes("@fluxgatellm/opencode-plugin-v2/"));
   const uncovered = workspacePackages.filter(
     (prefix) => !PACK_ARTIFACT_ALLOWED_PATH_PREFIXES.includes(prefix)
   );

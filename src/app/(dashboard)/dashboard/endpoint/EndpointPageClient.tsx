@@ -2,12 +2,12 @@
 
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { Badge, type BadgeTone } from "@omniroute/ui-kit/badge";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { Badge, type BadgeTone } from "@fluxgatellm/ui-kit/badge";
 
 import { useState, useEffect, useMemo, useCallback } from "react";
-import { Checkbox } from "@omniroute/ui-kit/checkbox";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { Checkbox } from "@fluxgatellm/ui-kit/checkbox";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Input from "@/shared/components/Input";

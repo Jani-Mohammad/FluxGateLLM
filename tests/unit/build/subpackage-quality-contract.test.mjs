@@ -10,7 +10,7 @@ const openCodePackages = ["opencode-plugin", "opencode-plugin-v2", "opencode-pro
 
 test("OpenCode packages disable npm lifecycle scripts by default", () => {
   for (const name of openCodePackages) {
-    assert.match(read(`@omniroute/${name}/.npmrc`), /^ignore-scripts=true$/m, name);
+    assert.match(read(`@fluxgatellm/${name}/.npmrc`), /^ignore-scripts=true$/m, name);
   }
 });
 
@@ -29,7 +29,7 @@ test("OpenCode publish jobs build and test after a locked install and before pub
   const workflow = load(read(".github/workflows/npm-publish.yml"));
   for (const name of openCodePackages) {
     const steps = workflow.jobs[`publish-${name}`].steps.filter(
-      (step) => step["working-directory"] === `@omniroute/${name}`
+      (step) => step["working-directory"] === `@fluxgatellm/${name}`
     );
     const install = steps.findIndex((step) => /\bnpm (?:ci|install)\b/.test(step.run || ""));
     const build = steps.findIndex((step) => /\bnpm run build\b/.test(step.run || ""));
@@ -48,7 +48,7 @@ test("release publishing checks the built OpenCode plugin inside the npm tarball
   const pack = steps.find((step) => step.id === "pack");
   assert.match(
     pack.run,
-    /npm pack --ignore-scripts[\s\S]*tar -tzf "\$TARBALL" package\/@omniroute\/opencode-plugin\/dist\/index\.js/
+    /npm pack --ignore-scripts[\s\S]*tar -tzf "\$TARBALL" package\/@fluxgatellm\/opencode-plugin\/dist\/index\.js/
   );
 });
 
@@ -62,7 +62,7 @@ test("provider CI covers current release branches and changes to its workflow", 
 
 test("provider CI runs versions inside the package engine contract", () => {
   const workflow = load(read(".github/workflows/opencode-provider-ci.yml"));
-  const engine = JSON.parse(read("@omniroute/opencode-provider/package.json")).engines.node;
+  const engine = JSON.parse(read("@fluxgatellm/opencode-provider/package.json")).engines.node;
   for (const node of workflow.jobs.test.strategy.matrix.node) {
     assert.ok(
       semver.satisfies(semver.minVersion(node), engine),

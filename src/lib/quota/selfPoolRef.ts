@@ -1,4 +1,4 @@
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 
 const POOL_REF_PREFIX = "qpr_";
 const POOL_REF_CONTEXT = "quota-pool-ref:v1";

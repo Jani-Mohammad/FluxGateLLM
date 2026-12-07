@@ -1,7 +1,7 @@
 "use client";
 
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
-import { Input as KitInput } from "@omniroute/ui-kit/input";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
+import { Input as KitInput } from "@fluxgatellm/ui-kit/input";
 import { Button, Card, Select } from "@/shared/components";
 
 /**

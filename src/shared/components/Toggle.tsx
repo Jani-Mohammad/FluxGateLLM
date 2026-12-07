@@ -1,6 +1,6 @@
 "use client";
 
-import { Switch, type SwitchSide } from "@omniroute/ui-kit/switch";
+import { Switch, type SwitchSide } from "@fluxgatellm/ui-kit/switch";
 
 interface ToggleProps {
   checked?: boolean;

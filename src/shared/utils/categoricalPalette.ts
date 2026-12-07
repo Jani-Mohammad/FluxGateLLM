@@ -1,4 +1,4 @@
-import { ciChartSeriesOrder, type CiChartSlot } from "@omniroute/ui-kit/tokens";
+import { ciChartSeriesOrder, type CiChartSlot } from "@fluxgatellm/ui-kit/tokens";
 
 /**
  * Categorical palette on the kit's eight chart tokens (KEA-7886 P8; issue #19066 block 5).

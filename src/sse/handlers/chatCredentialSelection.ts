@@ -1,4 +1,4 @@
-import { endpointKindFromPath } from "@omniroute/open-sse/services/modelAvailabilityEvidence.ts";
+import { endpointKindFromPath } from "@fluxgatellm/open-sse/services/modelAvailabilityEvidence.ts";
 import { getProviderCredentialsWithQuotaPreflight } from "../services/auth";
 import type { CredentialSelectionOptions } from "../services/credentialSelectionOptions";
 import {

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getAuditRequestContext, logAuditEvent } from "@/lib/compliance/index";
 import {
   SettingsRevisionConflictError,

@@ -1,6 +1,6 @@
 "use client";
 
-import { TableCell } from "@omniroute/ui-kit/table";
+import { TableCell } from "@fluxgatellm/ui-kit/table";
 import { Checkbox } from "@/shared/components";
 
 interface ProxyCheckboxCellProps {

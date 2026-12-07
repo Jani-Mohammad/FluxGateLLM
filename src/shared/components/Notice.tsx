@@ -1,6 +1,6 @@
 "use client";
 
-import { Alert, type AlertProps } from "@omniroute/ui-kit/alert";
+import { Alert, type AlertProps } from "@fluxgatellm/ui-kit/alert";
 import Icon from "./Icon";
 
 export interface NoticeProps extends Omit<

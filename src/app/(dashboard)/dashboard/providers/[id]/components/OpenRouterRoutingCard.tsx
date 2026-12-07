@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 import {
   OPENROUTER_QUANTIZATIONS,
   type OpenRouterRouting,
-} from "@omniroute/open-sse/config/openRouterRouting.ts";
+} from "@fluxgatellm/open-sse/config/openRouterRouting.ts";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";
 import Checkbox from "@/shared/components/Checkbox";

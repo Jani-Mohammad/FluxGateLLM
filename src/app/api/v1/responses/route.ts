@@ -17,22 +17,22 @@ import {
   releaseChatAdmissionWhenDone,
   resolveSessionId,
 } from "@/shared/middleware/chatBodyAdmission";
-import { SSE_HEARTBEAT_INTERVAL_MS } from "@omniroute/open-sse/config/constants";
-import { resolveStreamFlag } from "@omniroute/open-sse/utils/aiSdkCompat";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
-import { formatResponsesContextOverflow } from "@omniroute/open-sse/utils/streamErrorFormat";
-import { OPENAI_RESPONSES_ERROR_FRAME } from "@omniroute/open-sse/utils/earlyStreamKeepalive";
+import { SSE_HEARTBEAT_INTERVAL_MS } from "@fluxgatellm/open-sse/config/constants";
+import { resolveStreamFlag } from "@fluxgatellm/open-sse/utils/aiSdkCompat";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
+import { formatResponsesContextOverflow } from "@fluxgatellm/open-sse/utils/streamErrorFormat";
+import { OPENAI_RESPONSES_ERROR_FRAME } from "@fluxgatellm/open-sse/utils/earlyStreamKeepalive";
 import { withRequiredApiKeyKeepalive } from "@/shared/utils/requiredApiKeyTransport";
-import { createStreamDeadlineSignal } from "@omniroute/open-sse/utils/streamDeadlineSignal";
-import { resolveKeepaliveThreshold } from "@omniroute/open-sse/utils/keepaliveThreshold";
+import { createStreamDeadlineSignal } from "@fluxgatellm/open-sse/utils/streamDeadlineSignal";
+import { resolveKeepaliveThreshold } from "@fluxgatellm/open-sse/utils/keepaliveThreshold";
 import {
   buildKeepaliveResponseId,
   buildResponsesInProgressFrame,
-} from "@omniroute/open-sse/utils/responsesKeepaliveFrame";
+} from "@fluxgatellm/open-sse/utils/responsesKeepaliveFrame";
 import {
   isResponsesTransportKeepaliveEnabled,
   RESPONSES_KEEPALIVE_FRAME,
-} from "@omniroute/open-sse/utils/sseHeartbeat";
+} from "@fluxgatellm/open-sse/utils/sseHeartbeat";
 
 // NOTE: We do NOT call initTranslators() here — the translator registry is
 // bootstrapped at module level inside open-sse/translator/index.ts when it

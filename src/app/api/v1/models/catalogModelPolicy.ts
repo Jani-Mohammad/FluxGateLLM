@@ -1,7 +1,7 @@
 import { hasNoRunnableEndpointAdapter } from "@/lib/providerModels/endpointAdapterAvailability";
 import { isModelEndpointCapabilityGateEnabled } from "@/lib/providerModels/endpointCapabilityGateFlag";
-import { getModelEndpointDecision } from "@omniroute/open-sse/services/modelEndpointPolicy";
-import { isModelSelectable } from "@omniroute/open-sse/services/modelLifecycle";
+import { getModelEndpointDecision } from "@fluxgatellm/open-sse/services/modelEndpointPolicy";
+import { isModelSelectable } from "@fluxgatellm/open-sse/services/modelLifecycle";
 
 type CatalogModelPolicyInput = {
   id: string;

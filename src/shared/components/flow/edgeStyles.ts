@@ -4,7 +4,7 @@
  * the Compression Studio (Tela A) so all three flow graphs speak the same
  * color language: green = active, red = error, amber = last-used, muted = idle.
  */
-import { ciTokenReferences } from "@omniroute/ui-kit/tokens";
+import { ciTokenReferences } from "@fluxgatellm/ui-kit/tokens";
 
 /**
  * The kit's flow-edge tokens (`--ci-flow-edge-*`): the stroke of a connector per state, 3:1 or

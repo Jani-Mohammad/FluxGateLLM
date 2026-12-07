@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import AccountPreferencesEditor from "./AccountPreferencesEditor";
-import { Slider } from "@omniroute/ui-kit/slider";
+import { Slider } from "@fluxgatellm/ui-kit/slider";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

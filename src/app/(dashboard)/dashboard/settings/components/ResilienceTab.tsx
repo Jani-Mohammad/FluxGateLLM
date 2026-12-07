@@ -1,7 +1,7 @@
 "use client";
 
 import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
-import { ScopeChip } from "@omniroute/ui-kit/scope-chip";
+import { ScopeChip } from "@fluxgatellm/ui-kit/scope-chip";
 import { Button, Card, Input, NumberInput, Select, whenNumber } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";

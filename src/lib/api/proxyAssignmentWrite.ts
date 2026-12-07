@@ -3,7 +3,7 @@ import { proxyAssignmentSchema } from "@/shared/validation/schemas";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
 import { createErrorResponse, createErrorResponseFromUnknown } from "@/lib/api/errorResponse";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { clearDispatcherCache } from "@omniroute/open-sse/utils/proxyDispatcher";
+import { clearDispatcherCache } from "@fluxgatellm/open-sse/utils/proxyDispatcher";
 
 export async function handleProxyAssignmentPut(request: Request, failureMessage: string) {
   const authError = await requireManagementAuth(request);

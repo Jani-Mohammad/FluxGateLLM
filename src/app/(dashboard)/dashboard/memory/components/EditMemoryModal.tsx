@@ -3,7 +3,7 @@
 import { useId, useState } from "react";
 import { Modal, Button, Input, Select } from "@/shared/components";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
+import { Field } from "@fluxgatellm/ui-kit/field";
 import Notice from "@/shared/components/Notice";
 import Textarea from "@/shared/components/Textarea";
 

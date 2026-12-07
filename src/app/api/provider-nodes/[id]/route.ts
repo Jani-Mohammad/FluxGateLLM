@@ -62,7 +62,7 @@ async function reregisterMoonshotFetcher(
 ) {
   try {
     const { registerMoonshotFetchersForNodes } =
-      await import("@omniroute/open-sse/services/moonshotQuotaFetcher.ts");
+      await import("@fluxgatellm/open-sse/services/moonshotQuotaFetcher.ts");
     registerMoonshotFetchersForNodes([
       { id: typeof updated?.id === "string" ? updated.id : id, prefix, baseUrl },
     ]);

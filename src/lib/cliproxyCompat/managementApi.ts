@@ -23,11 +23,11 @@ import { isConnectionUnavailableToAuxiliaryActivity } from "@/lib/exclusiveLease
 import { clearConnectionCooldowns } from "@/lib/resilience/cooldownManager";
 import { refreshAndUpdateCredentials } from "@/lib/usage/providerLimits";
 import type { ProviderConnectionLike } from "@/lib/usage/providerLimits/credentialRefresh";
-import { getClaudeCodeVersion } from "@omniroute/open-sse/executors/claudeIdentity.ts";
-import { getCodexBackendIdentityHeaders } from "@omniroute/open-sse/config/codexClient.ts";
-import { invalidateCodexQuotaCache } from "@omniroute/open-sse/services/codexQuotaFetcher.ts";
-import { fetchWithConnectionProxy } from "@omniroute/open-sse/services/connectionProxyFetch.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { getClaudeCodeVersion } from "@fluxgatellm/open-sse/executors/claudeIdentity.ts";
+import { getCodexBackendIdentityHeaders } from "@fluxgatellm/open-sse/config/codexClient.ts";
+import { invalidateCodexQuotaCache } from "@fluxgatellm/open-sse/services/codexQuotaFetcher.ts";
+import { fetchWithConnectionProxy } from "@fluxgatellm/open-sse/services/connectionProxyFetch.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 type JsonRecord = Record<string, unknown>;
 

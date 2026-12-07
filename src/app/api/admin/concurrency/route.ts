@@ -1,12 +1,12 @@
 import { NextResponse } from "next/server";
 export const dynamic = "force-dynamic";
-import { getAllRateLimitStatus } from "@omniroute/open-sse/services/rateLimitManager.ts";
-import { getStats as getComboSemaphoreStats } from "@omniroute/open-sse/services/rateLimitSemaphore.ts";
+import { getAllRateLimitStatus } from "@fluxgatellm/open-sse/services/rateLimitManager.ts";
+import { getStats as getComboSemaphoreStats } from "@fluxgatellm/open-sse/services/rateLimitSemaphore.ts";
 import {
   getStats as getSemaphoreStats,
   resetAll as resetAllSemaphores,
-} from "@omniroute/open-sse/services/accountSemaphore.ts";
-import { getAdaptiveConnectionStatus } from "@omniroute/open-sse/services/adaptiveConnectionConcurrency.ts";
+} from "@fluxgatellm/open-sse/services/accountSemaphore.ts";
+import { getAdaptiveConnectionStatus } from "@fluxgatellm/open-sse/services/adaptiveConnectionConcurrency.ts";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 
 export async function GET(request: Request) {

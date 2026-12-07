@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback, use } from "react";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import { Card, Button } from "@/shared/components";
 import Checkbox from "@/shared/components/Checkbox";
 import Input from "@/shared/components/Input";

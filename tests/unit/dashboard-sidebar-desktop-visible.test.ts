@@ -31,10 +31,10 @@ test("the kit shell and the Sidebar import the kit sidebar subpath, not the 73-f
     "src/shared/components/layouts/DashboardShell.tsx",
   ]) {
     const source = readSrc(file);
-    assert.doesNotMatch(source, /from "@omniroute\/ui-kit"/, `${file} imports the kit barrel`);
+    assert.doesNotMatch(source, /from "@fluxgatellm\/ui-kit"/, `${file} imports the kit barrel`);
     assert.match(
       source,
-      /from "@omniroute\/ui-kit\/sidebar"/,
+      /from "@fluxgatellm\/ui-kit\/sidebar"/,
       `${file} imports the sidebar subpath`
     );
   }

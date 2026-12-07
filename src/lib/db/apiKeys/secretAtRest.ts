@@ -12,7 +12,7 @@
  * provider credentials; the hash-only lookup applies either way.
  */
 
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { decrypt, encrypt, isEncryptionEnabled, looksEncrypted } from "../encryption";
 
 interface SecretAtRestDb {

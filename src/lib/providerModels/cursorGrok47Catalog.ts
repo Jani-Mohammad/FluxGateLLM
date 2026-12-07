@@ -3,7 +3,7 @@ import {
   GROK_47_CONTEXTS,
   GROK_47_EFFORTS,
   cursorGrok47Variant,
-} from "@omniroute/open-sse/config/providers/registry/cursor/grok47.ts";
+} from "@fluxgatellm/open-sse/config/providers/registry/cursor/grok47.ts";
 
 const parameterSchema = z.object({ id: z.string(), value: z.string() });
 const variantSchema = z.object({

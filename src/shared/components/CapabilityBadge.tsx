@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Badge as KitBadge } from "@omniroute/ui-kit/badge";
+import { Badge as KitBadge } from "@fluxgatellm/ui-kit/badge";
 import Icon from "@/shared/components/Icon";
 import { cn } from "@/shared/utils/cn";
 

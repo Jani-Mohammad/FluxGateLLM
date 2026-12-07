@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { PageHeader, SectionHeader } from "@omniroute/ui-kit/page-header";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { PageHeader, SectionHeader } from "@fluxgatellm/ui-kit/page-header";
 import Collapsible from "@/shared/components/Collapsible";
 import SegmentedControl from "@/shared/components/SegmentedControl";
 import Button from "@/shared/components/Button";

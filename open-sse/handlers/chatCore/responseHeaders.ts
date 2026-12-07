@@ -5,7 +5,7 @@ import {
   buildOmniRouteResponseMetaHeaders,
 } from "@/domain/omnirouteResponseMeta";
 import { OMNIROUTE_RESPONSE_HEADERS } from "@/shared/constants/headers";
-import { defaultLogger } from "@omniroute/open-sse/utils/logger";
+import { defaultLogger } from "@fluxgatellm/open-sse/utils/logger";
 import { isAnthropicAccountHeader } from "./upstreamAccountHeaders.ts";
 
 const STREAMING_RESPONSE_HEADER_DENYLIST = new Set([

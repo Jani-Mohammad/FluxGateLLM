@@ -1,4 +1,4 @@
-import { registerRefreshFailureNotifier } from "@omniroute/open-sse/utils/registeredRefreshFailureNotifier.ts";
+import { registerRefreshFailureNotifier } from "@fluxgatellm/open-sse/utils/registeredRefreshFailureNotifier.ts";
 import type { WebhookEvent } from "./webhooks/eventDescriptions";
 
 export type { WebhookEvent };

@@ -22,8 +22,8 @@ const actionsRoute =
 const reportRoute = await import("../../../src/app/api/providers/health-autopilot/route.ts");
 const routeGuard = await import("../../../src/server/authz/routeGuard.ts");
 const authzPipeline = await import("../../../src/server/authz/pipeline.ts");
-const accountFallback = await import("@omniroute/open-sse/services/accountFallback");
-const quotaMonitor = await import("@omniroute/open-sse/services/quotaMonitor.ts");
+const accountFallback = await import("@fluxgatellm/open-sse/services/accountFallback");
+const quotaMonitor = await import("@fluxgatellm/open-sse/services/quotaMonitor.ts");
 
 const PROVIDER = "autopilot-test-provider";
 

@@ -3,7 +3,7 @@ import { z } from "zod";
 
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { getCostBySessionTag } from "@/lib/db/costLedger";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 
 const RUN_ID_REQUIRED = "run_id query param is required";
 

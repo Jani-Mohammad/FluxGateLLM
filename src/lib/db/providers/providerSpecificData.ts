@@ -2,7 +2,7 @@ import { normalizeProviderSpecificData } from "@/lib/providers/requestDefaults";
 import { WEB_COOKIE_PROVIDERS } from "@/shared/constants/providers";
 import { getDisabledMediaKinds, type ConnectionMediaKind } from "@/shared/constants/serviceKinds";
 import { withDerivedCookieExpiry } from "@/shared/utils/webCookieExpiry";
-import { ensureCodexFingerprintSeed } from "@omniroute/open-sse/config/codexIdentity.ts";
+import { ensureCodexFingerprintSeed } from "@fluxgatellm/open-sse/config/codexIdentity.ts";
 
 type Metadata = Record<string, unknown>;
 

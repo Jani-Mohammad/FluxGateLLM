@@ -15,8 +15,8 @@
  * an operator explicitly opts in.
  */
 
-import { transformStreamWithCancel } from "@omniroute/open-sse/utils/cancelableTransformStream.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+import { transformStreamWithCancel } from "@fluxgatellm/open-sse/utils/cancelableTransformStream.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 
 type CapacityOk = { shouldReject: false };
 type CapacityExceeded = { shouldReject: true; response: Response };

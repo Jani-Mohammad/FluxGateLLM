@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import { useTranslations } from "next-intl";
-import { JsonTree as KitJsonTree, type JsonTreeProps } from "@omniroute/ui-kit/json-tree";
+import { JsonTree as KitJsonTree, type JsonTreeProps } from "@fluxgatellm/ui-kit/json-tree";
 import { copyToClipboard } from "@/shared/utils/clipboard";
 
 // The dashboard is often opened by LAN IP over plain HTTP, where navigator.clipboard is missing.

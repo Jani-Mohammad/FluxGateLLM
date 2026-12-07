@@ -12,7 +12,7 @@ import {
   isValidationFailure,
   validateBody,
 } from "@/shared/validation/helpers";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 /**
  * POST /api/combos/import

@@ -1,13 +1,13 @@
 import { getFalCompatibilityPreparer } from "@/lib/fal/compatibility";
-import { handleImageGeneration } from "@omniroute/open-sse/handlers/imageGeneration.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
-import { QODER_IMAGE_PAT_REQUIRED } from "@omniroute/open-sse/services/qoderCapabilities.ts";
+import { handleImageGeneration } from "@fluxgatellm/open-sse/handlers/imageGeneration.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
+import { QODER_IMAGE_PAT_REQUIRED } from "@fluxgatellm/open-sse/services/qoderCapabilities.ts";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,
 } from "@/sse/services/auth";
-import { getImageProvider, parseImageModel } from "@omniroute/open-sse/config/imageRegistry.ts";
+import { getImageProvider, parseImageModel } from "@fluxgatellm/open-sse/config/imageRegistry.ts";
 import * as log from "@/sse/utils/logger";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
 import {

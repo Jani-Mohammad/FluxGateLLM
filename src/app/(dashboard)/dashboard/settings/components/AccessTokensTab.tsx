@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { useFormatter, useTranslations } from "next-intl";
 import CodePreview from "@/shared/components/CodePreview";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import {
   Table,
   TableBody,
@@ -11,8 +11,8 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { TableLoadingState } from "@omniroute/ui-kit/table-loading";
+} from "@fluxgatellm/ui-kit/table";
+import { TableLoadingState } from "@fluxgatellm/ui-kit/table-loading";
 import {
   Card,
   Button,

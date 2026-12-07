@@ -6,7 +6,7 @@ import {
   listModelCapabilityProbes,
 } from "@/lib/db/modelCapabilityProbes";
 import { MODEL_PROBE_BATCH_SIZE } from "@/shared/contracts/modelCapabilityProbes";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 
 export const maxDuration = 300;
 

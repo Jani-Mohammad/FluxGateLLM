@@ -1,4 +1,4 @@
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 import { exportProxySecretValues } from "./childEnvironment";
 
 /** Include embedded JSON credentials and multiline fragments, not only the outer blob. */

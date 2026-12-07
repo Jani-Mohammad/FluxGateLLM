@@ -29,7 +29,7 @@ function jsonResponse(body: unknown) {
 
 // The Sidebar renders inside the kit SidebarProvider + kit <Sidebar> (as DashboardShell does).
 async function loadSidebar() {
-  const { SidebarProvider, Sidebar: KitSidebar } = await import("@omniroute/ui-kit/sidebar");
+  const { SidebarProvider, Sidebar: KitSidebar } = await import("@fluxgatellm/ui-kit/sidebar");
   const { default: Sidebar } = await import("@/shared/components/Sidebar");
   return function Harness() {
     return (

@@ -15,7 +15,7 @@ import {
   compareQuotaConnections,
   quotaStatusLevel,
 } from "./utils";
-import { ToggleChip } from "@omniroute/ui-kit/toggle-chip";
+import { ToggleChip } from "@fluxgatellm/ui-kit/toggle-chip";
 import Button from "@/shared/components/Button";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";

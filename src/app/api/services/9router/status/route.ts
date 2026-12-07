@@ -4,7 +4,7 @@ import { getInstalledVersion, getLatestVersion } from "@/lib/services/installers
 import { getOrCreateApiKey, maskApiKey } from "@/lib/services/apiKey";
 import { createErrorResponse } from "@/lib/api/errorResponse";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import { logAuditEvent } from "@/lib/compliance/index";
 
 const TOOL = "9router";

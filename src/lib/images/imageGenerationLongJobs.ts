@@ -1,4 +1,4 @@
-import { resolveConnectionTimeoutMs } from "@omniroute/open-sse/handlers/chatCore/upstreamTimeouts.ts";
+import { resolveConnectionTimeoutMs } from "@fluxgatellm/open-sse/handlers/chatCore/upstreamTimeouts.ts";
 import { getUpstreamTimeoutConfig } from "@/shared/utils/runtimeTimeouts";
 import { isImageGenerationLongJobsEnabled } from "@/shared/utils/featureFlags";
 

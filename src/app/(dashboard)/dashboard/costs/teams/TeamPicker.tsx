@@ -1,8 +1,8 @@
 "use client";
 import { useId } from "react";
 import { useTranslations } from "next-intl";
-import { Field } from "@omniroute/ui-kit/field";
-import { SearchableSelect } from "@omniroute/ui-kit/searchable-select";
+import { Field } from "@fluxgatellm/ui-kit/field";
+import { SearchableSelect } from "@fluxgatellm/ui-kit/searchable-select";
 import Card from "@/shared/components/Card";
 import Select from "@/shared/components/Select";
 import { normalizeForSearch } from "@/shared/utils/turkishText";

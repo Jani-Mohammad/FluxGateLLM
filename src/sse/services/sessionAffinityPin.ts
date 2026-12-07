@@ -42,7 +42,7 @@ import { isAccountQuotaExhausted } from "@/domain/quotaCache";
 import {
   isAccountUnavailable,
   isModelLocked,
-} from "@omniroute/open-sse/services/accountFallback.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import * as log from "../utils/logger";
 import { readHeaderValue } from "./headerReader.ts";
 

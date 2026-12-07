@@ -1,4 +1,4 @@
-import type { CompressionEngineId } from "@omniroute/open-sse/services/compression/types.ts";
+import type { CompressionEngineId } from "@fluxgatellm/open-sse/services/compression/types.ts";
 import {
   parseApiKeyCodexServiceMode,
   type ApiKeyCodexServiceMode,

@@ -9,8 +9,8 @@ import {
 import {
   isAccountUnavailable,
   isModelLocked,
-} from "@omniroute/open-sse/services/accountFallback.ts";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 
 const digest = (value: string) => opaqueTokenFingerprint(value);
 type Owner = {

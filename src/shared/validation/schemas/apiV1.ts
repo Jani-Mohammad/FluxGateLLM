@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { WEB_FETCH_PROVIDERS } from "@omniroute/open-sse/config/webFetchProviders.ts";
+import { WEB_FETCH_PROVIDERS } from "@fluxgatellm/open-sse/config/webFetchProviders.ts";
 import {
   ACCOUNT_FALLBACK_STRATEGY_VALUES,
   ROUTING_STRATEGY_VALUES,

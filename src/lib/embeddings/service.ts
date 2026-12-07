@@ -1,5 +1,5 @@
 import { resolveLocalProviderBaseUrl } from "@/shared/utils/localProviderBaseUrl";
-import { handleEmbedding } from "@omniroute/open-sse/handlers/embeddings.ts";
+import { handleEmbedding } from "@fluxgatellm/open-sse/handlers/embeddings.ts";
 import {
   parseEmbeddingModel,
   getEmbeddingProvider,
@@ -7,9 +7,9 @@ import {
   deriveEmbeddingProviderForChatProvider,
   type EmbeddingProviderNodeRow,
   type EmbeddingProvider,
-} from "@omniroute/open-sse/config/embeddingRegistry.ts";
-import { errorResponse, unavailableResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/config/embeddingRegistry.ts";
+import { errorResponse, unavailableResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 import { toJsonErrorPayload } from "@/shared/utils/upstreamError";
 import {
@@ -29,9 +29,9 @@ import { getComboByName, getCombos } from "@/lib/db/combos";
 import { getProviderConnections } from "@/lib/db/providers";
 import { getUserDatabaseSettings } from "@/lib/db/databaseSettings";
 import { resolveProxyForConnection } from "@/lib/db/settings";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
-import { handleComboChat } from "@omniroute/open-sse/services/combo.ts";
-import { resolveBareModelToConnectionDefault } from "@omniroute/open-sse/services/model.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
+import { handleComboChat } from "@fluxgatellm/open-sse/services/combo.ts";
+import { resolveBareModelToConnectionDefault } from "@fluxgatellm/open-sse/services/model.ts";
 import { findEmbeddingComboDimensionConflict } from "./familyGuard";
 import {
   formatMissingEmbeddingCredentialsError,
@@ -317,7 +317,7 @@ export async function createEmbeddingResponse(
   // entries are checked first and keep their specialized configuration.
   if (!providerConfig && !options.resolvedProvider) {
     try {
-      const { REGISTRY } = await import("@omniroute/open-sse/config/providerRegistry.ts");
+      const { REGISTRY } = await import("@fluxgatellm/open-sse/config/providerRegistry.ts");
       const chatEntry = (REGISTRY as Record<string, { baseUrl?: string } | undefined>)[provider];
       providerConfig = deriveEmbeddingProviderForChatProvider(provider, chatEntry);
       if (providerConfig) {

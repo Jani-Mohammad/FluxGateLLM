@@ -1,7 +1,7 @@
 import { Agent, Dispatcher, setGlobalDispatcher } from "undici";
-import { createProxyDispatcher } from "@omniroute/open-sse/utils/proxyDispatcher.ts";
-import { isDirectBypassHost } from "@omniroute/open-sse/utils/proxyDirectBypass.ts";
-import { resolveEnvProxyUrl } from "@omniroute/open-sse/utils/proxyEnv.ts";
+import { createProxyDispatcher } from "@fluxgatellm/open-sse/utils/proxyDispatcher.ts";
+import { isDirectBypassHost } from "@fluxgatellm/open-sse/utils/proxyDirectBypass.ts";
+import { resolveEnvProxyUrl } from "@fluxgatellm/open-sse/utils/proxyEnv.ts";
 
 /** No proxyFetch import: its feature-flag graph initializes the server DB. */
 class ExportProxyDispatcher extends Dispatcher {

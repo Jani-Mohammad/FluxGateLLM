@@ -1,10 +1,10 @@
 import { DEFAULT_QUOTA_THRESHOLD_PERCENT, getQuotaWindowStatus } from "@/domain/quotaCache";
 import { defersQuotaCutoff } from "@/lib/providers/quotaCutoffOptIns";
-import { applyCodexWindowPolicy } from "@omniroute/open-sse/services/codexQuotaWindowPolicy.ts";
+import { applyCodexWindowPolicy } from "@fluxgatellm/open-sse/services/codexQuotaWindowPolicy.ts";
 import { toNumber } from "@/shared/utils/numeric";
-import { toCodexScopedQuotaWindowName } from "@omniroute/open-sse/config/codexQuotaScopes.ts";
-import { cooldownUntilMs } from "@omniroute/open-sse/services/accountFallback.ts";
-import { formatQuotaUsageReason } from "@omniroute/open-sse/services/quotaWindowLabel.ts";
+import { toCodexScopedQuotaWindowName } from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
+import { cooldownUntilMs } from "@fluxgatellm/open-sse/services/accountFallback.ts";
+import { formatQuotaUsageReason } from "@fluxgatellm/open-sse/services/quotaWindowLabel.ts";
 import { seedGitHubCreditLimitReasons } from "./githubCreditLimitPolicy.ts";
 
 type JsonRecord = Record<string, unknown>;

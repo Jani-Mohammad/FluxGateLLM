@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import ResilienceConnectionsClient from "./components/ResilienceConnectionsClient";
 
 export const dynamic = "force-dynamic";

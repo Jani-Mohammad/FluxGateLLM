@@ -8,7 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { brandTintVars } from "@omniroute/ui-kit/brand-tint";
+import { brandTintVars } from "@fluxgatellm/ui-kit/brand-tint";
 
 import {
   CODEX_ULTRAFAST_LABEL,

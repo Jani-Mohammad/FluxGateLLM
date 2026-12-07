@@ -1,4 +1,4 @@
-import { ciTokens } from "@omniroute/ui-kit/tokens";
+import { ciTokens } from "@fluxgatellm/ui-kit/tokens";
 import type { AppearancePalette } from "@/shared/constants/appearancePalette";
 
 /**

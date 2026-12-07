@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import {
   TableScrollAreaLabelsProvider,
   type TableScrollAreaLabels,
-} from "@omniroute/ui-kit/table-scroll-area";
+} from "@fluxgatellm/ui-kit/table-scroll-area";
 
 /**
  * Kit texts the dashboard sets once for every screen instead of prop by prop. Today that is the

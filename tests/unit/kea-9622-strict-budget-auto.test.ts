@@ -14,7 +14,7 @@ const { updateSettings } = await import("@/lib/db/settings");
 const { flushProxyLogsSync } = await import("@/lib/proxyLogger");
 const { closeCallLogSaves } = await import("@/lib/usage/callLogs");
 const { NOAUTH_PROVIDERS } = await import("@/shared/constants/providers");
-const { getModelsByProviderId } = await import("@omniroute/open-sse/config/providerModels");
+const { getModelsByProviderId } = await import("@fluxgatellm/open-sse/config/providerModels");
 const { POST } = await import("@/app/api/v1/chat/completions/route");
 
 const provider = "cheaperinference";

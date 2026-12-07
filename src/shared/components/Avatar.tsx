@@ -1,6 +1,6 @@
 "use client";
 
-import { Avatar as KitAvatar, type AvatarSize } from "@omniroute/ui-kit/avatar";
+import { Avatar as KitAvatar, type AvatarSize } from "@fluxgatellm/ui-kit/avatar";
 
 interface AvatarProps {
   src?: string;

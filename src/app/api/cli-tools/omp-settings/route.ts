@@ -13,7 +13,7 @@ import { getOmpCredentials, saveOmpCredentials, deleteOmpCredentials } from "@/l
 import { requireCliToolsAuth } from "@/lib/api/requireCliToolsAuth";
 import { createBackup } from "@/shared/services/backupService";
 import { OMP_ROLE_IDS, type OmpRoleId } from "@/shared/constants/ompRoles";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error";
 import {
   ConfigClobberRefusedError,
   configClobberRefusalResponse,

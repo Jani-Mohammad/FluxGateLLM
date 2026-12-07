@@ -25,9 +25,9 @@ import { isFreeModel, providerHasFreeModels } from "@/shared/utils/freeModels";
 import { runAsProbe } from "@/shared/utils/probeOrigin";
 import { getComboForModel, getModelInfoOrRetirementResponse } from "@/sse/services/model";
 import { isReservedComboName } from "@/lib/combos/autoNames";
-import { withRateLimit } from "@omniroute/open-sse/services/rateLimitManager";
-import { getTrustedLocalRateLimitError } from "@omniroute/open-sse/services/rateLimitManager/errors";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+import { withRateLimit } from "@fluxgatellm/open-sse/services/rateLimitManager";
+import { getTrustedLocalRateLimitError } from "@fluxgatellm/open-sse/services/rateLimitManager/errors";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 import { buildInternalChatRequest, detectTestKind } from "./modelTestRunner";
 import { measureModelCapabilities } from "./modelCapabilityProbe";
 

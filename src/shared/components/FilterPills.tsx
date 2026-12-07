@@ -1,6 +1,6 @@
 "use client";
 
-import { ToggleChip, type ToggleChipProps } from "@omniroute/ui-kit/toggle-chip";
+import { ToggleChip, type ToggleChipProps } from "@fluxgatellm/ui-kit/toggle-chip";
 import { cn } from "@/shared/utils/cn";
 import Icon from "./Icon";
 

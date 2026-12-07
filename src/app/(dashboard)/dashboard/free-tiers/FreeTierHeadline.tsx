@@ -1,7 +1,7 @@
 import type { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
-import { Stat } from "@omniroute/ui-kit/stat";
-import { formatTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog";
+import { Stat } from "@fluxgatellm/ui-kit/stat";
+import { formatTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 import { formatCuratedDate } from "@/app/(dashboard)/dashboard/usage/components/FreeBudgetCard";
 import { OMNIROUTE_REPO_URL } from "@/shared/constants/projectLinks";
 import type { FreeTierPriceReference, FreeTierSummary } from "@/shared/types/freeTierSummary";

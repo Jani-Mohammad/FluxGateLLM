@@ -8,9 +8,9 @@ const previousDataDir = process.env.DATA_DIR;
 const testDataDir = fs.mkdtempSync(path.join(os.tmpdir(), "omniroute-buffered-sse-"));
 process.env.DATA_DIR = testDataDir;
 const { resetDbInstance } = await import("../../src/lib/db/core.ts");
-const { parseSSEToOpenAIResponse } = await import("@omniroute/open-sse/handlers/sseParser.ts");
+const { parseSSEToOpenAIResponse } = await import("@fluxgatellm/open-sse/handlers/sseParser.ts");
 const { parseNonStreamingResponseBody } =
-  await import("@omniroute/open-sse/handlers/chatCore/nonStreamingResponseParse.ts");
+  await import("@fluxgatellm/open-sse/handlers/chatCore/nonStreamingResponseParse.ts");
 
 test.after(() => {
   resetDbInstance();

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Progress } from "@omniroute/ui-kit/progress";
+import { Progress } from "@fluxgatellm/ui-kit/progress";
 
 import { formatCountdown, getBarColor } from "./utils";
 import Button from "@/shared/components/Button";

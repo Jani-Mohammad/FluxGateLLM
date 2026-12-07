@@ -13,8 +13,8 @@
  * route can return them as-is and the dashboard can localize the reason code.
  */
 
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getProviderConnectionById } from "@/lib/db/providers";
 import { QUOTA_AUTOPING_PROVIDERS } from "@/shared/constants/quotaAutoPing";
 import {

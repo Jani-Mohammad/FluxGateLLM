@@ -23,7 +23,7 @@ import {
 
 import { getPresentedApiKeyStatus } from "@/lib/db/apiKeys";
 import { isSystemApiKeySecret } from "@/lib/db/apiKeys/systemKey";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { extractApiKey, readNonEmptyUrlToken } from "./auth.ts";
 import { extractGoogApiKeyHeader } from "./googApiKeyAuth.ts";
 import { readHeaderValue, type AuthRequestHeaders } from "./headerReader.ts";

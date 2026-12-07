@@ -8,11 +8,11 @@ export type { CredentialSelectionOptions } from "./credentialSelectionOptions";
 import {
   canUseQoderImageCredentials,
   qoderSupportsCallerTools,
-} from "@omniroute/open-sse/services/qoderCapabilities";
-import { isCodexFreePlan } from "@omniroute/open-sse/executors/codex/tools.ts";
+} from "@fluxgatellm/open-sse/services/qoderCapabilities";
+import { isCodexFreePlan } from "@fluxgatellm/open-sse/executors/codex/tools.ts";
 import { randomUUID } from "crypto";
-import { getProviderSearchPool } from "@omniroute/open-sse/services/providerConnectionPool.ts";
-import { getActiveAntigravityVerificationCooldown } from "@omniroute/open-sse/services/antigravityVerification.ts";
+import { getProviderSearchPool } from "@fluxgatellm/open-sse/services/providerConnectionPool.ts";
+import { getActiveAntigravityVerificationCooldown } from "@fluxgatellm/open-sse/services/antigravityVerification.ts";
 import { hydrateConnectionProviderSpecificData } from "./compatibleNodeBaseUrl.ts"; // #13452
 import { extractGoogApiKeyHeader } from "./googApiKeyAuth.ts";
 import {
@@ -22,9 +22,9 @@ import {
 import { isCooldownRetrySkipRefusalsEnabled } from "./cooldownAwareRetry.ts";
 import { isPerAccountCatalogProvider } from "./perAccountCatalogFilter.ts";
 import { describeUpstreamFailure } from "@/shared/utils/upstreamError";
-import { isRequestScopedMisalignmentRefusal } from "@omniroute/open-sse/utils/providerSafety.ts";
-import { isMusePolicyRefusal } from "@omniroute/open-sse/services/musePolicyRefusal.ts";
-import { isAntigravityRequestRefusal } from "@omniroute/open-sse/services/antigravity429Guard.ts";
+import { isRequestScopedMisalignmentRefusal } from "@fluxgatellm/open-sse/utils/providerSafety.ts";
+import { isMusePolicyRefusal } from "@fluxgatellm/open-sse/services/musePolicyRefusal.ts";
+import { isAntigravityRequestRefusal } from "@fluxgatellm/open-sse/services/antigravity429Guard.ts";
 import { buildAllExpiredCredentials } from "./authExpiredCredentials.ts";
 import { echoableModelLockStatus } from "./modelLockUpstreamStatus.ts";
 import {
@@ -80,7 +80,7 @@ import {
 import { buildConnectionConcurrencyFields } from "./connectionConcurrencyFields.ts"; // #13700
 import { filterFreshSessionAdmission, needsFreshSessionAdmission } from "./freshSessionAdmission";
 import { getConnectionErrorPenalty, getConnectionRecencyPenalty } from "./p2cScoreTerms.ts";
-import { getP2CLatencyPenalties } from "@omniroute/open-sse/services/connectionLatencyTracker.ts";
+import { getP2CLatencyPenalties } from "@fluxgatellm/open-sse/services/connectionLatencyTracker.ts";
 import {
   getCachedClaudeQuotaScopeDecision as readClaudeScope,
   getQuotaCache,
@@ -107,16 +107,16 @@ import { isCodexPaidCreditsEnabled } from "@/lib/providers/codexPaidCredits";
 import {
   getQuotaScopeLabelForProvider,
   isAntigravityQuotaProvider,
-} from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
+} from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
 import {
   rehydrateAntigravityFamilyLocksForConnections,
   persistAntigravityFamilyCooldownIfQuota,
-} from "@omniroute/open-sse/services/antigravityFamilyCooldown.ts";
+} from "@fluxgatellm/open-sse/services/antigravityFamilyCooldown.ts";
 import { markQuotaPreflightAccountUnavailable } from "./quotaPreflightUnavailable.ts";
 import { buildSyntheticModelCooldown, pauseCooldownIfPaused } from "./noAuthModelCooldown.ts";
 import { isRequestShapeError } from "./requestShape.ts";
-import { getCreditsMode } from "@omniroute/open-sse/services/antigravityCredits.ts";
-import { preferAntigravityConnectionsWithStoredProject } from "@omniroute/open-sse/services/antigravityProjectPersist.ts";
+import { getCreditsMode } from "@fluxgatellm/open-sse/services/antigravityCredits.ts";
+import { preferAntigravityConnectionsWithStoredProject } from "@fluxgatellm/open-sse/services/antigravityProjectPersist.ts";
 import {
   isAccountUnavailable,
   getUnavailableUntil,
@@ -136,40 +136,40 @@ import {
   upstreamResetDateIsAuthoritative,
   isProviderModelUnsupported400,
   isAccountSemaphoreFull,
-} from "@omniroute/open-sse/services/accountFallback.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import { copilotRejectionFlag, lockCopilotModelNotSupported } from "./copilotModelNotSupportedLock";
-import { isSharedWalletCredits402 } from "@omniroute/open-sse/services/accountFallback/sharedWalletCredits.ts";
-import { resolveAvalancheCooldownMs } from "@omniroute/open-sse/services/accountFallback/antiAvalanche.ts";
-import { isModelScopedAccessDenial } from "@omniroute/open-sse/services/accountFallback/modelScopedAccessDenial.ts";
+import { isSharedWalletCredits402 } from "@fluxgatellm/open-sse/services/accountFallback/sharedWalletCredits.ts";
+import { resolveAvalancheCooldownMs } from "@fluxgatellm/open-sse/services/accountFallback/antiAvalanche.ts";
+import { isModelScopedAccessDenial } from "@fluxgatellm/open-sse/services/accountFallback/modelScopedAccessDenial.ts";
 import {
   isModelUnsupported401,
   isRequestLargerThanRateLimit,
-} from "@omniroute/open-sse/services/accountFallback/perModelFailureScope.ts";
-import { postOutputFailureReachesLockout } from "@omniroute/open-sse/services/accountFallback/postOutputFailureStreak.ts";
-import { isOpencodeFreeTierRefusalForProvider } from "@omniroute/open-sse/executors/opencodeGeoBlock.ts";
-import { isOpencodeFreeTierSkipped } from "@omniroute/open-sse/services/opencodeFreeTierSkip.ts";
-import { isLocalProvider } from "@omniroute/open-sse/config/providerRegistry.ts";
-import { COOLDOWN_MS, RateLimitReason } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/services/accountFallback/perModelFailureScope.ts";
+import { postOutputFailureReachesLockout } from "@fluxgatellm/open-sse/services/accountFallback/postOutputFailureStreak.ts";
+import { isOpencodeFreeTierRefusalForProvider } from "@fluxgatellm/open-sse/executors/opencodeGeoBlock.ts";
+import { isOpencodeFreeTierSkipped } from "@fluxgatellm/open-sse/services/opencodeFreeTierSkip.ts";
+import { isLocalProvider } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
+import { COOLDOWN_MS, RateLimitReason } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as oauthAuthBackoff from "./oauthAuthFailureBackoff.ts";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 import {
   honorsRuleLockScope,
   isEgressBucketedLockScope,
   egressBucketedLockProviders,
-} from "@omniroute/open-sse/config/providerErrorRules.ts";
-import { preflightQuota } from "@omniroute/open-sse/services/quotaPreflight.ts";
+} from "@fluxgatellm/open-sse/config/providerErrorRules.ts";
+import { preflightQuota } from "@fluxgatellm/open-sse/services/quotaPreflight.ts";
 import { resolveResilienceSettings } from "@/lib/resilience/settings";
 import { resolveModelLockoutSettings } from "@/lib/resilience/modelLockoutSettings";
 import {
   buildMixedAvailabilityError,
   isTransportCooldownErrorCode,
 } from "../services/sameAccountTransportRetry";
-import { syncHealthFromDB, type KeyHealth } from "@omniroute/open-sse/services/apiKeyRotator.ts";
+import { syncHealthFromDB, type KeyHealth } from "@fluxgatellm/open-sse/services/apiKeyRotator.ts";
 import {
   classifyProviderError,
   isAntigravityAccountVerificationRequired,
   PROVIDER_ERROR_TYPES,
-} from "@omniroute/open-sse/services/errorClassifier.ts";
+} from "@fluxgatellm/open-sse/services/errorClassifier.ts";
 import { resolveTerminalConnectionStatus, isPassiveCodex } from "./authTerminalStatus.ts";
 import {
   ALIBABA_FREE_DRAINED_LOCK_MS,
@@ -179,19 +179,19 @@ import {
   isAlibabaModelStudioProvider,
   mergeAlibabaFreeDrainedModels,
   rehydrateAlibabaFreeDrainedModelLocks,
-} from "@omniroute/open-sse/services/alibabaFreeTier.ts";
-import { isTransientCodexCapacity429 } from "@omniroute/open-sse/services/codexAccount/capacity429.ts";
+} from "@fluxgatellm/open-sse/services/alibabaFreeTier.ts";
+import { isTransientCodexCapacity429 } from "@fluxgatellm/open-sse/services/codexAccount/capacity429.ts";
 import {
   getCodexModelScope,
   getCodexQuotaWindowFilterForModel,
   toCodexScopedQuotaWindowName,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 import {
   getCodexChildCooldown,
   isCodexChildUnavailable,
   isCodexTextQuotaPreflightCooldown,
   persistCodexChildCooldown,
-} from "@omniroute/open-sse/services/codexAccount/index.ts";
+} from "@fluxgatellm/open-sse/services/codexAccount/index.ts";
 import {
   getProviderById,
   resolveProviderId,
@@ -203,7 +203,7 @@ import {
   filterCodexPlanEligible,
   isCodexPaidOnlyModel,
   isConnectionPlanEligible,
-} from "@omniroute/open-sse/services/codexPlanEligibility.ts";
+} from "@fluxgatellm/open-sse/services/codexPlanEligibility.ts";
 import {
   isRequestedModelAdvertised,
   loadAdvertisedModelsForConnections,
@@ -236,7 +236,7 @@ import { getNoAuthHydrationProviderIds } from "./noAuthProviderSiblings";
 import { loadOptionalNoAuthApiKeyCredentials } from "./noAuthOptionalApiKey";
 import { getResource404Bypass } from "./requestResourceHealth";
 import { isVertexConnectionWidePermissionDenied } from "./vertexErrorClassifier";
-import { isVertexSharedCapacity429 } from "@omniroute/open-sse/services/vertexSharedCapacity.ts";
+import { isVertexSharedCapacity429 } from "@fluxgatellm/open-sse/services/vertexSharedCapacity.ts";
 import { maybeAutoDisableBannedAccount } from "./autoDisableBannedAccount";
 import {
   buildAntigravityRoutingFields,
@@ -258,11 +258,11 @@ import {
 } from "./exclusiveConnectionLeasePolicy";
 import { readHeaderValue, type AuthRequestHeaders } from "./headerReader.ts";
 import { isRequestScopedServerFailure } from "./syntheticEmptyStream.ts";
-import { getM365ReasoningCapSiblings } from "@omniroute/open-sse/services/m365ErrorPolicy.ts";
+import { getM365ReasoningCapSiblings } from "@fluxgatellm/open-sse/services/m365ErrorPolicy.ts";
 import {
   getOAuthSessionAvailability,
   reserveOAuthSession,
-} from "@omniroute/open-sse/services/oauthSessionOccupancy.ts";
+} from "@fluxgatellm/open-sse/services/oauthSessionOccupancy.ts";
 import {
   logCredentialPoolState,
   formatConnectionPrefixesForLog,
@@ -2862,7 +2862,7 @@ export async function markAccountUnavailable(
     // worst case is one extra background refresh.
     if (provider) {
       const { invalidateFreeAccessState } =
-        await import("@omniroute/open-sse/services/autoCombo/freeAccessQuota.ts");
+        await import("@fluxgatellm/open-sse/services/autoCombo/freeAccessQuota.ts");
       invalidateFreeAccessState(provider, connectionId);
     }
 
@@ -2905,7 +2905,7 @@ export async function markAccountUnavailable(
       isAntigravityAccountVerificationRequired(provider, options.upstreamErrorBody, errorText)
     ) {
       const { handleProjectRouteFailure } =
-        await import("@omniroute/open-sse/handlers/chatCore/projectRouteFailure.ts");
+        await import("@fluxgatellm/open-sse/handlers/chatCore/projectRouteFailure.ts");
       await handleProjectRouteFailure({
         provider,
         connectionId,

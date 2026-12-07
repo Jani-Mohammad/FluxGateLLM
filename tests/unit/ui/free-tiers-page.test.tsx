@@ -2,7 +2,7 @@ import { act, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, expect, it, vi } from "vitest";
 
-import { formatTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog";
+import { formatTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 import FreeTiersPage from "@/app/(dashboard)/dashboard/free-tiers/page";
 import { freeTierSummary } from "../../fixtures/free-tier-dashboard-summary";
 

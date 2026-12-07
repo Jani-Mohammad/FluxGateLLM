@@ -396,7 +396,7 @@ test("DataTable is theme-aware via --table-* tokens, no color literal, no dead f
   );
   // KEA-7886: rows, borders, hover and selection come from the kit table (ci-ui.css tokens);
   // the selected row is the kit's data-state="selected" instead of a zebra/selected inline mix.
-  assert.ok(dt.includes('from "@omniroute/ui-kit/table"'), "rows render through the kit table");
+  assert.ok(dt.includes('from "@fluxgatellm/ui-kit/table"'), "rows render through the kit table");
   // The row itself (keyboard activation and selection) is the kit TableRow: `onActivate` and
   // `selected`, which sets `aria-selected` and the kit `data-state="selected"`.
   assert.match(dt, /<TableRow\s+key=\{[^}]+\}\s+onActivate=\{[^\n]+\}\s+selected=\{selected\}/);

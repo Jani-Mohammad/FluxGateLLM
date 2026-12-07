@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import ApiEndpointsTab from "../endpoint/ApiEndpointsTab";
 
 export default function ApiEndpointsPage() {

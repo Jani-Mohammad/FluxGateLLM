@@ -1,20 +1,20 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import * as catalogLib from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import * as countsLib from "@omniroute/open-sse/config/freeModelCatalog.counts.ts";
+import * as catalogLib from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import * as countsLib from "@fluxgatellm/open-sse/config/freeModelCatalog.counts.ts";
 import {
   computeFreeModelTotals,
   computePublicFreeHeadline,
   computeRowSumMirror,
   formatTokenHeadline,
   type FreeModelBudget,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 import {
   computeFreeCatalogCounts,
   resolveFreeAccessType,
   type ProviderAccessMembership,
-} from "@omniroute/open-sse/config/freeModelCatalog.counts.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.counts.ts";
 import { buildFreeCatalogFacts } from "../../scripts/release/lib/free-catalog-facts.mjs";
 import { membershipFromProviderConstants } from "./_helpers/providerAccessMembership.ts";
 

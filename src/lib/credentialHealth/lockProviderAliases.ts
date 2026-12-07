@@ -15,7 +15,7 @@
  * The pair itself is owned by the module that writes the locks; this module only maps a
  * provider to its lock set so no caller re-types the list.
  */
-import { ANTIGRAVITY_LOCK_PROVIDERS } from "@omniroute/open-sse/services/antigravityFamilyCooldown.ts";
+import { ANTIGRAVITY_LOCK_PROVIDERS } from "@fluxgatellm/open-sse/services/antigravityFamilyCooldown.ts";
 
 /**
  * One lock set per provider spelling. The canonical spelling comes first in each list so

@@ -5,7 +5,7 @@ import * as accountSemaphore from "../../open-sse/services/accountSemaphore";
 
 const { auth, rateLimits } = vi.hoisted(() => ({ auth: vi.fn(), rateLimits: vi.fn() }));
 vi.mock("@/lib/api/requireManagementAuth", () => ({ requireManagementAuth: auth }));
-vi.mock("@omniroute/open-sse/services/rateLimitManager.ts", () => ({
+vi.mock("@fluxgatellm/open-sse/services/rateLimitManager.ts", () => ({
   getAllRateLimitStatus: rateLimits,
 }));
 import { GET, POST } from "../../src/app/api/admin/concurrency/route";

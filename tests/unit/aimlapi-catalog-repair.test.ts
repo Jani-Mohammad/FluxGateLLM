@@ -17,7 +17,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { aimlapiProvider } from "@omniroute/open-sse/config/providers/registry/aimlapi/index.ts";
+import { aimlapiProvider } from "@fluxgatellm/open-sse/config/providers/registry/aimlapi/index.ts";
 
 /**
  * Ids that look plausible and are NOT in the AI/ML API catalog (as id or alias),

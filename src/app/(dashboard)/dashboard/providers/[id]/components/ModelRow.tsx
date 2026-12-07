@@ -19,7 +19,7 @@ import {
   normalizeModelCatalogSource,
 } from "@/shared/utils/modelCatalogSearch";
 import { providerText } from "../providerPageHelpers";
-import { Input as KitInput } from "@omniroute/ui-kit/input";
+import { Input as KitInput } from "@fluxgatellm/ui-kit/input";
 import { Badge, Button, Checkbox, FilterPills } from "@/shared/components";
 import ModelComboBadge from "./ModelComboBadge";
 import ModelCompatPopover from "./ModelCompatPopover";

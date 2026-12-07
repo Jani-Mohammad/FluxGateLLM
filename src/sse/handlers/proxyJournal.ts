@@ -8,7 +8,7 @@ import type { EgressObservation } from "../../lib/proxyEgress";
 import {
   isFirstChunkTimingEnabled,
   sanitizeTimingMs,
-} from "@omniroute/open-sse/utils/upstreamStatusCapture.ts";
+} from "@fluxgatellm/open-sse/utils/upstreamStatusCapture.ts";
 
 /** One request actually sent: the outlet snapshot plus what came back. */
 export type AttemptJournalEntry = {
@@ -73,7 +73,7 @@ function asProxyConfig(value: unknown): ProxyConfig {
 async function resolveCachedEgress(proxy: unknown): Promise<EgressObservation | null> {
   try {
     const { getCachedEgressObservation, warmEgressIp } = await import("../../lib/proxyEgress");
-    const { proxyConfigToUrl } = await import("@omniroute/open-sse/utils/proxyDispatcher.ts");
+    const { proxyConfigToUrl } = await import("@fluxgatellm/open-sse/utils/proxyDispatcher.ts");
     const proxyUrl = proxy ? proxyConfigToUrl(proxy) : null;
     const observation = getCachedEgressObservation(proxyUrl);
     warmEgressIp(proxyUrl);

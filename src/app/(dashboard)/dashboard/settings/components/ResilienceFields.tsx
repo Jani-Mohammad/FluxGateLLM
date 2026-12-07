@@ -4,7 +4,7 @@
 // of ResilienceTab.tsx (DRY, keeps ResilienceTab.tsx under the frozen
 // file-size cap) — no behavior change from the extraction itself.
 
-import { Checkbox } from "@omniroute/ui-kit/checkbox";
+import { Checkbox } from "@fluxgatellm/ui-kit/checkbox";
 
 export function BooleanField({
   label,

@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { Button } from "@omniroute/ui-kit/button";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { Button } from "@fluxgatellm/ui-kit/button";
 import {
   formatCuratedDate,
   formatRelativeAge,

@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-const { GrokCliExecutor } = await import("@omniroute/open-sse/executors/grok-cli");
-const { capGrokBuildTools } = await import("@omniroute/open-sse/executors/grokCliToolCap");
+const { GrokCliExecutor } = await import("@fluxgatellm/open-sse/executors/grok-cli");
+const { capGrokBuildTools } = await import("@fluxgatellm/open-sse/executors/grokCliToolCap");
 
 // xAI's cli-chat-proxy rejects more than 200 tools. A blind `slice(0, 200)` drops whatever
 // sits at the end of the list: the hosted `web_search` / `x_search` tools Codex appends after

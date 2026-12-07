@@ -10,7 +10,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import { Button } from "@/shared/components";
 import { BankedResetSection } from "./BankedResetAutoApplyFields";
 import {

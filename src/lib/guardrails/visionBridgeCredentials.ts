@@ -11,7 +11,7 @@ import {
   isProviderBlockedByIdOrAlias,
   isSyntheticNoAuthPathKey,
 } from "@/shared/utils/noAuthProviders";
-import { SYNTHETIC_NOAUTH_CONNECTION_ID } from "@omniroute/open-sse/services/autoCombo/resilienceCandidateFilter.ts";
+import { SYNTHETIC_NOAUTH_CONNECTION_ID } from "@fluxgatellm/open-sse/services/autoCombo/resilienceCandidateFilter.ts";
 import * as log from "../../sse/utils/logger";
 
 /**

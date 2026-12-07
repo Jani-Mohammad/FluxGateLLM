@@ -1,18 +1,18 @@
-import { getProviderModels } from "@omniroute/open-sse/config/providerModels.ts";
+import { getProviderModels } from "@fluxgatellm/open-sse/config/providerModels.ts";
 import {
   CODEX_SPARK_MODEL_ID,
   getCodexModelScope,
   getCodexQuotaWindowFilterForModel,
   isCodexSparkQuotaKey,
-} from "@omniroute/open-sse/config/codexQuotaScopes.ts";
+} from "@fluxgatellm/open-sse/config/codexQuotaScopes.ts";
 import {
   getAntigravityQuotaFamily,
   selectAntigravityQuotaWindowNames,
-} from "@omniroute/open-sse/services/antigravityQuotaFamily.ts";
+} from "@fluxgatellm/open-sse/services/antigravityQuotaFamily.ts";
 import {
   claudeQuotaMatchesModel,
   isClaudeQuotaMetadata,
-} from "@omniroute/open-sse/services/usage/claudeQuota.ts";
+} from "@fluxgatellm/open-sse/services/usage/claudeQuota.ts";
 import type { ProviderLimitsCacheEntry } from "@/lib/db/providerLimits";
 
 export interface AvailabilityScopeInput {

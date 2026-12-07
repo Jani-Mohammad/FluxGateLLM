@@ -3,15 +3,15 @@ import { runVideoRequestWithAccounting } from "@/lib/usage/videoRequestAccountin
 import { getRequestedModelEndpointMismatch } from "@/lib/providerModels/modelEndpointGuard";
 import { runWithCallLogApiKeyContext } from "@/lib/usage/callLogApiKeyContext";
 import { createRequestMediaSink } from "@/app/api/v1/_helpers/mediaSink";
-import { resolveVideoCredentialProvider } from "@omniroute/open-sse/handlers/videoGeneration/googleFlow.ts";
+import { resolveVideoCredentialProvider } from "@fluxgatellm/open-sse/handlers/videoGeneration/googleFlow.ts";
 import { withInjectionGuard } from "@/middleware/promptInjectionGuard";
 import {
   getProviderCredentialsWithQuotaPreflight,
   clearRecoveredProviderState,
 } from "@/sse/services/auth";
-import { getVideoProvider } from "@omniroute/open-sse/config/videoRegistry.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { getVideoProvider } from "@fluxgatellm/open-sse/config/videoRegistry.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import {
@@ -111,7 +111,7 @@ async function postHandler(request, context) {
     const { getComboByName } = await import("@/lib/db/combos");
     const combo = await getComboByName(body.model);
     if (combo) {
-      const { executeVideoCombo } = await import("@omniroute/open-sse/services/videoCombo");
+      const { executeVideoCombo } = await import("@fluxgatellm/open-sse/services/videoCombo");
       return withApiKeyContext(() =>
         executeVideoCombo(
           body.model,

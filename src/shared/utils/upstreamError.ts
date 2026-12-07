@@ -15,7 +15,7 @@
 import {
   sanitizeErrorMessage,
   sanitizeUpstreamDetails,
-} from "@omniroute/open-sse/utils/errorSanitization.ts";
+} from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
 
 type JsonRecord = Record<string, unknown>;
 

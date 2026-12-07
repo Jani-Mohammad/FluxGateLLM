@@ -10,7 +10,7 @@ import { getProviderOutboundGuard } from "@/shared/network/outboundUrlGuardPolic
 import { SAFE_OUTBOUND_FETCH_PRESETS, safeOutboundFetch } from "@/shared/network/safeOutboundFetch";
 import { applyDiscoveryDegradation } from "@/shared/discovery/degradedCause";
 import { isProviderBlockedByIdOrAlias } from "@/shared/utils/noAuthProviders";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 
 export async function buildDotHooshPublicModelsResponse(refresh: boolean, excludeHidden: boolean) {
   if (isProviderBlockedByIdOrAlias("dothoosh", (await getSettings()).blockedProviders)) {

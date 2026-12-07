@@ -1,6 +1,6 @@
 "use client";
 
-import { Tabs, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { Tabs, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 import type { CatalogTab } from "./catalogUrlState";
 
 const TAB_ORDER: CatalogTab[] = ["models", "combos"];

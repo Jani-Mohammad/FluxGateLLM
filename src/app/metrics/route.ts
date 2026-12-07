@@ -1,6 +1,6 @@
 import { isUtf8 } from "node:buffer";
 
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 
 import { collectUsageMetricsText } from "@/lib/observability/usageMetrics";
 import { isUsageScrapeEnabled } from "@/lib/observability/usageMetricsConfig";

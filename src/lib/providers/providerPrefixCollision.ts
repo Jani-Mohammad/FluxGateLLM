@@ -1,4 +1,4 @@
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { getProviderConnectionsCount } from "@/lib/db/providers";
 import { getCachedProviderNodes } from "@/lib/db/readCache";
 import type { PrefixShadowedDiagnostic } from "@/shared/utils/providerConnectionStatus";

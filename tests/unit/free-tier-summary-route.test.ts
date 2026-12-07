@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { FREE_CATALOG_CURATED_AT } from "@omniroute/open-sse/config/freeModelCatalog.data.ts";
-import { computeFreeModelTotals } from "@omniroute/open-sse/config/freeModelCatalog.ts";
+import { FREE_CATALOG_CURATED_AT } from "@fluxgatellm/open-sse/config/freeModelCatalog.data.ts";
+import { computeFreeModelTotals } from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 
 // The route answers from the shipped catalog when the Radar overlay is off. Since the November
 // 2026 re-audit the steady figure is ~90M, so the old ">= 1B" floor no longer describes it: the

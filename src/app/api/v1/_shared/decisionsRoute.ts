@@ -7,21 +7,21 @@
  * /v1/systemone; the credential record comes from the shared decision credential resolver
  * (stored connection inside the key's allowlist, never the environment key).
  */
-import { handleOpenAiDecisionsProxy } from "@omniroute/open-sse/handlers/openaiDecisions.ts";
+import { handleOpenAiDecisionsProxy } from "@fluxgatellm/open-sse/handlers/openaiDecisions.ts";
 import {
   MAX_DECISIONS_REQUEST_BYTES,
   OPENAI_DECISIONS_PROVIDER_ID,
   openAiDecisionsRequestSchema,
   resolveOpenAiDecisionModel,
-} from "@omniroute/open-sse/services/decision/native/openaiDecisions.ts";
-import { resolveDecisionConnectionCredentials } from "@omniroute/open-sse/services/decision/credentials.ts";
+} from "@fluxgatellm/open-sse/services/decision/native/openaiDecisions.ts";
+import { resolveDecisionConnectionCredentials } from "@fluxgatellm/open-sse/services/decision/credentials.ts";
 import {
   readBoundedJson,
   type DecisionTransport,
-} from "@omniroute/open-sse/services/decision/transport.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
-import { CORS_HEADERS } from "@omniroute/open-sse/utils/cors.ts";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+} from "@fluxgatellm/open-sse/services/decision/transport.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
+import { CORS_HEADERS } from "@fluxgatellm/open-sse/utils/cors.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import {
   clearRecoveredProviderState,
   getProviderCredentialsWithQuotaPreflight,

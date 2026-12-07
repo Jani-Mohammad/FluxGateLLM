@@ -1,6 +1,6 @@
 "use client";
 
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 import Icon from "@/shared/components/Icon";
 import { Spinner } from "@/shared/components/Loading";
 /**
@@ -13,7 +13,7 @@ import { Spinner } from "@/shared/components/Loading";
  * Never imports from ProviderDetailPageClient.
  */
 import React, { useState, useRef, useEffect } from "react";
-import { Input as KitInput } from "@omniroute/ui-kit/input";
+import { Input as KitInput } from "@fluxgatellm/ui-kit/input";
 import { Badge, Button } from "@/shared/components";
 import { providerText } from "../providerPageHelpers";
 import ModelCompatPopover from "./ModelCompatPopover";

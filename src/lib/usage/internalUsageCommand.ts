@@ -3,7 +3,7 @@ import {
   buildApiKeyUsageLimitPercentText,
   type ApiKeyUsageLimitStatus,
 } from "@/lib/usage/apiKeyUsageLimits";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import { hasManageScope } from "@/shared/constants/managementScopes";
 import { hasSelfAccountQuotaScope } from "@/shared/constants/selfServiceScopes";
 import {

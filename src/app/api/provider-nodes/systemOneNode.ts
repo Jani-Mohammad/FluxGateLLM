@@ -1,5 +1,5 @@
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getProviderNodes, updateProviderNode } from "@/lib/db/providers/nodes";
 import { parseAndValidateNonMetadataUrl } from "@/shared/network/outboundUrlGuard";
 import { systemOneNodePrefixSchema } from "@/shared/validation/schemas/provider";

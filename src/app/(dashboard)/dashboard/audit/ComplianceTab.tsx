@@ -2,16 +2,16 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { DataTableFooter, DataTableShell } from "@omniroute/ui-kit/data-table-shell";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { DataTableFooter, DataTableShell } from "@fluxgatellm/ui-kit/data-table-shell";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
 import {
   Pagination,
   PaginationContent,
   PaginationItem,
   PaginationNext,
   PaginationPrevious,
-} from "@omniroute/ui-kit/pagination";
+} from "@fluxgatellm/ui-kit/pagination";
 import {
   Sheet,
   SheetBody,
@@ -19,7 +19,7 @@ import {
   SheetDescription,
   SheetHeader,
   SheetTitle,
-} from "@omniroute/ui-kit/sheet";
+} from "@fluxgatellm/ui-kit/sheet";
 import {
   Table,
   TableBody,
@@ -27,8 +27,8 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
-import { TableLoadingState } from "@omniroute/ui-kit/table-loading";
+} from "@fluxgatellm/ui-kit/table";
+import { TableLoadingState } from "@fluxgatellm/ui-kit/table-loading";
 import { Badge, Button, EmptyState, Input, Select } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import { usePagerLabels } from "@/shared/components/Pager";

@@ -2,9 +2,9 @@ import {
   claimCodeBuddyCnDailyCredit,
   claimQoderDailyCredit,
   getQoderCheckInMachineId,
-} from "@omniroute/open-sse/services/usage/dailyCheckIn.ts";
-import { logger } from "@omniroute/open-sse/utils/logger.ts";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/services/usage/dailyCheckIn.ts";
+import { logger } from "@fluxgatellm/open-sse/utils/logger.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import {
   dailyCheckInDay,
   finishDailyCheckIn,

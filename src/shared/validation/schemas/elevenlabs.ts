@@ -5,4 +5,4 @@ export {
   elevenLabsSoundGenerationSchema,
   elevenLabsMusicSchema,
   elevenLabsMusicPlanSchema,
-} from "@omniroute/open-sse/handlers/mediaGeneration/elevenLabsSchemas.ts";
+} from "@fluxgatellm/open-sse/handlers/mediaGeneration/elevenLabsSchemas.ts";

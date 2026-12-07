@@ -130,7 +130,7 @@ describe("converted files use the kit components (source guard)", () => {
     `${dash}/combos/AutoComboCatalog.tsx`,
   ])("%s has no <details>/hand-rolled disclosure left", (file) => {
     const src = read(file);
-    expect(src).toContain('from "@omniroute/ui-kit/disclosure"');
+    expect(src).toContain('from "@fluxgatellm/ui-kit/disclosure"');
     expect(src).not.toMatch(/<details\b|<summary\b/);
     expect(src).not.toMatch(/aria-expanded=/);
   });
@@ -143,6 +143,6 @@ describe("converted files use the kit components (source guard)", () => {
     `${dash}/webhooks/components/shared/IntegrationCard.tsx`,
     `${dash}/search-tools/components/SearchHistory.tsx`,
   ])("%s renders its tiles with the kit Tile", (file) => {
-    expect(read(file)).toContain('import { Tile } from "@omniroute/ui-kit/tile"');
+    expect(read(file)).toContain('import { Tile } from "@fluxgatellm/ui-kit/tile"');
   });
 });

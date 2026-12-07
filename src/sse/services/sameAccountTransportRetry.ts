@@ -14,8 +14,8 @@
  * pays twice for the same verdict.
  */
 
-import { UPSTREAM_RESPONDED_ERROR_TYPE } from "@omniroute/open-sse/utils/diagnostics.ts";
-import { LOCAL_CONFIGURATION_ERROR_CODES } from "@omniroute/open-sse/config/constants.ts";
+import { UPSTREAM_RESPONDED_ERROR_TYPE } from "@fluxgatellm/open-sse/utils/diagnostics.ts";
+import { LOCAL_CONFIGURATION_ERROR_CODES } from "@fluxgatellm/open-sse/config/constants.ts";
 
 export const SAME_ACCOUNT_TRANSPORT_RETRY_MAX = 1;
 export const SAME_ACCOUNT_TRANSPORT_RETRY_MIN_DELAY_MS = 2000;

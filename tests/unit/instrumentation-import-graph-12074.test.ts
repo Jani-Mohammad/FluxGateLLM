@@ -23,13 +23,13 @@ const defaultExecutorResolverPath = path.join(
 
 test("node instrumentation loads the proxy patch leaf before quota registration", () => {
   const source = fs.readFileSync(instrumentationPath, "utf8");
-  const proxyPatchImport = 'await import("@omniroute/open-sse/utils/proxyFetch.ts")';
+  const proxyPatchImport = 'await import("@fluxgatellm/open-sse/utils/proxyFetch.ts")';
   const proxyPatchIndex = source.indexOf(proxyPatchImport);
   const quotaRegistrationIndex = source.indexOf("await registerQuotaFetchers()");
 
   assert.ok(proxyPatchIndex >= 0, "startup must load the proxyFetch side-effect leaf");
   assert.ok(quotaRegistrationIndex > proxyPatchIndex, "proxy patch must run before quota setup");
-  assert.doesNotMatch(source, /import\("@omniroute\/open-sse\/index\.ts"\)/);
+  assert.doesNotMatch(source, /import\("@fluxgatellm\/open-sse\/index\.ts"\)/);
 });
 
 test("quota auto-ping lazily loads the Codex and Antigravity executor leaves", () => {
@@ -38,8 +38,8 @@ test("quota auto-ping lazily loads the Codex and Antigravity executor leaves", (
 
   assert.doesNotMatch(source, /open-sse\/executors\/index(?:\.ts)?/);
   assert.doesNotMatch(source, /@\/lib\/usage\/providerLimits["']/);
-  assert.match(source, /import\("@omniroute\/open-sse\/executors\/codex\.ts"\)/);
-  assert.match(source, /import\("@omniroute\/open-sse\/executors\/antigravity\.ts"\)/);
+  assert.match(source, /import\("@fluxgatellm\/open-sse\/executors\/codex\.ts"\)/);
+  assert.match(source, /import\("@fluxgatellm\/open-sse\/executors\/antigravity\.ts"\)/);
   assert.match(source, /@\/lib\/usage\/providerLimits\/credentialRefresh/);
   assert.match(source, /getExecutor: loadQuotaAutoPingExecutor/);
   assert.doesNotMatch(credentialRefreshSource, /open-sse\/executors\/index(?:\.ts)?/);
@@ -74,7 +74,7 @@ test("chat route does not statically import the quota tracker batch", () => {
   const source = fs.readFileSync(chatPath, "utf8");
   assert.doesNotMatch(
     source,
-    /import\s+["']@omniroute\/open-sse\/services\/quotaTrackersBatch\.ts["']/
+    /import\s+["']@fluxgatellm\/open-sse\/services\/quotaTrackersBatch\.ts["']/
   );
 });
 

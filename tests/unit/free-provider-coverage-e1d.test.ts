@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { computeRowSumMirror } from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { computeRowSumMirror } from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { isValidModel } from "@/shared/constants/models.ts";
 
 import { assertCatalogWave, assertContributionsMatch } from "./_helpers/freeProviderWave.ts";

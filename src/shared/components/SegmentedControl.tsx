@@ -1,8 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { SegmentedControl as KitSegmentedControl } from "@omniroute/ui-kit/segmented-control";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@omniroute/ui-kit/tabs";
+import { SegmentedControl as KitSegmentedControl } from "@fluxgatellm/ui-kit/segmented-control";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@fluxgatellm/ui-kit/tabs";
 import { cn } from "@/shared/utils/cn";
 import Icon from "./Icon";
 

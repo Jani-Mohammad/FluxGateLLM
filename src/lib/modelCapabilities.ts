@@ -1,14 +1,14 @@
 import {
   PROVIDER_ID_TO_ALIAS,
   PROVIDER_MODELS,
-} from "@omniroute/open-sse/config/providerModels.ts";
-import { splitGpt62ReasoningSelector } from "@omniroute/open-sse/config/gpt62Models.ts";
+} from "@fluxgatellm/open-sse/config/providerModels.ts";
+import { splitGpt62ReasoningSelector } from "@fluxgatellm/open-sse/config/gpt62Models.ts";
 import {
   hasKnownProviderModel,
   parseModel,
   resolveCanonicalProviderModel,
   resolveProviderAlias,
-} from "@omniroute/open-sse/services/model.ts";
+} from "@fluxgatellm/open-sse/services/model.ts";
 import {
   findModelSpecIdByExactOrAlias,
   getAuthoritativeContextWindow,
@@ -18,7 +18,7 @@ import {
   type ModelSpec,
 } from "@/shared/constants/modelSpecs";
 import { getSyncedCapability } from "@/lib/modelsDevSync";
-import { ciTransportSupportsInput } from "@omniroute/open-sse/utils/ciTransportInput.ts";
+import { ciTransportSupportsInput } from "@fluxgatellm/open-sse/utils/ciTransportInput.ts";
 import { knownReasoningEffortTiers, MODELS_DEV_PROVIDER_MAP } from "@/lib/modelsDevSync/transform";
 import { isModelsDevEffortTiersEnabled } from "@/shared/utils/featureFlags";
 import { getModelContextOverride } from "@/lib/db/modelContextOverrides";
@@ -94,11 +94,11 @@ import { isOpenAICompatibleProvider } from "@/shared/constants/providers";
 import { getInputModalities } from "@/lib/db/models/inputModalities";
 
 export { getInputModalities, isTextOnlyChatTransport };
-import { getUnsupportedParams } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { getUnsupportedParams } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import {
   getLearnedThinkingCap,
   GEMINI_FALLBACK_THINKING_CAP,
-} from "@omniroute/open-sse/services/learnedThinkingCaps.ts";
+} from "@fluxgatellm/open-sse/services/learnedThinkingCaps.ts";
 
 const TOOL_CALLING_UNSUPPORTED_PATTERNS: string[] = [
   // Specialty / non-chat surfaces must never inherit optimistic tool defaults (#8016)

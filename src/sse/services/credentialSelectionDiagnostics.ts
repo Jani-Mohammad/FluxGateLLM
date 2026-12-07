@@ -1,5 +1,5 @@
 import { randomBytes } from "node:crypto";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import * as log from "../utils/logger";
 
 // Diagnostic correlation is process-local. A private ephemeral key prevents

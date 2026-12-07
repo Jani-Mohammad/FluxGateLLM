@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { PageHeader } from "@omniroute/ui-kit/page-header";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { PageHeader } from "@fluxgatellm/ui-kit/page-header";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import { Card, Button, EmptyState } from "@/shared/components";
 import Badge from "@/shared/components/Badge";
 import Icon from "@/shared/components/Icon";

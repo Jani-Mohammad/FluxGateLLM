@@ -6,7 +6,7 @@ import path from "node:path";
 import {
   getPassthroughProviders,
   getRegistryEntry,
-} from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 
 // #14077: the combo templates insert a hard-coded list of `<alias>/<model>` ids.
 // Three Free Stack entries pointed at Qoder models the registry no longer carries,

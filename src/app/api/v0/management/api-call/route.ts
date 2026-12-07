@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 import { cliProxyErrorResponse, requireCliProxyManagementAuth } from "@/lib/cliproxyCompat/http";
 import { CliProxyApiCallSchema, executeCliProxyApiCall } from "@/lib/cliproxyCompat/managementApi";
 import { isValidationFailure, validateBody } from "@/shared/validation/helpers";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error.ts";
 
 /**
  * CLIProxyAPI-compatible `POST /v0/management/api-call`. Runs ONE allowlisted Claude/Codex

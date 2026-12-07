@@ -1,7 +1,7 @@
 import {
   STANDARD_REASONING_EFFORTS,
   EXTENDED_REASONING_EFFORTS,
-} from "@omniroute/open-sse/config/reasoningEfforts.ts";
+} from "@fluxgatellm/open-sse/config/reasoningEfforts.ts";
 import { codexModelFamilySupportsExtendedEffort } from "./codexExtendedEffort";
 
 export { STANDARD_REASONING_EFFORTS, EXTENDED_REASONING_EFFORTS };

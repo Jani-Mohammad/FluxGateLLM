@@ -1,12 +1,12 @@
 import { z } from "zod";
-import { BYTEPLUS_ENDPOINT_MODES } from "@omniroute/open-sse/config/byteplus.ts";
+import { BYTEPLUS_ENDPOINT_MODES } from "@fluxgatellm/open-sse/config/byteplus.ts";
 import { AZURE_DEPLOYMENT_NAME_PATTERN } from "@/domain/azureDeployments";
 import { CONNECTION_SCOPED_MEDIA_KINDS } from "@/shared/constants/serviceKinds";
 import {
   OPENROUTER_PRESET_MAX_LENGTH,
   isOpenRouterPresetValue,
 } from "@/shared/constants/openRouterPreset";
-import { isValidGitHubCreditLimit } from "@omniroute/open-sse/services/githubCreditLimit.ts";
+import { isValidGitHubCreditLimit } from "@fluxgatellm/open-sse/services/githubCreditLimit.ts";
 
 function isHttpUrl(value: string): boolean {
   try {

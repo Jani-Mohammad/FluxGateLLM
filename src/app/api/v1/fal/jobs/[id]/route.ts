@@ -2,8 +2,8 @@ import {
   FalError,
   falTrackingUrl,
   normalizeFalOutput,
-} from "@omniroute/open-sse/handlers/fal/client";
-import { falRecord } from "@omniroute/open-sse/handlers/fal/schema";
+} from "@fluxgatellm/open-sse/handlers/fal/client";
+import { falRecord } from "@fluxgatellm/open-sse/handlers/fal/schema";
 import { loadFalJob, saveFalJob, type FalJob } from "@/lib/db/fal";
 import { falContext } from "@/lib/fal/runtime";
 import { falErrorResponse, falNativeDisabled, falOptions } from "@/lib/fal/http";

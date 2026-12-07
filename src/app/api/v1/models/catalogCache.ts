@@ -15,11 +15,11 @@
 import { createHmac } from "node:crypto";
 
 import { after } from "next/server";
-import { getCopilotRejectionCatalogVersion } from "@omniroute/open-sse/services/copilotModelRejections.ts";
+import { getCopilotRejectionCatalogVersion } from "@fluxgatellm/open-sse/services/copilotModelRejections.ts";
 
 import { getModelCatalogCacheVersion as getDatabaseCatalogVersion } from "@/lib/db/readCache";
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 
 import { catalogPageCacheKey, catalogStringResponse, parseCatalogPage } from "./catalogPagination";
 import {

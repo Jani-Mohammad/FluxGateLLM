@@ -17,12 +17,12 @@ import { findKiroConnectionByIdentity } from "@/lib/oauth/kiroConnectionIdentity
 import {
   runWithProxyContext,
   runCommittedWithProxyContext,
-} from "@omniroute/open-sse/utils/proxyFetch.ts";
+} from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import {
   emailFromExternalIdpToken,
   isExternalIdpAuthMethod,
   normalizeScope,
-} from "@omniroute/open-sse/services/kiroExternalIdp.ts";
+} from "@fluxgatellm/open-sse/services/kiroExternalIdp.ts";
 
 /**
  * GET /api/oauth/kiro/auto-import

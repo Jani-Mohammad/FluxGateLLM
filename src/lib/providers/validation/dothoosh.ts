@@ -2,7 +2,7 @@ import {
   DOTHOOSH_FORMATS,
   DOTHOOSH_INFERENCE_URLS,
   type DotHooshFormat,
-} from "@omniroute/open-sse/config/providers/registry/dothoosh/index.ts";
+} from "@fluxgatellm/open-sse/config/providers/registry/dothoosh/index.ts";
 import { discoverDotHooshConnection, dotHooshAuthHeaders } from "@/lib/providerModels/dothoosh";
 import { validationRead, validationWrite } from "./transport";
 

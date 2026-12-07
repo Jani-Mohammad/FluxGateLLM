@@ -10,9 +10,9 @@
  * On by default; opt out via Dashboard Feature Flags or ARENA_ELO_SYNC_ENABLED=false.
  */
 
-import { resolveScoresAs } from "@omniroute/open-sse/services/autoCombo/scoresAs.ts";
+import { resolveScoresAs } from "@fluxgatellm/open-sse/services/autoCombo/scoresAs.ts";
 
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 
 import { isArenaEloSyncEnabled } from "@/shared/utils/featureFlags";
 

@@ -15,9 +15,9 @@ import {
 export const AUDIT_SCOPES = [
   ".",
   "electron",
-  "@omniroute/opencode-plugin",
-  "@omniroute/opencode-plugin-v2",
-  "@omniroute/opencode-provider",
+  "@fluxgatellm/opencode-plugin",
+  "@fluxgatellm/opencode-plugin-v2",
+  "@fluxgatellm/opencode-provider",
 ];
 const SEVERITIES = ["info", "low", "moderate", "high", "critical"];
 

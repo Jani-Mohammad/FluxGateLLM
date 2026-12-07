@@ -13,7 +13,7 @@
 import {
   findWorkingProxy,
   clearProxyFallbackCache,
-} from "@omniroute/open-sse/utils/proxyFallback.ts";
+} from "@fluxgatellm/open-sse/utils/proxyFallback.ts";
 import { isRegisteredFeatureFlagEnabled } from "../utils/registeredFeatureFlag.ts";
 
 // ---------------------------------------------------------------------------

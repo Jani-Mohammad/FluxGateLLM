@@ -1,7 +1,7 @@
 import { getCachedProviderConnections } from "@/lib/db/readCache";
 import { getHiddenChatModels } from "@/lib/hiddenChatModels";
 import { createHiddenModelLookup } from "@/lib/hiddenModelLookup";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 
 type ModelGate = (targets: Iterable<string>) => Promise<Response | null>;
 

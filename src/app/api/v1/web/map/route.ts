@@ -1,6 +1,6 @@
 import { z } from "zod";
-import { handleFirecrawlMap } from "@omniroute/open-sse/handlers/firecrawlMap.ts";
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { handleFirecrawlMap } from "@fluxgatellm/open-sse/handlers/firecrawlMap.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getProviderCredentialsWithQuotaPreflight } from "@/sse/services/auth";
 import { enforceClientApiRouteAuth } from "@/shared/utils/clientApiRouteAuth";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";

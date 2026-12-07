@@ -25,7 +25,7 @@ import { NextRequest, NextResponse } from "next/server";
 import fs from "node:fs";
 import { getAppLogFilePath } from "@/lib/logEnv";
 import { requireCliToolsAuth } from "@/lib/api/requireCliToolsAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { readTailLines } from "@/lib/logTail";
 
 // Map pino numeric levels to string levels

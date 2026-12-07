@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { EmptyState } from "@omniroute/ui-kit/empty-state";
+import { EmptyState } from "@fluxgatellm/ui-kit/empty-state";
 import { Badge, Card, Button, Input, Select } from "@/shared/components";
 import Icon from "@/shared/components/Icon";
 import Notice from "@/shared/components/Notice";

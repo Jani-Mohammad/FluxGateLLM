@@ -8,7 +8,7 @@
  * catalog build, and the filter can only remove rows the key may already see.
  */
 
-import { buildErrorBody } from "@omniroute/open-sse/utils/error";
+import { buildErrorBody } from "@fluxgatellm/open-sse/utils/error";
 import {
   CATALOG_DISCOVERY_PARAMS,
   compareCatalogQueryRows,

@@ -12,7 +12,7 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
   type AlertDialogTone,
-} from "@omniroute/ui-kit/alert-dialog";
+} from "@fluxgatellm/ui-kit/alert-dialog";
 import {
   Dialog,
   DialogContent,
@@ -20,7 +20,7 @@ import {
   DialogHeader,
   DialogTitle,
   type DialogSize,
-} from "@omniroute/ui-kit/dialog";
+} from "@fluxgatellm/ui-kit/dialog";
 import { cn } from "@/shared/utils/cn";
 import type { ButtonVariant } from "./Button";
 

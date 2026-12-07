@@ -12,7 +12,7 @@
  *  4. User deletion tombstone prevents feed from resurrecting the entry.
  */
 
-import type { FreeGate, FreeModelBudget } from "@omniroute/open-sse/config/freeModelCatalog.ts";
+import type { FreeGate, FreeModelBudget } from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 import type { RadarLocalizedText } from "./feedSchema";
 
 // ---------------------------------------------------------------------------

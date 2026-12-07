@@ -3,4 +3,4 @@ export {
   COPILOT_MODEL_NOT_SUPPORTED_LOCK_MS,
   copilotRejectionFlag,
   lockCopilotModelNotSupported,
-} from "@omniroute/open-sse/services/copilotModelRejections.ts";
+} from "@fluxgatellm/open-sse/services/copilotModelRejections.ts";

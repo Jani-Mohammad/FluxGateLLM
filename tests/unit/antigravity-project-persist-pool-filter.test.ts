@@ -12,9 +12,9 @@ const {
   getStoredAntigravityProjectId,
   persistDiscoveredAntigravityProjectId,
   preferAntigravityConnectionsWithStoredProject,
-} = await import("@omniroute/open-sse/services/antigravityProjectPersist.ts");
+} = await import("@fluxgatellm/open-sse/services/antigravityProjectPersist.ts");
 const { ANTIGRAVITY_REQUIRES_MANUAL_PROJECT } =
-  await import("@omniroute/open-sse/services/antigravityProjectBootstrap.ts");
+  await import("@fluxgatellm/open-sse/services/antigravityProjectBootstrap.ts");
 const core = await import("../../src/lib/db/core.ts");
 const providersDb = await import("../../src/lib/db/providers.ts");
 

@@ -2,7 +2,7 @@
 import React from "react";
 import { act, cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import LoginPage from "@/app/login/page";
 import StatusPage from "@/app/status/page";
 import { KIT_ALERT_DISMISS } from "./helpers/kitAlert";

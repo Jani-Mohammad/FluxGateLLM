@@ -2,7 +2,7 @@
 import { memo } from "react";
 import { Handle, Position } from "@xyflow/react";
 import { useTranslations } from "next-intl";
-import { FlowNode } from "@omniroute/ui-kit/flow-node";
+import { FlowNode } from "@fluxgatellm/ui-kit/flow-node";
 import { orchStateTone, type OrchNode, type OrchState } from "../model/orchestrationTypes";
 
 const STATE_KEY: Record<OrchState, string> = {

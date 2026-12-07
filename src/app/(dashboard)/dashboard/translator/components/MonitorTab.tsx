@@ -2,7 +2,7 @@
 
 import Icon from "@/shared/components/Icon";
 import Notice from "@/shared/components/Notice";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import IconChip, { type IconChipTone } from "@/shared/components/IconChip";
 import { Spinner } from "@/shared/components/Loading";
 
@@ -16,7 +16,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 // Direct module import keeps the tests' barrel stubs (Card/Badge/EmptyState) unchanged.
 import Button from "@/shared/components/Button";
 import { FORMAT_META } from "../exampleTemplates";

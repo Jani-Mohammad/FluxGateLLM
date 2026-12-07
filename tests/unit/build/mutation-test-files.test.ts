@@ -48,7 +48,7 @@ test("computeMutationTestFiles selects importers, adds pinned extras, dedupes an
   const root = writeFixtureRepo({
     // direct importers (static, alias, dynamic split across lines, require)
     "tests/unit/z-static.test.ts": `import { a } from "../../open-sse/handlers/chatCore/headers.ts";`,
-    "tests/unit/nested/alias.test.ts": `import { b } from "@omniroute/open-sse/handlers/chatCore/headers";`,
+    "tests/unit/nested/alias.test.ts": `import { b } from "@fluxgatellm/open-sse/handlers/chatCore/headers";`,
     "tests/unit/dynamic.test.ts": `const m = await import(\n  "../../src/sse/services/auth.ts"\n);`,
     "tests/unit/req.test.ts": `const r = require("../../src/sse/services/auth.ts");`,
     // not importers

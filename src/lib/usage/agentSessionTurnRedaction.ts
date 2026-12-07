@@ -10,7 +10,7 @@
  *
  * Opt-in like the live paths (Hard Rule #20): with every flag off the turn is returned as is.
  */
-import type { AgentSessionTurn } from "@omniroute/open-sse/handlers/chatCore/agentSessionTurn.ts";
+import type { AgentSessionTurn } from "@fluxgatellm/open-sse/handlers/chatCore/agentSessionTurn.ts";
 import { isCredentialRedactionEnabled, redactCredentials } from "@/lib/guardrails/credentialMasker";
 import { isRequestPiiMaskingEnabled } from "@/lib/guardrails/piiMasker";
 import { sanitizePII } from "@/lib/piiSanitizer";

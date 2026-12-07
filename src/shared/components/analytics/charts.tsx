@@ -6,7 +6,7 @@ import Card from "../Card";
 import Icon from "../Icon";
 import Input from "../Input";
 import Tooltip from "../Tooltip";
-import { HeatCell, heatLevel } from "@omniroute/ui-kit/heat-cell";
+import { HeatCell, heatLevel } from "@fluxgatellm/ui-kit/heat-cell";
 import { ActivityCalendar } from "./ActivityCalendar";
 import { useDisplayTimeZone } from "@/shared/hooks/useDisplayTimeZone";
 import { dateKeyInTimeZone, shiftDateKey } from "@/shared/utils/displayTimeZone";
@@ -22,7 +22,7 @@ import {
   translateCostText,
   type TranslationFn,
 } from "@/shared/utils/serviceTierLabels";
-import { SortableTableHead, type DataTableSortDirection } from "@omniroute/ui-kit/data-table-shell";
+import { SortableTableHead, type DataTableSortDirection } from "@fluxgatellm/ui-kit/data-table-shell";
 import {
   Table,
   TableBody,
@@ -30,7 +30,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 
 function createDateFormatter(locale: string, options: Intl.DateTimeFormatOptions) {
   try {

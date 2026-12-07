@@ -20,7 +20,7 @@ import {
   resolveCursorBearerToken,
   resolveCursorSessionToken,
   stripCursorOAuthTokenPrefix,
-} from "@omniroute/open-sse/services/cursorApiKeyAuth.ts";
+} from "@fluxgatellm/open-sse/services/cursorApiKeyAuth.ts";
 
 function jwtWithExp(expSeconds: number): string {
   const b64 = (value: object) => Buffer.from(JSON.stringify(value)).toString("base64url");

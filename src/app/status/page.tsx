@@ -3,10 +3,10 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { Alert } from "@omniroute/ui-kit/alert";
-import { Badge as KitBadge } from "@omniroute/ui-kit/badge";
-import { buttonVariants } from "@omniroute/ui-kit/button";
-import { StatusMatrix } from "@omniroute/ui-kit/metric-charts";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
+import { Badge as KitBadge } from "@fluxgatellm/ui-kit/badge";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
+import { StatusMatrix } from "@fluxgatellm/ui-kit/metric-charts";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";
 import Card from "@/shared/components/Card";

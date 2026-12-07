@@ -100,7 +100,7 @@ if (typeof mock.module === "function") {
     process.env.DATA_DIR = TEST_DATA_DIR;
 
     const SENSITIVE_DETAIL = "/home/user/.secret/keys.json";
-    mock.module("@omniroute/open-sse/handlers/search.ts", {
+    mock.module("@fluxgatellm/open-sse/handlers/search.ts", {
       namedExports: {
         handleSearch: async () => {
           throw new Error(`ENOENT: no such file or directory, open '${SENSITIVE_DETAIL}'`);

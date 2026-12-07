@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { useTranslations } from "next-intl";
-import { TableLoadingRegion } from "@omniroute/ui-kit/table-loading";
+import { TableLoadingRegion } from "@fluxgatellm/ui-kit/table-loading";
 import {
   Table,
   TableBody,
@@ -10,7 +10,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@omniroute/ui-kit/table";
+} from "@fluxgatellm/ui-kit/table";
 import Button from "@/shared/components/Button";
 import Input from "@/shared/components/Input";
 import Pager from "@/shared/components/Pager";

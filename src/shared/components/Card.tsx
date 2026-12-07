@@ -7,7 +7,7 @@ import {
   CardHeader,
   CardTitle,
   type CardProps as KitCardProps,
-} from "@omniroute/ui-kit/card";
+} from "@fluxgatellm/ui-kit/card";
 import { cn } from "@/shared/utils/cn";
 import Icon from "./Icon";
 import IconChip, { type IconChipTone } from "./IconChip";

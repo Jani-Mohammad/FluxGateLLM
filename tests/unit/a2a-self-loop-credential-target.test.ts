@@ -56,7 +56,7 @@ test("mayForwardSelfLoopCredential: http to a container or private host stays al
   assert.equal(mayForwardSelfLoopCredential("http://172.18.0.2:20128"), true);
   assert.equal(mayForwardSelfLoopCredential("http://192.168.0.15:20128"), true);
   assert.equal(mayForwardSelfLoopCredential("http://[fd00::5]:20128"), true);
-  assert.equal(mayForwardSelfLoopCredential("http://user:pass@omniroute:20128"), false);
+  assert.equal(mayForwardSelfLoopCredential("http://user:pass@fluxgatellm:20128"), false);
 });
 
 test("mayForwardSelfLoopCredential: an IPv6 literal is judged by the IPv4 address it maps to", () => {

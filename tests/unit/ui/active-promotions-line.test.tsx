@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { expect, it } from "vitest";
 
-import { formatTokenHeadline } from "@omniroute/open-sse/config/freeModelCatalog";
+import { formatTokenHeadline } from "@fluxgatellm/open-sse/config/freeModelCatalog";
 import { ActivePromotionsLine } from "@/app/(dashboard)/dashboard/free-tiers/ActivePromotionsLine";
 import { freeTierSummary } from "../../fixtures/free-tier-dashboard-summary";
 

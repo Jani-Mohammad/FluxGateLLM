@@ -4,24 +4,24 @@ import { getProviderOutboundGuard } from "@/shared/network/outboundUrlGuardPolic
 import {
   getAntigravityModelsDiscoveryUrls,
   getAntigravityFetchAvailableModelsUrls,
-} from "@omniroute/open-sse/config/antigravityUpstream.ts";
-import { getAntigravityContentHeaders } from "@omniroute/open-sse/services/antigravityHeaders.ts";
-import { resolveAntigravityClientVersion } from "@omniroute/open-sse/services/antigravityClientProfile.ts";
+} from "@fluxgatellm/open-sse/config/antigravityUpstream.ts";
+import { getAntigravityContentHeaders } from "@fluxgatellm/open-sse/services/antigravityHeaders.ts";
+import { resolveAntigravityClientVersion } from "@fluxgatellm/open-sse/services/antigravityClientProfile.ts";
 import {
   getClientVisibleAntigravityModelName,
   isDiscoverableAntigravityModelId,
   toClientAntigravityModelId,
-} from "@omniroute/open-sse/config/antigravityModelAliases.ts";
+} from "@fluxgatellm/open-sse/config/antigravityModelAliases.ts";
 import {
   getClientVisibleAgyModelName,
   isDiscoverableAgyModelId,
-} from "@omniroute/open-sse/config/agyModels.ts";
+} from "@fluxgatellm/open-sse/config/agyModels.ts";
 import { normalizeAntigravityClientProfile } from "@/shared/constants/antigravityClientProfile";
 import {
   ensureAntigravityProjectAssigned,
   isUsableAntigravityProjectId,
-} from "@omniroute/open-sse/services/antigravityProjectBootstrap.ts";
-import { persistDiscoveredAntigravityProjectId } from "@omniroute/open-sse/services/antigravityProjectPersist.ts";
+} from "@fluxgatellm/open-sse/services/antigravityProjectBootstrap.ts";
+import { persistDiscoveredAntigravityProjectId } from "@fluxgatellm/open-sse/services/antigravityProjectPersist.ts";
 import { collapseProviderPrefix } from "@/shared/utils/modelIdPrefix";
 import { hasPayloadPaidEvidence } from "@/shared/utils/payloadFreeEvidence";
 import { asRecord, toNonEmptyString } from "./helpers";

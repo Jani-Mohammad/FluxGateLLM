@@ -15,7 +15,7 @@
 
 import { randomBytes } from "node:crypto";
 
-import { opaqueTokenFingerprint } from "@omniroute/open-sse/utils/opaqueTokenFingerprint.ts";
+import { opaqueTokenFingerprint } from "@fluxgatellm/open-sse/utils/opaqueTokenFingerprint.ts";
 import { timingSafeCompare } from "@/shared/utils/timingSafeCompare";
 
 import type { LaunchSessionViewInput } from "@/shared/validation/launchView";

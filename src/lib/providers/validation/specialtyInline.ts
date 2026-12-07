@@ -3,12 +3,12 @@
 // functions taking `isLocal` where the original closure captured it; behavior is byte-identical
 // to the original inline defs. The host dispatcher still owns the SPECIALTY_VALIDATORS map
 // construction + dispatch — these are just the leaf validator bodies.
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/errorSanitization.ts";
-import { validateQoderCliPat } from "@omniroute/open-sse/services/qoderCli.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/errorSanitization.ts";
+import { validateQoderCliPat } from "@fluxgatellm/open-sse/services/qoderCli.ts";
 import {
   resolveKiroApiKeyRegion,
   resolveKiroRuntimeRegion,
-} from "@omniroute/open-sse/services/kiroRegion.ts";
+} from "@fluxgatellm/open-sse/services/kiroRegion.ts";
 import { KiroService } from "@/lib/oauth/services/kiro";
 import { resolveNvidiaValidationModel } from "@/lib/providers/nvidiaValidationModel";
 import { normalizeBaseUrl } from "./urlHelpers";
@@ -69,7 +69,7 @@ export async function validateAuggieProvider({
       unsupported: false,
     };
   }
-  const { checkAuggieCliVersion } = await import("@omniroute/open-sse/executors/auggie.ts");
+  const { checkAuggieCliVersion } = await import("@fluxgatellm/open-sse/executors/auggie.ts");
   const result = await checkAuggieCliVersion();
   if (!result.ok) {
     return {
@@ -83,7 +83,7 @@ export async function validateAuggieProvider({
 
 export async function validateCursorApiProvider({ apiKey }: { apiKey?: string }) {
   const { exchangeCursorApiKey, CursorApiKeyExchangeError, isCursorApiKey } =
-    await import("@omniroute/open-sse/services/cursorApiKeyAuth.ts");
+    await import("@fluxgatellm/open-sse/services/cursorApiKeyAuth.ts");
   const key = (apiKey || "").trim();
   if (!isCursorApiKey(key)) {
     return {
@@ -218,7 +218,7 @@ export async function validateVertexProvider({
     isExpressApiKey,
     resolveVertexAdcCredentials,
     VertexAdcError,
-  } = await import("@omniroute/open-sse/executors/vertexAuth.ts");
+  } = await import("@fluxgatellm/open-sse/executors/vertexAuth.ts");
 
   const explicit = apiKey?.trim();
   try {

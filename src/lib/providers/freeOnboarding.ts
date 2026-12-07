@@ -1,6 +1,6 @@
 import { NOAUTH_PROVIDERS } from "@/shared/constants/providers";
-import { FREE_TIER_TOS } from "@omniroute/open-sse/config/freeTierCatalog";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry";
+import { FREE_TIER_TOS } from "@fluxgatellm/open-sse/config/freeTierCatalog";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry";
 
 interface NoAuthOnboardingMetadata {
   id: string;

@@ -2,7 +2,7 @@ import {
   ROUTING_STRATEGY_VALUES,
   INTERNAL_ROUTING_STRATEGY_VALUES,
 } from "@/shared/constants/routingStrategies";
-import type { BadgeChartTone } from "@omniroute/ui-kit/badge";
+import type { BadgeChartTone } from "@fluxgatellm/ui-kit/badge";
 import { categoricalSlot, type CategoricalSlot } from "@/shared/utils/categoricalPalette";
 
 /**

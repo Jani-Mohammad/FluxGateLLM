@@ -1,14 +1,14 @@
 import {
   isEgressBucketedLockScope,
   rotatesEgressOnQuotaRefusal,
-} from "@omniroute/open-sse/config/providerErrorRules.ts";
+} from "@fluxgatellm/open-sse/config/providerErrorRules.ts";
 import {
   hasProxyRefusals,
   noteProxyRecovered,
   noteProxyRefusal,
   noteProxyServed,
   proxyEgressKey,
-} from "@omniroute/open-sse/utils/proxyRefusalMemory.ts";
+} from "@fluxgatellm/open-sse/utils/proxyRefusalMemory.ts";
 import { isProxySkipRecentlyFailedEnabled } from "@/shared/utils/featureFlags";
 import { maybeSwitchOnSetAside } from "@/lib/proxySubscription/selectorTrigger";
 /**
@@ -61,4 +61,4 @@ export function noteProxyOutcome(
 // The transport cross-evidence decision lives next to its store in open-sse (the
 // proxy dispatcher calls it without reaching into src/sse); re-exported here so
 // the outcome feedback for proxies stays discoverable from one place.
-export { noteTransportOutcome } from "@omniroute/open-sse/utils/proxyTransportOutcome.ts";
+export { noteTransportOutcome } from "@fluxgatellm/open-sse/utils/proxyTransportOutcome.ts";

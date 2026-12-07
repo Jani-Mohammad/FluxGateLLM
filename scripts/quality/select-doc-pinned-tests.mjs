@@ -13,7 +13,7 @@
  *   - by a path literal, in the impact map's grammar (lib/pathLiteralEdges.mjs: plain literals,
  *     `new URL("...", import.meta.url)`, join/resolve of literal segments), read test-relative
  *     and root-relative;
- *   - by an import specifier (relative, or through the `@/` and `@omniroute/open-sse/` aliases);
+ *   - by an import specifier (relative, or through the `@/` and `@fluxgatellm/open-sse/` aliases);
  *   - by a template with interpolation, whose static prefix up to its last "/" is read as a
  *     directory (`docs/i18n/${locale}/${file}` names docs/i18n);
  *   - through a helper: a non-test module under tests/ or scripts/ that names the document
@@ -40,7 +40,7 @@ const MODULE_FILE_RE = /\.[cm]?[jt]sx?$/;
 const HELPER_ROOTS = ["tests/", "scripts/"];
 // tsconfig path aliases: a specifier through one is read as the path it stands for.
 const ALIASES = [
-  ["@omniroute/open-sse/", "open-sse/"],
+  ["@fluxgatellm/open-sse/", "open-sse/"],
   ["@/", "src/"],
 ];
 // Bounded whitespace on purpose: two adjacent unbounded \s* around the optional "(" would

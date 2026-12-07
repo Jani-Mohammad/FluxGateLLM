@@ -1,5 +1,5 @@
-import { inheritLocalProcessPressureResponse } from "@omniroute/open-sse/utils/localPressureResponse.ts";
-import { inheritTrustedLocalRateLimitResponse } from "@omniroute/open-sse/services/rateLimitManager/errors.ts";
+import { inheritLocalProcessPressureResponse } from "@fluxgatellm/open-sse/utils/localPressureResponse.ts";
+import { inheritTrustedLocalRateLimitResponse } from "@fluxgatellm/open-sse/services/rateLimitManager/errors.ts";
 import { OMNIROUTE_RESPONSE_HEADERS } from "@/shared/constants/headers";
 import { inheritResponsePolicies } from "./responsePolicies.ts";
 

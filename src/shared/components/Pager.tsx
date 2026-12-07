@@ -6,7 +6,7 @@ import {
   PaginationControls,
   type PaginationControlsLabels,
   type PaginationControlsProps,
-} from "@omniroute/ui-kit/pagination-controls";
+} from "@fluxgatellm/ui-kit/pagination-controls";
 
 /**
  * The kit pager texts, translated (`common`). Exported for the one shape the kit

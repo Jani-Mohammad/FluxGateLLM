@@ -7,7 +7,7 @@
  */
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { ToggleChip } from "@omniroute/ui-kit/toggle-chip";
+import { ToggleChip } from "@fluxgatellm/ui-kit/toggle-chip";
 import Button from "@/shared/components/Button";
 import Input from "@/shared/components/Input";
 import { isEmptyFilter } from "./model/filterSnapshot";

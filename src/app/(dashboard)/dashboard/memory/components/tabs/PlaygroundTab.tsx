@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import Icon from "@/shared/components/Icon";
 import Notice from "@/shared/components/Notice";
-import { Alert } from "@omniroute/ui-kit/alert";
+import { Alert } from "@fluxgatellm/ui-kit/alert";
 import { Card, Button, Input, Select } from "@/shared/components";
 import NumberInput from "@/shared/components/NumberInput";
 import RetrievePreview from "../RetrievePreview";

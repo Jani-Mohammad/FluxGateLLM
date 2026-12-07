@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { buttonVariants } from "@omniroute/ui-kit/button";
+import { buttonVariants } from "@fluxgatellm/ui-kit/button";
 import Icon from "@/shared/components/Icon";
 import Badge from "@/shared/components/Badge";
 import Button from "@/shared/components/Button";

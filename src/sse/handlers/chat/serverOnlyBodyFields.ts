@@ -1,8 +1,8 @@
 import {
   COMBO_CHECKPOINT_RESUME_FIELD,
   COMBO_REPLACEMENT_FIELD,
-} from "@omniroute/open-sse/services/combo/reasoningCheckpoint.ts";
-import { SUPPRESS_REQUEST_PERSISTENCE_FIELD } from "@omniroute/open-sse/services/combo/requestPersistence.ts";
+} from "@fluxgatellm/open-sse/services/combo/reasoningCheckpoint.ts";
+import { SUPPRESS_REQUEST_PERSISTENCE_FIELD } from "@fluxgatellm/open-sse/services/combo/requestPersistence.ts";
 
 /**
  * Body fields only the server may set: execution directives, route traces and the markers the

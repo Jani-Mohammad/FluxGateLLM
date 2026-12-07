@@ -5,7 +5,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
 
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import { requireCliToolsAuth } from "@/lib/api/requireCliToolsAuth";
 import { guardCliConfigWrite } from "@/lib/api/cliConfigWriteGuard";
 import { getApiKeyById } from "@/lib/db/apiKeys";

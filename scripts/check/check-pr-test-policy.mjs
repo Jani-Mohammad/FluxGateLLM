@@ -166,9 +166,9 @@ const addedFiles = runGit([
 ])
   .split("\0")
   .filter(Boolean);
-// Workspace packages under @omniroute/ run their own suites from <package>/tests/,
+// Workspace packages under @fluxgatellm/ run their own suites from <package>/tests/,
 // so a new test there is placed correctly too.
-const PACKAGE_TEST_DIR = /^@omniroute\/[^/]+\/tests\//;
+const PACKAGE_TEST_DIR = /^@fluxgatellm\/[^/]+\/tests\//;
 const isPlacedTest = (filePath) => filePath.startsWith("tests/") || PACKAGE_TEST_DIR.test(filePath);
 const misplacedNewTests = addedFiles.filter(
   (filePath) => isTestFile(filePath) && !isPlacedTest(filePath)
@@ -232,7 +232,7 @@ if (passesPolicy) {
   }
   if (misplacedNewTests.length > 0) {
     reportLines.push(
-      "New test files must be under `tests/` (or a workspace package's own `@omniroute/<package>/tests/`), including renamed or copied tests.",
+      "New test files must be under `tests/` (or a workspace package's own `@fluxgatellm/<package>/tests/`), including renamed or copied tests.",
       ""
     );
     for (const filePath of misplacedNewTests.slice(0, 20)) {

@@ -10,7 +10,7 @@ test("DB fence wrapper does not re-export engine-only response helpers", () => {
     "utf8"
   );
   const exports = source.match(
-    /export\s*\{([^}]+)\}\s*from\s*"@omniroute\/open-sse\/services\/codexAccount\/fences\.ts"/
+    /export\s*\{([^}]+)\}\s*from\s*"@fluxgatellm\/open-sse\/services\/codexAccount\/fences\.ts"/
   );
   assert.ok(exports, "the durable application wrapper must still expose the fence bridge");
   assert.doesNotMatch(exports[1], /\b(?:bindCodexResponseCallbacks|inheritCodexResponseFence)\b/);

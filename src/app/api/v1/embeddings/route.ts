@@ -1,6 +1,6 @@
-import { errorResponse } from "@omniroute/open-sse/utils/error.ts";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error.ts";
 import { getRequestedModelEndpointMismatch } from "@/lib/providerModels/modelEndpointGuard";
-import { HTTP_STATUS } from "@omniroute/open-sse/config/constants.ts";
+import { HTTP_STATUS } from "@fluxgatellm/open-sse/config/constants.ts";
 import * as log from "@/sse/utils/logger";
 import { enforceApiKeyPolicy } from "@/shared/utils/apiKeyPolicy";
 import {

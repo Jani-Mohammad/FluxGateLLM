@@ -18,8 +18,8 @@ import {
   MINIMAX_CODE_DEVICE_GRANT,
   MINIMAX_CODE_SCOPE,
   MINIMAX_CODE_USER_AGENT,
-} from "@omniroute/open-sse/config/minimaxCode.ts";
-import { persistProfileCredential } from "@omniroute/open-sse/executors/minimaxCodeGateway.ts";
+} from "@fluxgatellm/open-sse/config/minimaxCode.ts";
+import { persistProfileCredential } from "@fluxgatellm/open-sse/executors/minimaxCodeGateway.ts";
 import { MINIMAX_CODE_CONFIG } from "../constants/oauth";
 
 type JsonRecord = Record<string, unknown>;

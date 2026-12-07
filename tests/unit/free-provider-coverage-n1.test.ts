@@ -5,9 +5,9 @@ import test from "node:test";
 import {
   FREE_MODEL_BUDGETS,
   FREE_TIER_BOOSTS,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
-import { FREE_TIER_TOS } from "@omniroute/open-sse/config/freeTierCatalog.ts";
-import { REGISTRY } from "@omniroute/open-sse/config/providerRegistry.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
+import { FREE_TIER_TOS } from "@fluxgatellm/open-sse/config/freeTierCatalog.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import { getEligibleFreeOnboardingProviders } from "@/lib/providers/freeOnboarding.ts";
 import { isValidModel } from "@/shared/constants/models.ts";
 import { getProviderById, NOAUTH_PROVIDERS } from "@/shared/constants/providers.ts";

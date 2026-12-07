@@ -22,8 +22,8 @@ import {
   isActiveClaudeExhaustion,
   isClaudeQuotaMetadata,
   type ClaudeQuotaWindow,
-} from "@omniroute/open-sse/services/usage/claudeQuota.ts";
-import type { ClaudeQuotaMetadata } from "@omniroute/open-sse/services/usage/quota.ts";
+} from "@fluxgatellm/open-sse/services/usage/claudeQuota.ts";
+import type { ClaudeQuotaMetadata } from "@fluxgatellm/open-sse/services/usage/quota.ts";
 import { boundedMap } from "./boundedMap";
 import { isCompleteUsageReading } from "../usage/usageReading";
 

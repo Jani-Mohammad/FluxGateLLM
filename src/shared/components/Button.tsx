@@ -6,7 +6,7 @@ import {
   type ButtonSize as KitSize,
   type ButtonTone as KitTone,
   type ButtonVariant as KitVariant,
-} from "@omniroute/ui-kit/button";
+} from "@fluxgatellm/ui-kit/button";
 import { cn } from "@/shared/utils/cn";
 import Icon from "./Icon";
 

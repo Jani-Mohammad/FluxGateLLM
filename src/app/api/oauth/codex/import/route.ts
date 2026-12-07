@@ -16,18 +16,18 @@ import {
 import {
   isCodexPersonalAccessToken,
   redactSecret,
-} from "@omniroute/open-sse/services/codexAccountHeaders.ts";
+} from "@fluxgatellm/open-sse/services/codexAccountHeaders.ts";
 import {
   createProviderConnection,
   getProviderConnections,
   updateProviderConnection,
 } from "@/models";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
-import { sanitizeErrorMessage } from "@omniroute/open-sse/utils/error.ts";
+import { sanitizeErrorMessage } from "@fluxgatellm/open-sse/utils/error.ts";
 import {
   refreshCodexToken,
   isUnrecoverableRefreshError,
-} from "@omniroute/open-sse/services/tokenRefresh.ts";
+} from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
 
 /**
  * Message returned when the imported record's refresh_token is already dead

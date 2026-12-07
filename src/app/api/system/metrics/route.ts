@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import os from "node:os";
 import { z } from "zod";
-import { errorResponse } from "@omniroute/open-sse/utils/error";
+import { errorResponse } from "@fluxgatellm/open-sse/utils/error";
 
 export const dynamic = "force-dynamic";
 

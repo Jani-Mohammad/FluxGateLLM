@@ -5,8 +5,8 @@ import {
   smartFilterText,
   propagateTruncationToStructuredContent,
   MCP_TEXT_TRUNCATION_HINT,
-} from "@omniroute/open-sse/services/compression/engines/mcpAccessibility/index.ts";
-import { DEFAULT_MCP_ACCESSIBILITY_CONFIG } from "@omniroute/open-sse/services/compression/engines/mcpAccessibility/constants.ts";
+} from "@fluxgatellm/open-sse/services/compression/engines/mcpAccessibility/index.ts";
+import { DEFAULT_MCP_ACCESSIBILITY_CONFIG } from "@fluxgatellm/open-sse/services/compression/engines/mcpAccessibility/constants.ts";
 
 // The server wrapper filters each `content[].text` via smartFilterText. If the
 // result ALSO carries a `structuredContent` object, the two views must not diverge:

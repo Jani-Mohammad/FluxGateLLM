@@ -2,7 +2,7 @@
 import { useTranslations } from "next-intl";
 import CodePreview from "@/shared/components/CodePreview";
 import { Card } from "@/shared/components";
-import { InlineCode } from "@omniroute/ui-kit/inline-code";
+import { InlineCode } from "@fluxgatellm/ui-kit/inline-code";
 
 export default function DocumentationTab() {
   const t = useTranslations("settings");

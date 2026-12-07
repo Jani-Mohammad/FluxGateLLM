@@ -9,20 +9,20 @@ import { syncToCloud } from "@/lib/cloudSync";
 import { validateProviderApiKey } from "@/lib/providers/validation";
 import { projectProviderValidationResultForPublicResponse } from "@/lib/providers/validation/transport";
 import { getCliRuntimeStatus } from "@/shared/services/cliRuntime";
-import { buildQoderCliNotFoundHint } from "@omniroute/open-sse/services/qoderCliResolve.ts";
+import { buildQoderCliNotFoundHint } from "@fluxgatellm/open-sse/services/qoderCliResolve.ts";
 // Use the shared open-sse token refresh with built-in dedup/race-condition cache
-import { getAccessToken, isPassiveCodex } from "@omniroute/open-sse/services/tokenRefresh.ts";
-import { isMuseDcaToken } from "@omniroute/open-sse/config/museCode.ts";
-import { redactVerificationUrls } from "@omniroute/open-sse/services/antigravityVerification.ts";
+import { getAccessToken, isPassiveCodex } from "@fluxgatellm/open-sse/services/tokenRefresh.ts";
+import { isMuseDcaToken } from "@fluxgatellm/open-sse/config/museCode.ts";
+import { redactVerificationUrls } from "@fluxgatellm/open-sse/services/antigravityVerification.ts";
 import {
   clearAntigravityVerificationUrl,
   recordAntigravityVerificationUrl,
-} from "@omniroute/open-sse/handlers/chatCore/antigravityVerificationState.ts";
-import { rotationGroupFor } from "@omniroute/open-sse/services/refreshSerializer.ts";
+} from "@fluxgatellm/open-sse/handlers/chatCore/antigravityVerificationState.ts";
+import { rotationGroupFor } from "@fluxgatellm/open-sse/services/refreshSerializer.ts";
 import { saveCallLog } from "@/lib/usageDb";
 import { shouldHideLogs } from "@/lib/tokenHealthCheck";
 import { logProxyEvent } from "@/lib/proxyLogger";
-import { runWithProxyContext } from "@omniroute/open-sse/utils/proxyFetch.ts";
+import { runWithProxyContext } from "@fluxgatellm/open-sse/utils/proxyFetch.ts";
 import {
   buildGitLabDuoProbeBody,
   buildGitLabDuoProbeHeaders,
@@ -34,14 +34,14 @@ import { providerAllowsOptionalApiKey } from "@/shared/constants/providers";
 import { shouldUseApiKeyConnectionTest } from "./webSessionTestDispatch";
 import { testCodexAppServerConnection, makeDiagnosis } from "./codexAppServerHealth";
 import { persistConnectionTestHealth } from "./connectionTestHealth";
-import { lockModelIfPerModelQuota } from "@omniroute/open-sse/services/accountFallback.ts";
+import { lockModelIfPerModelQuota } from "@fluxgatellm/open-sse/services/accountFallback.ts";
 import { clearTestedBreakers } from "@/lib/resilience/clearTestedBreakers";
 import { isCredentialProbeInconclusive } from "@/lib/credentialHealth/probePolicy";
 import { shouldClearErrorStateOnValidProbe } from "@/lib/usage/providerLimits";
 import { isConnectionUnavailableToAuxiliaryActivity } from "@/lib/exclusiveLeaseIsolation";
 import * as apiKeyTestResult from "./apiKeyTestResult";
 import { classifyOAuthProbeInconclusive, OAUTH_TEST_CONFIG } from "./oauthTestConfig";
-import { isGeoBlockedError } from "@omniroute/open-sse/services/errorClassifier.ts";
+import { isGeoBlockedError } from "@fluxgatellm/open-sse/services/errorClassifier.ts";
 import * as retirement from "@/lib/providers/chatgptWebRetirementResponse";
 import {
   classifyFailure,

@@ -83,7 +83,7 @@ describe("StatsCharts — recharts imports live here", () => {
 
   it("draws the latency line with the kit LineChart, inside the same lazy chunk", () => {
     assert.ok(
-      statsChartsSrc.includes('import { LineChart } from "@omniroute/ui-kit/reporting-charts"'),
+      statsChartsSrc.includes('import { LineChart } from "@fluxgatellm/ui-kit/reporting-charts"'),
       "StatsCharts must import the kit LineChart"
     );
   });

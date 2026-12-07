@@ -1,7 +1,7 @@
 "use client";
 
 import { useFormatter, useTranslations } from "next-intl";
-import { Chart } from "@omniroute/ui-kit/chart";
+import { Chart } from "@fluxgatellm/ui-kit/chart";
 
 import type { SelfUsageResponse } from "@/shared/schemas/selfUsage";
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { EmptyState } from "@omniroute/ui-kit/empty-state";
+import { EmptyState } from "@fluxgatellm/ui-kit/empty-state";
 import Icon from "@/shared/components/Icon";
 
 // Phase 1t.6 extraction — Issue #3501

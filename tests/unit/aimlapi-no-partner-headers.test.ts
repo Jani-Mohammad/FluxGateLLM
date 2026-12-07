@@ -8,9 +8,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { REGISTRY } from "@omniroute/open-sse/config/providers/index.ts";
-import { aimlapiProvider } from "@omniroute/open-sse/config/providers/registry/aimlapi/index.ts";
-import { getDefaultExecutor } from "@omniroute/open-sse/executors/defaultResolver.ts";
+import { REGISTRY } from "@fluxgatellm/open-sse/config/providers/index.ts";
+import { aimlapiProvider } from "@fluxgatellm/open-sse/config/providers/registry/aimlapi/index.ts";
+import { getDefaultExecutor } from "@fluxgatellm/open-sse/executors/defaultResolver.ts";
 import { APIKEY_PROVIDERS } from "@/shared/constants/providers/apikey/index";
 
 const isAimlapiAttribution = (key: string) => key.toLowerCase().startsWith("x-aimlapi-");

@@ -11,7 +11,7 @@
  * @module lib/modelsDevSync/transform
  */
 
-import { REASONING_EFFORT_ORDER } from "@omniroute/open-sse/services/learnedReasoningEffortCaps";
+import { REASONING_EFFORT_ORDER } from "@fluxgatellm/open-sse/services/learnedReasoningEffortCaps";
 
 export type PricingEntry = {
   input: number;

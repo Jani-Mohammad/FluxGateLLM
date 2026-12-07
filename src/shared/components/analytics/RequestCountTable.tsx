@@ -8,8 +8,8 @@
 
 import { PROVIDER_COLORS } from "./chartColors";
 import { fmtCompact as fmt, fmtFull } from "@/shared/utils/formatting";
-import { SortableTableHead } from "@omniroute/ui-kit/data-table-shell";
-import { Table, TableBody, TableCell, TableHeader, TableRow } from "@omniroute/ui-kit/table";
+import { SortableTableHead } from "@fluxgatellm/ui-kit/data-table-shell";
+import { Table, TableBody, TableCell, TableHeader, TableRow } from "@fluxgatellm/ui-kit/table";
 
 export interface ProviderDailyUsageRow {
   date: string;

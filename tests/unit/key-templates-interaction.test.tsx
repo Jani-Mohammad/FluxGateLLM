@@ -70,7 +70,7 @@ vi.mock("@/shared/components/Loading", () => ({
   Spinner: () => <span role="status">Loading</span>,
   CardSkeleton: () => null,
 }));
-vi.mock("@omniroute/ui-kit/page-header", () => ({
+vi.mock("@fluxgatellm/ui-kit/page-header", () => ({
   PageHeader: ({ title, actions }) => (
     <header>
       {title}
@@ -131,7 +131,7 @@ vi.mock("@/app/(dashboard)/dashboard/api-manager/components/KeyPolicySixTabEdito
   ),
 }));
 vi.mock("@/shared/components/Icon", () => ({ default: () => null }));
-vi.mock("@omniroute/ui-kit/checkbox", () => ({
+vi.mock("@fluxgatellm/ui-kit/checkbox", () => ({
   Checkbox: ({ label, checked, onChange }) => (
     <label>
       <input type="checkbox" checked={checked} onChange={onChange} />
@@ -139,7 +139,7 @@ vi.mock("@omniroute/ui-kit/checkbox", () => ({
     </label>
   ),
 }));
-vi.mock("@omniroute/ui-kit/alert", () => ({
+vi.mock("@fluxgatellm/ui-kit/alert", () => ({
   Alert: ({ title, description }) => (
     <div role="alert">
       {title}

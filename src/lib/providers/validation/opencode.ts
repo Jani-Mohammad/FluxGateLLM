@@ -1,11 +1,11 @@
-import { getRegistryEntry } from "@omniroute/open-sse/config/providerRegistry.ts";
+import { getRegistryEntry } from "@fluxgatellm/open-sse/config/providerRegistry.ts";
 import {
   isOpencodeFreeTierRefusal,
   isOpencodeGeoBlocked,
   isOpencodeUserBlocked,
-} from "@omniroute/open-sse/executors/opencodeGeoBlock.ts";
-import { isCloudflareFingerprintRejection } from "@omniroute/open-sse/services/errorClassifier.ts";
-import { buildOpencodeBackgroundHeaders } from "@omniroute/open-sse/utils/opencodeHeaders.ts";
+} from "@fluxgatellm/open-sse/executors/opencodeGeoBlock.ts";
+import { isCloudflareFingerprintRejection } from "@fluxgatellm/open-sse/services/errorClassifier.ts";
+import { buildOpencodeBackgroundHeaders } from "@fluxgatellm/open-sse/utils/opencodeHeaders.ts";
 import { addModelsSuffix, resolveBaseUrl } from "./urlHelpers";
 import { toValidationErrorResult, validationRead } from "./transport";
 

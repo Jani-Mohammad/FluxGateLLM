@@ -1,5 +1,5 @@
 import { handleChat } from "@/sse/handlers/chat";
-import { initTranslators } from "@omniroute/open-sse/translator/index.ts";
+import { initTranslators } from "@fluxgatellm/open-sse/translator/index.ts";
 import { withChatAdmission } from "@/shared/middleware/withChatAdmission";
 import { enforceClientApiRouteAuth } from "@/shared/utils/clientApiRouteAuth";
 

@@ -8,7 +8,7 @@ import {
   FREE_QUOTA_UNIT_BY_POOL,
   RETIRED_FREE_ROWS,
   resolveFreeQuotaUnit,
-} from "@omniroute/open-sse/config/freeModelCatalog.ts";
+} from "@fluxgatellm/open-sse/config/freeModelCatalog.ts";
 
 // A set equality instead of a fixed count: each provider wave adds its unit in the same PR and
 // no number test changes. A row that turns `discontinued` stays covered through the ledger.

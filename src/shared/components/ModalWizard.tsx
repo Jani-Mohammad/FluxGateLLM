@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Wizard, type WizardProps } from "@omniroute/ui-kit/wizard";
+import { Wizard, type WizardProps } from "@fluxgatellm/ui-kit/wizard";
 import { cn } from "@/shared/utils/cn";
 
 /** `bodyClassName` for the `Modal` hosting a `ModalWizard`: the body scrolls under the sticky actions. */
